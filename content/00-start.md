@@ -4,7 +4,7 @@
 
 <div>
 <p class="lead">Your team wants to put AI into the product. You decide what it may do, how good is good enough, what it may cost, and whether it goes live. This course shows you how to decide with evidence.</p>
-<div class="actions"><a class="button main" id="continue" href="#what-you-will-build">Start the course</a><a class="button" href="#paths">Choose a path</a><a class="button" href="#map">See every lesson</a></div>
+<div class="actions"><a class="button main" id="continue" href="#what-is-ai-product-management">Start the course</a><a class="button" href="#paths">Choose a path</a><a class="button" href="#map">See every lesson</a></div>
 </div>
 
 ## Two ways through

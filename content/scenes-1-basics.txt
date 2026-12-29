@@ -49,3 +49,17 @@ m 2 2 AI | with a check | v
 - b>s "yes" s=ok :: "When does the store open?" is on a page. A search finds it, and nothing is invented.
 - b>c "no" fresh :: Only what is left goes on: free text, many variants, judgement.
 - c>m "4 times yes" m=ok :: Enough volume, tolerable mistakes, easy to check, data exists. Now AI is worth a try.
+@ai-product-loop
+p 0 0 Problem | worth solving? | t
+l 1 0 Limits | what may it do? | c
+b 2 0 Build | with design and engineering | store
+q 2 1 Test | good enough? | v
+s 1 1 Launch | in small stages | m
+r 0 1 Real use | people, every day | you
+- @p p=ok :: It begins with a *problem* that somebody really has, and a number for how big it is today.
+- p>l "a brief" l=ok :: Then the *limits*: what it may do alone, what needs a person, what must never happen.
+- l>b "examples" b=ok :: The team *builds* it, with examples of right and wrong answers instead of exact rules.
+- b>q "answers" q=ok :: *Test cases* show how often it is right. The line for “good enough” was drawn before.
+- q>s "go" s=ok :: It goes live in *small stages*, each with a way back.
+- s>r "live" r=wait :: Now real people use it, and they write things that nobody thought of.
+- r>p "new cases" p=wait :: What goes wrong becomes a new test case, or a new problem. The work goes *round*.

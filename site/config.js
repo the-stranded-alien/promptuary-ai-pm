@@ -1,6 +1,7 @@
 // What is special about this course. Everything in kit/ is shared and copied from ../learn-kit: never edit it here.
-export const APP_VERSION = "0.2";
+export const APP_VERSION = "0.3";
 export const RELEASES = [
+  { version: "0.3", date: "2026-12-29", notes: ["See the slides without the logo and the name: press Slides, then Hide Promptuary branding", "New first lesson: what AI product management is, and what belongs to it", "The page keeps its colours while you download slides"] },
   { version: "0.2", date: "2026-12-29", notes: ["Five modules, from choosing a use case to the go/no-go decision, with slides, practice files and a quiz"] },
 ];
 
@@ -9,7 +10,7 @@ export const KEYS = { look: "ai-product-look", seen: "ai-product-seen-version", 
 
 export const COURSE = {
   app: "promptuary-ai-pm", // in the names of backups, and the repo on GitHub: never change it
-  name: "AI Product",
+  name: "AI Product Management",
   called: "AI Product Management", // in a sentence: "a backup from …"
   about: "A course for product managers, founders and business analysts who own an AI feature. No code, and no account.",
   credit: "Every lesson links to its sources. This course is not made by the makers of them. The companies, people, tickets and numbers in the running case are invented.",

@@ -52,3 +52,4 @@ Rollback | Going back one stage, or switching off, when a number crosses its lin
 Sample | A few cases chosen at random, to learn something about all of them. | learning-after-launch
 Shadow stage | The assistant works on real tickets, but nobody sees the results. | rollout-in-stages
 Trigger | The number that sets off a rollback, without a meeting. | rollback-plan
+AI product management | Deciding what an AI feature does, for whom, within which limits, and whether it is good enough to go live. | what-is-ai-product-management

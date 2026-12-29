@@ -1,4 +1,147 @@
-%% Welcome | The course | amber | What you will build, and the case you will use.
+%% Welcome | The course | amber | What the job is, what you will build, and the case you will use.
+
+=== what-is-ai-product-management | What AI product management is | 1
+
+AI product management is deciding what an AI feature should do, for whom, within which limits, and whether it is good enough to go live. The engineers make it work. You make sure that it is worth having, and that its mistakes are ones you can live with.
+
+## In plain words
+
+A product manager finds a problem worth solving, agrees on a solution with design and engineering, and answers for the result. That doesn't change with AI.
+
+What changes is the material. Ordinary software does what it was told, every time. An AI model gives a *likely* answer. It is often right, sometimes wrong, and it sounds the same in both cases. So "it works" is no longer yes or no. It is a number, and somebody has to decide which number is enough. That somebody is you.
+
+## The words are used for three things
+
+| What people mean | Example | In this course? |
+|---|---|---|
+| Building products with AI inside | an assistant for refunds | **yes** |
+| Building the AI itself, for others to use | a model, or a platform for models | no |
+| Using AI in your own work as a product manager | summarising interviews | no |
+
+Marty Cagan and Marily Nika, who teach product managers, use it for the first one too. They also expect that most product managers will need these skills in a few years, as happened with mobile apps.
+
+## What is different
+
+| Question | Ordinary feature | AI feature |
+|---|---|---|
+| What do we ask for? | exact behaviour | examples, and limits |
+| Is it finished? | all tests pass | enough cases pass, and no forbidden one happens |
+| What does it cost to run? | often little for each use | something for every request, and for every mistake |
+| After the launch? | it stays as it is, until we change it | the inputs change, and so do the models |
+
+## What belongs to it
+
+Six areas come back in almost every AI product. You don't have to be the expert in all of them. You have to see that none is missing.
+
+1. **Problem and value.** Which problem, how big is it today, and is AI the right tool at all? A rule or a search is often better.
+2. **Behaviour and limits.** What it may do alone, what needs a person, and what it must never do.
+3. **Data and knowledge.** What it reads, whether that is right and up to date, and whether you may use it.
+4. **Quality.** Test cases, clear verdicts, and a line that was drawn before the result was known.
+5. **Experience and cost.** How it shows doubt, how long people wait, and what a finished task costs.
+6. **Launch and responsibility.** Small stages, a way back, the law, and learning from what goes wrong.
+
+@diagram ai-product-loop | The work goes round, not straight
+
+## Who does what
+
+| Person | Answers for |
+|---|---|
+| Product manager | value, limits, the line for "good enough", the recommendation |
+| Designer | how people understand it, correct it and get out |
+| Engineer | how it is built, connected, watched and switched off |
+| Data or AI specialist | which model and method, and whether the measurements are sound |
+| Expert in the subject | what a right answer is: here, somebody from support |
+| Legal and security | what is allowed, and what has to be protected |
+
+In a small team, one person has several of these jobs. The questions stay the same.
+
+## Do you need to be technical?
+
+You don't need to code or train models. You do need to know what a model can and can't do, read its answers yourself, and work with a spreadsheet. Reading fifty real answers teaches you more about your product than any presentation about it.
+
+If you want to know how the models work, the AI course explains [what a language model is](https://ai.promptuary.in/what-is-an-llm/).
+
+## What this course leaves out
+
+Training models, building the infrastructure, writing prompts in depth, and pricing and selling the product. They matter, but they are other jobs or other courses. This one stays with the decisions between an idea and a launch.
+
+## What goes wrong
+
+- **Starting with the technology.** "We need something with AI" isn't a problem that anybody has.
+- **Leaving quality to the engineers.** They can measure it. What is good enough for a customer is a product decision.
+- **Treating the launch as the end.** That is when the first real questions arrive.
+
+!!! The engineers make it work. You decide what it may do, how good is good enough, and whether it goes live.
+
+?? The engineers ask: "The assistant is right in 88 of 100 cases. Is that enough?" Who should answer?
+- The engineers, because they know the model best
+- The provider of the model
++ The product manager, with a line drawn from what a mistake costs
+- Nobody: an AI feature has to be right every time
+>> 88 can be plenty for suggestions and far too little for refunds. It depends on what a mistake does to people, and that is a product question.
+
+@src Cagan and Nika: AI product management | https://www.svpg.com/ai-product-management/
+@src Cagan: The four big risks | https://www.svpg.com/four-big-risks/
+@src Google PAIR: User needs and defining success | https://pair.withgoogle.com/guidebook-v2/chapter/user-needs/
+
+@slides 6
+--- Somebody has to decide
+- What may the AI do?
+- How good is good enough?
+- Does it go live?
+??? “AI product management is the job of answering these three questions.”
+The engineers make it work. The product manager makes sure that it is worth having, and that its mistakes are ones we can live with.
+The rest of the job you know: find a problem, agree on a solution, answer for the result.
+--- What is different with AI
+| Question | Ordinary feature | AI feature |
+|---|---|---|
+| We ask for | exact behaviour | examples and limits |
+| Finished when | all tests pass | enough cases pass |
+| Running cost | often little | every request, every mistake |
+| After launch | stays the same | inputs and models change |
+??? “The job is the same. The material isn't.”
+Ordinary software does what it was told. A model gives a likely answer, and it sounds just as sure when it is wrong.
+Go down the table. Stay longest on the second row: “finished” is now a number, and somebody has to choose it.
+--- Six areas
+| Area | The question |
+|---|---|
+| Problem and value | Is it worth solving? |
+| Behaviour and limits | What may it do alone? |
+| Data and knowledge | Is it right, and may we use it? |
+| Quality | How do we know it is good? |
+| Experience and cost | How does it feel, and what does it cost? |
+| Launch and responsibility | How do we start, stop and answer for it? |
+??? “This is the whole field on one slide.”
+Go down the list slowly, and give one example from the refund assistant for each. Data, for instance: if it reads last year's policy, it gives last year's answers, politely.
+The order isn't a sequence. You come back to all six again and again.
+You don't need to be the expert in all of them. You need to notice when one is missing. That is a good test for any plan you are shown: which of the six is not in it?
+--- The work goes round
+@diagram ai-product-loop | The work goes round, not straight
+??? “People draw this as a straight line. It never is.”
+Step through it. Problem, limits, build, test, launch in stages.
+Then the arrow back: real use brings cases nobody thought of, and they become tests. That arrow is the difference between a launch and a product.
+--- What this course leaves out
+- Training models and building infrastructure
+- Writing prompts in depth
+- Using AI for your own daily work
+- Pricing and selling
+??? “A quick word about what you won't find here.”
+All of these matter, but they are other jobs or other courses. We stay with the decisions between an idea and a launch.
+And you don't need to code. You need a spreadsheet, and the patience to read real answers.
+--- 88 of 100
+?? The engineers ask: "The assistant is right in 88 of 100 cases. Is that enough?" Who should answer?
+- The engineers, because they know the model best
+- The provider of the model
++ The product manager, with a line drawn from what a mistake costs
+- Nobody: an AI feature has to be right every time
+>> 88 can be plenty for suggestions and far too little for refunds. It depends on what a mistake does to people, and that is a product question.
+??? “The engineers ask you this in the corridor. Who has to answer?”
+PAUSE. Many people choose the engineers. They can measure the 88. Whether 88 is enough depends on what the other 12 do to a customer.
+--- Remember
+!!! The engineers make it work. You decide what it may do, and when it is good enough.
+??? “If you keep one sentence from this lesson, keep this one.”
+Next, we look at what you will build in this course.
+@end
 
 === what-you-will-build | What you will build | 1
 

@@ -1,6 +1,6 @@
 # Promptuary AI Product Management
 
-One complete course, "AI Product" in the header, for `ai-pm.promptuary.in`. It has lesson pages and slides, and videos are recorded from the slides, one for each module. The rules in `../CLAUDE.md` and `../brand/` apply, and the `promptuary-learn` skill explains the engine. This file adds what is special here.
+One complete course for `ai-pm.promptuary.in`. It has lesson pages and slides, and videos are recorded from the slides, one for each module. The rules in `../CLAUDE.md` and `../brand/` apply, and the `promptuary-learn` skill explains the engine. This file adds what is special here.
 
 The folder is `ai-product/`, the storage names begin with `ai-product-`, and the address and the repo have the short name: `ai-pm.promptuary.in`, `the-stranded-alien/promptuary-ai-pm`. A push to `main` checks and publishes `site/`. The course isn't on the hub and no other course mentions it, until the owner says so. Speaker notes are public.
 
@@ -11,7 +11,7 @@ The only shared part is the kit: `site/kit/`, `tools/kit/` and `tests/kit/` are 
 ## Fixed
 
 - **Five modules**, with these titles word for word: 1. Use-case selection and value hypotheses · 2. Copilot vs agent: autonomy and risk · 3. Evaluation sets as executable product requirements · 4. Latency, cost, model and UX trade-offs · 5. Human fallback, staged rollout and post-launch learning. A welcome before, a capstone after. Don't add, merge, split, rename or reorder.
-- **Minutes** behind `@slides`, added up by the build: welcome 10, modules 50, 55, 85, 60, 50, capstone 20. Together 330.
+- **Minutes** behind `@slides`, added up by the build: welcome 16, modules 50, 55, 85, 60, 50, capstone 20. Together 336.
 - **Lesson addresses and the `ai-product-` storage names** never change after launch. `tests/saved-data.json` never changes.
 - Lessons have level 1 or 2, never 0: "Continue" and the paths don't count level 0.
 

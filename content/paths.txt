@@ -1,5 +1,6 @@
 AI Product Management
 The whole course, from the first idea to the go/no-go decision.
+what-is-ai-product-management
 what-you-will-build
 refund-case
 when-output-varies

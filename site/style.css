@@ -5,3 +5,5 @@
 /* The menu has no link to the code */
 .menu-foot a[href^="https://github.com/"]{display:none}
 .menu-foot p:has(>a[href^="https://github.com/"]){display:none}
+/* The long name takes two lines on a phone */
+@media(max-width:560px){.top .lockup{gap:7px}.top .lockup span{max-width:5.6em;font-size:14px;line-height:1.1;white-space:normal}}
