@@ -11,6 +11,6 @@ export default {
   },
   check: { // which lessons the browser check tries
     done: 'when-output-varies', next: ['value-hypothesis', 'baseline-before-build'], find: 'Wilson', drawing: 'problems-that-suit-ai', offline: 'ai-feature-brief',
-    pictures: [['welcome', 1280], ['paths', 1280], ['map', 1280], ['problems-that-suit-ai', 1280], ['what-30-cases-tell-you', 1280], ['words', 1280], ['welcome', 390], ['what-30-cases-tell-you', 390], ['score-a-backlog', 390]],
+    pictures: [['welcome', 1280], ['paths', 1280], ['map', 1280], ['problems-that-suit-ai', 1280], ['what-30-cases-tell-you', 1280], ['cost-per-completed-task', 1280], ['words', 1280], ['welcome', 390], ['what-30-cases-tell-you', 390], ['score-a-backlog', 390]],
   },
 }

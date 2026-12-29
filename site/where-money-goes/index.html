@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en" data-facet="amber">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where the money goes · AI Product</title>
+<meta name="description" content="The price list of a model is the first thing people look at, and often the smallest part of the bill. Six things cost money. Only four of them come from the…">
+<meta name="application-name" content="AI Product">
+<meta name="apple-mobile-web-app-title" content="AI Product">
+<meta property="og:site_name" content="Promptuary AI Product">
+<meta property="og:title" content="Where the money goes · Promptuary AI Product">
+<meta property="og:description" content="The price list of a model is the first thing people look at, and often the smallest part of the bill. Six things cost money. Only four of them come from the…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ai-pm.promptuary.in/where-money-goes/">
+<meta property="og:image" content="https://ai-pm.promptuary.in/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Promptuary AI Product: logo and address">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ai-pm.promptuary.in/where-money-goes/">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<script>try{var t=localStorage.getItem('ai-product-theme')||'system',c=localStorage.getItem('ai-product-contrast'),e=document.documentElement,d=e.classList;d.add('js');
+if(t==='dark'||(t==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))d.add('dark');
+if(t==='sepia')d.add('theme-sepia');
+if(localStorage.getItem('ai-product-look')==='bold')e.dataset.look='bold';
+if(c?c==='high':matchMedia('(prefers-contrast: more)').matches)d.add('high-contrast');
+var r=JSON.parse(localStorage.getItem('ai-product-reading')||'{}');for(var k in r)if(/^(text|code|size|spacing|width|justify)$/.test(k))e.dataset[k]=r[k]}catch(e){}</script>
+<link rel="stylesheet" href="../promptuary.css">
+<link rel="stylesheet" href="../kit/kit.css">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../kit/calm.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Where the money goes","description":"The price list of a model is the first thing people look at, and often the smallest part of the bill. Six things cost money. Only four of them come from the provider.","url":"https://ai-pm.promptuary.in/where-money-goes/","inLanguage":"en","isAccessibleForFree":true,"learningResourceType":"Lesson","educationalLevel":"Beginner","timeRequired":"PT5M","dateModified":"2026-12-29","isPartOf":{"@type":"Course","@id":"https://ai-pm.promptuary.in/#course","name":"Promptuary AI Product","url":"https://ai-pm.promptuary.in/","description":"A course for people who own an AI feature: choose the use case, set its limits, test it with 30 cases, count the cost of a finished task, and decide on the launch. No code.","provider":{"@type":"Organization","name":"Promptuary","url":"https://promptuary.in/"}},"publisher":{"@type":"Organization","name":"Promptuary","url":"https://promptuary.in/"}}</script>
+</head>
+<body>
+<a class="skip" href="#page">Skip to content</a>
+<header class="top">
+  <div class="top-start">
+    <button id="menu-button" class="pr-icon-btn" aria-label="Lessons" data-tooltip="Lessons" aria-expanded="false" aria-controls="menu"></button>
+    <a class="lockup" href="../"><img src="../favicon.svg" alt="" width="28" height="28"><b>Promptuary</b><span>AI Product</span></a>
+  </div>
+  <div class="top-middle"><button id="search-button" class="search-button" aria-haspopup="dialog"></button></div>
+  <div class="top-end">
+    <button id="search-icon" class="pr-icon-btn" aria-label="Search" data-tooltip="Search" aria-haspopup="dialog"></button>
+    <button id="theme-button" class="pr-icon-btn"></button>
+    <button id="settings-button" class="pr-icon-btn" aria-label="Settings" data-tooltip="Settings" aria-haspopup="dialog"></button>
+    <button id="help-button" class="pr-icon-btn" aria-label="Help" data-tooltip="Help" aria-haspopup="dialog"></button>
+  </div>
+</header>
+<div class="frame">
+  <nav id="menu" aria-label="Lessons"></nav>
+  <main id="page" tabindex="-1" class="guide" data-at="where-money-goes">
+<p class="facts" data-still><span>4. Latency, cost, model and UX trade-offs</span><span>Beginner</span><span>5 min</span></p>
+<h1>Where the money goes</h1>
+<p class="lead">The price list of a model is the first thing people look at, and often the smallest part of the bill. Six things cost money. Only four of them come from the provider.</p>
+<h2 id="six-places">Six places</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Place</th>
+<th>What you pay for</th>
+<th>For the refund assistant</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Words in</strong></td>
+<td>everything the model reads, each time</td>
+<td>instructions, policy, order, message: 6,000 tokens</td>
+</tr>
+<tr>
+<td><strong>Words out</strong></td>
+<td>everything it writes</td>
+<td>the draft: 500 tokens</td>
+</tr>
+<tr>
+<td><strong>Stored context</strong></td>
+<td>the same beginning, kept for the next request</td>
+<td>instructions and policy, 5,000 tokens</td>
+</tr>
+<tr>
+<td><strong>Tools</strong></td>
+<td>searches and other paid services</td>
+<td>none so far</td>
+</tr>
+<tr>
+<td><strong>People who check</strong></td>
+<td>minutes for each draft</td>
+<td>reading and sending</td>
+</tr>
+<tr>
+<td><strong>Mistakes</strong></td>
+<td>repairing what went wrong</td>
+<td>a second look, a call, a refund that wasn’t due</td>
+</tr>
+</tbody>
+</table></div>
+<p>A <strong>token</strong> is a piece of a word. Prices are given for a million tokens. The AI course explains <a href="https://ai.promptuary.in/llm-api/">how a request is counted</a>.</p>
+<h2 id="words-out-cost-more">Words out cost more</h2>
+<p>On 29 December 2026, one million tokens for Claude Sonnet 5.6 cost <strong>2.00 dollars in</strong> and <strong>10.00 dollars out</strong>. So a word that is written costs five times as much as a word that is read.</p>
+<p>The ticket still pays more for reading, because it reads twelve times as much:</p>
+<ul>
+<li>in: 6,000 × 2.00 / 1,000,000 = <strong>0.012 dollars</strong></li>
+<li>out: 500 × 10.00 / 1,000,000 = <strong>0.005 dollars</strong></li>
+<li>together: <strong>0.017 dollars</strong></li>
+</ul>
+<p>That is where most teams are surprised: the long instructions cost more than the answer.</p>
+<h2 id="stored-context">Stored context</h2>
+<p>The instructions and the policy are the same in every request. Many providers let you store such a beginning for a short time and then charge much less for reading it again. This is called <strong>prompt caching</strong>.</p>
+<p>For Sonnet 5.6, a stored token costs 0.10 instead of 2.00 dollars per million. If 5,000 of our 6,000 tokens come from the store:</p>
+<ul>
+<li>stored: 5,000 × 0.10 / 1,000,000 = 0.0005</li>
+<li>new: 1,000 × 2.00 / 1,000,000 = 0.002</li>
+<li>out: 0.005</li>
+<li>together: <strong>0.0075 dollars</strong> instead of 0.017</li>
+</ul>
+<p>Storing has a price too. The first request costs a little more, 2.50 instead of 2.00 dollars per million for that part, and by default the store is kept for five minutes. So it pays when requests follow each other closely, as in a busy support team, and not for a report that runs once a day.</p>
+<h2 id="now-the-other-two">Now the other two</h2>
+<p>With 6,000 tickets a month, the model costs 6,000 × 0.017 = <strong>102 dollars</strong>.</p>
+<p>Now assume that 8 of 100 drafts are wrong, and that each costs one dollar of staff time to repair. That is 480 tickets and <strong>480 dollars</strong>. Mistakes cost almost five times as much as the model.</p>
+<p>And a person reads every draft. That time is the largest part of all. It is the same whichever model wrote the draft, so we leave it out when we compare models. When you compare the assistant with <em>today</em>, put it back in.</p>
+<h2 id="what-goes-wrong">What goes wrong</h2>
+<ul>
+<li><strong>Counting only what the provider bills.</strong> Checking and mistakes don’t appear on that invoice.</li>
+<li><strong>Forgetting that a chat grows.</strong> In a conversation, the model reads the whole history again with each message. The tenth message costs far more than the first.</li>
+<li><strong>No limit.</strong> An agent that goes round in circles pays for every round. Set a monthly limit and an alarm.</li>
+<li><strong>Prices from memory.</strong> They change several times a year. Write down the date next to each price.</li>
+</ul>
+<div class="remember"><p>The provider’s bill is only a part. Checking and mistakes belong in the same sum.</p></div>
+<quick-check><p>The monthly bill from the provider is 102 dollars. Is that what the feature costs?</p><ul><li>Yes, plus tax</li><li>Yes, as long as the prices don’t change</li><li right>No: people who check and mistakes that need repair cost much more</li><li>No, because output tokens are billed later</li></ul><div>In our example, repairing mistakes costs 480 dollars, nearly five times the model. The time for checking comes on top.</div></quick-check>
+<h2 id="sources-and-further-reading">Sources and further reading</h2>
+<ul class="links"><li><a href="https://platform.claude.com/docs/en/about-claude/pricing">Claude documentation: Pricing</a></li><li><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-caching">Claude documentation: Prompt caching</a></li></ul>
+<nav class="next" aria-label="Previous and next lesson" data-still><a class="next-link back" href="../where-time-goes/"><small>Back</small>Where the time goes</a><a class="next-link on" href="../cost-per-completed-task/"><small>Next</small>The cost of a completed task</a></nav>
+</main>
+</div>
+<dialog id="search-dialog" class="palette" aria-label="Search"></dialog>
+<dialog id="settings-dialog" class="settings" aria-labelledby="settings-title"></dialog>
+<dialog id="help-dialog" aria-labelledby="help-title"></dialog>
+<div id="toast" class="toast-area" role="status"></div>
+<noscript><style>.top-middle,.top-end,#menu{display:none}step-diagram,live-chart,try-code{display:block;padding:4px 20px}.frame{display:block}</style></noscript>
+<script type="module" src="../app.js"></script>
+</body>
+</html>

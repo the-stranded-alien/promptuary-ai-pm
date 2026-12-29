@@ -1,0 +1,77 @@
+<h1>Where the time goes</h1>
+<p class="lead">“It’s slow” can have five reasons, and the model is only one of them. Break a reply into its steps, and you see where a second can be saved, and where waiting could simply feel shorter.</p>
+<h2>One slow reply, step by step</h2>
+<p>The numbers here are invented, for one reply that took 6.5 seconds.</p>
+<step-diagram name="one-slow-reply" heading="One slow reply, second by second"></step-diagram>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Seconds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The request sets off</td>
+<td>0.2</td>
+</tr>
+<tr>
+<td>Order system: no answer</td>
+<td>0.9</td>
+</tr>
+<tr>
+<td>Order system: second try</td>
+<td>1.6</td>
+</tr>
+<tr>
+<td>Finding the rule in the policy</td>
+<td>0.5</td>
+</tr>
+<tr>
+<td>The model reads, up to the first word</td>
+<td>1.3</td>
+</tr>
+<tr>
+<td>The model writes the rest</td>
+<td>2.0</td>
+</tr>
+<tr>
+<td><strong>In all</strong></td>
+<td><strong>6.5</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>The order system took 2.5 seconds, more than a third. A faster model wouldn’t help with that. You only see it when somebody writes the seconds down.</p>
+<h2>Three words worth knowing</h2>
+<ul>
+<li><strong>Time to first word.</strong> How long until something appears? Engineers call it “time to first token”. The longer the text the model has to read, the longer it takes.</li>
+<li><strong>Tool calls.</strong> Each look into another system is a trip there and back. Three trips one after another add up. If they don’t depend on each other, they can run at the same time.</li>
+<li><strong>Retries.</strong> When a system doesn’t answer, the assistant tries again. Users only notice that it is slow <em>sometimes</em>.</li>
+</ul>
+<h2>Measured and felt</h2>
+<p>There are two ways to make waiting better: shorten it, or make it easier to bear.</p>
+<p>Jakob Nielsen describes three limits that go back to research from decades ago. Up to <strong>0.1 seconds</strong>, a reaction feels immediate. Up to about <strong>1 second</strong>, people keep their train of thought. After about <strong>10 seconds</strong>, they turn to something else.</p>
+<p>Between one and ten seconds, how you show the waiting matters:</p>
+<ul>
+<li><strong>Let the text appear while it is written.</strong> This is called streaming. The reply isn’t ready any sooner, but the reading starts sooner.</li>
+<li><strong>Say what is happening.</strong> “Looking up order 48466” is better than a spinning circle.</li>
+<li><strong>Work ahead.</strong> Support people open tickets one after another. If the draft for the next one is written while they read this one, they don’t wait at all.</li>
+</ul>
+<p>The last idea is the grocer’s solution. 6.5 seconds don’t matter when nobody is watching.</p>
+<h2>Typical and slow</h2>
+<p>An average hides the bad moments. Ask for two numbers:</p>
+<ul>
+<li><strong>Typical:</strong> half of the replies are faster than this. For the grocer 3.2 seconds.</li>
+<li><strong>Slow:</strong> 9 of 10 replies are faster than this. For the grocer 6.5 seconds.</li>
+</ul>
+<p>Somebody who handles 60 tickets a day meets the slow side about six times a day. That is what they tell their colleagues about.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><strong>Speed before quality.</strong> The documentation for Claude advises to find a prompt that works well first, and to make it faster afterwards. A fast wrong answer only arrives sooner.</li>
+<li><strong>Looking at the model alone.</strong> Measure the whole way, from the click to the finished draft.</li>
+<li><strong>Streaming what must be checked first.</strong> If a check may stop the reply, don’t show it before the check is done.</li>
+</ul>
+<div class="remember"><p>Write down the seconds for each step. Then shorten the longest one, or hide it from the person who waits.</p></div>
+<quick-check><p>The team wants a faster model, because replies are slow. What do you ask first?</p><ul><li>Which provider has the fastest model?</li><li>Can we shorten all replies?</li><li right>How many seconds does each step take, and is the model really the longest?</li><li>Can we show a nicer waiting picture?</li></ul><div>In our example, the order system took more than a third of the time. A faster model would have left that untouched.</div></quick-check>
+<h2>Sources and further reading</h2>
+<ul class="links"><li><a href="https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency">Claude documentation: Reducing latency</a></li><li><a href="https://www.nngroup.com/articles/response-times-3-important-limits/">Nielsen Norman Group: Response times, the three important limits</a></li></ul>

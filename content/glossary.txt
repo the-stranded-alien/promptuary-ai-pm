@@ -33,3 +33,12 @@ Temperature | A setting for how adventurous a model is when it chooses the next 
 Tool | Something an assistant can use to act: look up an order, pay a refund. | how-agents-fail
 Value hypothesis | A claim with a number, a target, a date and a stop condition. | value-hypothesis
 Zero tolerance | A rule where one single case is enough for a no. | score-to-launch-criterion
+Batch | Many requests handed in at once, for work that can wait. Often at a lower price. | before-a-bigger-model
+Completed task | A correct result, with the cost of repairing the failures on the way. | cost-per-completed-task
+Decision memo | One page with options, evidence, the decision, and what would change it. | trade-off-memo
+Prompt caching | Storing the same beginning of a request, so that it costs less to read again. | where-money-goes
+Retry | A second attempt after another system didn't answer. | where-time-goes
+Routing | A rule that sends easy cases to a small model and the rest to a larger one. | before-a-bigger-model
+Streaming | Showing a text while it is still being written. | where-time-goes
+Time to first word | How long until something appears on the screen. | where-time-goes
+Token | A piece of a word. Models are priced by the million tokens. | where-money-goes

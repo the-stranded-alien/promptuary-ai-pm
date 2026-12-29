@@ -15,7 +15,7 @@
 
 @generate parts
 
-Modules 4 and 5 and the capstone are being written and will appear here.
+Module 5 and the capstone are being written and will appear here.
 
 ## Who it is for
 

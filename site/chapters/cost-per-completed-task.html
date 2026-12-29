@@ -1,0 +1,79 @@
+<h1>The cost of a completed task</h1>
+<p class="lead">A small model costs one twentieth of a medium one. In our example, it is still twice as expensive. The reason is in one short formula, and it changes how you compare models.</p>
+<h2>Count finished work</h2>
+<p>A customer doesn’t want a request to a model. They want a correct reply. So don’t ask what a <em>request</em> costs. Ask what a <strong>completed task</strong> costs.</p>
+<blockquote>
+<p>Cost of a completed task = model cost + share of failures × cost of fixing one</p>
+</blockquote>
+<h2>Two models, one ticket</h2>
+<p>These are <strong>assumptions</strong>, and you will replace them:</p>
+<ul>
+<li>6,000 tokens in and 500 out for each ticket,</li>
+<li>1.00 dollar of staff time to fix one failure,</li>
+<li>the medium model passes 92%, the small one 80%.</li>
+</ul>
+<p>The prices are real: Claude Sonnet 5.6 costs 2.00 dollars in and 10.00 out per million tokens, Claude Haiku 5.5 costs 0.10 and 0.50, both read on 29 December 2026.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<td></td>
+<th>Medium model</th>
+<th>Small model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Model cost of a ticket</td>
+<td>0.0170</td>
+<td>0.0009</td>
+</tr>
+<tr>
+<td>Share of failures</td>
+<td>8%</td>
+<td>20%</td>
+</tr>
+<tr>
+<td>Cost of failures</td>
+<td>0.080</td>
+<td>0.200</td>
+</tr>
+<tr>
+<td><strong>Completed task</strong></td>
+<td><strong>0.097 dollars</strong></td>
+<td><strong>0.201 dollars</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>The small model saves 1.6 cents on each ticket. Then it causes 12 more failures in 100 tickets, and that costs 12 cents a ticket. The cheap model costs <strong>twice as much</strong>.</p>
+<p>Move the sliders. Find the point where the small model wins.</p>
+<live-chart name="cost-per-task" heading="Model cost and the cost of failures"></live-chart>
+<h2>When does the cheap one win?</h2>
+<p>There is a simple rule. Divide the difference in model cost by the cost of fixing one failure:</p>
+<blockquote>
+<p>(0.0170 − 0.0009) / 1.00 = 0.016</p>
+</blockquote>
+<p>So the small model wins only if its pass rate is less than <strong>1.6 points</strong> lower. 92% against 91%: small. 92% against 90%: medium.</p>
+<p>And if a failure costs only 5 cents, because a person corrects two words and presses Send? Then 1.6 becomes 32 points, and the small model wins easily. <strong>The cost of a failure decides, not the price list.</strong></p>
+<h2>Do it with your numbers</h2>
+<p>Open the <a href="files/cost-per-task.xlsx">cost sheet</a>.</p>
+<ol>
+<li>Look at the row “Cost of a completed task”: 0.097 and 0.201.</li>
+<li>Set the pass rate of model B to 91%. Now it wins, just.</li>
+<li>Set it back to 80%, and the cost of fixing a failure to 0.10 in both columns. The small model wins again.</li>
+<li>On the Prices tab, put in the prices of your own provider, with today’s date.</li>
+<li>Put in your own tokens, pass rates and minutes.</li>
+</ol>
+<p><strong>What you should see:</strong> in step 2, 0.097 against 0.091. In step 3, 0.025 against 0.021.</p>
+<h2>What is a failure worth?</h2>
+<p>It is the hardest number, and the one that matters most. Take the minutes somebody needs to notice and repair it, times what an hour costs. Add what can’t be repaired: the refund that was promised wrongly, the customer who leaves.</p>
+<p>If you don’t know, use three values: low, likely, high. If the same model wins with all three, you have your answer. If not, you know what to measure next.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><strong>Comparing price lists.</strong> One twentieth sounds like a decision. It is only one of two terms.</li>
+<li><strong>Assumed pass rates that stay assumed.</strong> The 92% and 80% are guesses. The next lesson replaces them.</li>
+<li><strong>Failures nobody notices.</strong> An unnoticed failure costs nothing in the sheet and a lot in real life. That is why somebody reads a sample.</li>
+</ul>
+<div class="remember"><p>Add the cost of failures to the price of the model. The cheaper model often loses.</p></div>
+<quick-check><p>Fixing a failure costs 1 dollar. The small model saves 1.6 cents a ticket, but its pass rate is 5 points lower. Which one is cheaper for a completed task?</p><ul><li>The small one, because it saves on every ticket</li><li>Both are the same</li><li right>The medium one: 5 more failures in 100 cost 5 cents a ticket, and only 1.6 cents are saved</li><li>That can’t be said without the number of tickets</li></ul><div>5 points more failures at 1 dollar are 5 cents for each ticket. The saving is 1.6 cents. The number of tickets multiplies both sides equally.</div></quick-check>
+<h2>Sources and further reading</h2>
+<ul class="links"><li><a href="https://platform.claude.com/docs/en/about-claude/pricing">Claude documentation: Pricing</a></li><li><a href="https://platform.claude.com/docs/en/about-claude/models/choosing-a-model">Claude documentation: Choosing a model</a></li></ul>

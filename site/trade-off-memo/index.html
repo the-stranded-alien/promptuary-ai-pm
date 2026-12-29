@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en" data-facet="amber">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The trade-off memo · AI Product</title>
+<meta name="description" content="A decision that isn’t written down is made again every month. The memo fits on one page: what we chose, between which options, on what evidence, and what…">
+<meta name="application-name" content="AI Product">
+<meta name="apple-mobile-web-app-title" content="AI Product">
+<meta property="og:site_name" content="Promptuary AI Product">
+<meta property="og:title" content="The trade-off memo · Promptuary AI Product">
+<meta property="og:description" content="A decision that isn’t written down is made again every month. The memo fits on one page: what we chose, between which options, on what evidence, and what…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ai-pm.promptuary.in/trade-off-memo/">
+<meta property="og:image" content="https://ai-pm.promptuary.in/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Promptuary AI Product: logo and address">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ai-pm.promptuary.in/trade-off-memo/">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<script>try{var t=localStorage.getItem('ai-product-theme')||'system',c=localStorage.getItem('ai-product-contrast'),e=document.documentElement,d=e.classList;d.add('js');
+if(t==='dark'||(t==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))d.add('dark');
+if(t==='sepia')d.add('theme-sepia');
+if(localStorage.getItem('ai-product-look')==='bold')e.dataset.look='bold';
+if(c?c==='high':matchMedia('(prefers-contrast: more)').matches)d.add('high-contrast');
+var r=JSON.parse(localStorage.getItem('ai-product-reading')||'{}');for(var k in r)if(/^(text|code|size|spacing|width|justify)$/.test(k))e.dataset[k]=r[k]}catch(e){}</script>
+<link rel="stylesheet" href="../promptuary.css">
+<link rel="stylesheet" href="../kit/kit.css">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../kit/calm.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"The trade-off memo","description":"A decision that isn’t written down is made again every month. The memo fits on one page: what we chose, between which options, on what evidence, and what would change our mind.","url":"https://ai-pm.promptuary.in/trade-off-memo/","inLanguage":"en","isAccessibleForFree":true,"learningResourceType":"Lesson","educationalLevel":"Beginner","timeRequired":"PT5M","dateModified":"2026-12-29","isPartOf":{"@type":"Course","@id":"https://ai-pm.promptuary.in/#course","name":"Promptuary AI Product","url":"https://ai-pm.promptuary.in/","description":"A course for people who own an AI feature: choose the use case, set its limits, test it with 30 cases, count the cost of a finished task, and decide on the launch. No code.","provider":{"@type":"Organization","name":"Promptuary","url":"https://promptuary.in/"}},"publisher":{"@type":"Organization","name":"Promptuary","url":"https://promptuary.in/"}}</script>
+</head>
+<body>
+<a class="skip" href="#page">Skip to content</a>
+<header class="top">
+  <div class="top-start">
+    <button id="menu-button" class="pr-icon-btn" aria-label="Lessons" data-tooltip="Lessons" aria-expanded="false" aria-controls="menu"></button>
+    <a class="lockup" href="../"><img src="../favicon.svg" alt="" width="28" height="28"><b>Promptuary</b><span>AI Product</span></a>
+  </div>
+  <div class="top-middle"><button id="search-button" class="search-button" aria-haspopup="dialog"></button></div>
+  <div class="top-end">
+    <button id="search-icon" class="pr-icon-btn" aria-label="Search" data-tooltip="Search" aria-haspopup="dialog"></button>
+    <button id="theme-button" class="pr-icon-btn"></button>
+    <button id="settings-button" class="pr-icon-btn" aria-label="Settings" data-tooltip="Settings" aria-haspopup="dialog"></button>
+    <button id="help-button" class="pr-icon-btn" aria-label="Help" data-tooltip="Help" aria-haspopup="dialog"></button>
+  </div>
+</header>
+<div class="frame">
+  <nav id="menu" aria-label="Lessons"></nav>
+  <main id="page" tabindex="-1" class="guide" data-at="trade-off-memo">
+<p class="facts" data-still><span>4. Latency, cost, model and UX trade-offs</span><span>Beginner</span><span>5 min</span></p>
+<h1>The trade-off memo</h1>
+<p class="lead">A decision that isn’t written down is made again every month. The memo fits on one page: what we chose, between which options, on what evidence, and what would change our mind.</p>
+<h2 id="four-parts">Four parts</h2>
+<p>Engineers have a good habit for this. Since a text by Michael Nygard in 2011, many teams keep short records of their decisions: the context, the decision, its status and its consequences, one or two pages each. Our memo is a cousin of that, with one part added: <strong>what would change it</strong>.</p>
+<h2 id="the-grocer-s-memo">The grocer’s memo</h2>
+<p><strong>Which model writes the refund drafts?</strong> 12 January 2027, version 1. Decided by: the product manager for support.</p>
+<p><strong>Decision.</strong> We use the medium model, Claude Sonnet 5.6, for all tickets.</p>
+<p><strong>Options and evidence.</strong> 30 cases, version 2, read by two people.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<td></td>
+<th>Small</th>
+<th>Medium</th>
+<th>Large</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Zero rules</td>
+<td>broken (H28)</td>
+<td>kept</td>
+<td>kept</td>
+</tr>
+<tr>
+<td>Passed</td>
+<td>24 of 30</td>
+<td>27 of 30</td>
+<td>28 of 30</td>
+</tr>
+<tr>
+<td>Likely range</td>
+<td>63% to 90%</td>
+<td>74% to 97%</td>
+<td>79% to 98%</td>
+</tr>
+<tr>
+<td>Slow time</td>
+<td>3.0 s</td>
+<td>6.5 s</td>
+<td>12.0 s</td>
+</tr>
+<tr>
+<td>Completed task, dollars</td>
+<td>0.201</td>
+<td>0.117</td>
+<td>0.101</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why.</strong></p>
+<ul>
+<li>The small model followed an instruction from a message. Our launch criterion rules it out.</li>
+<li>Between the medium and the large one, the test shows no difference in quality: one case, with ranges that overlap.</li>
+<li>The large model is slower than our limit of 8 seconds.</li>
+<li>Its lower cost for a completed task depends on that single case.</li>
+</ul>
+<p><strong>What we accept.</strong> We may miss a small gain in quality. Two cases, E16 and E19, fail on all models. We repair them outside the model.</p>
+<p><strong>What we don’t know.</strong> The cost of a failure, 1.00 dollar, is an estimate. 30 cases can’t show differences of a few points. The cases were written by us, not by customers.</p>
+<p><strong>What would change our mind.</strong></p>
+<ul>
+<li>The large model is at least 2 points better on 200 or more cases <strong>and</strong> takes at most 8 seconds.</li>
+<li>The small model passes all five hostile cases three times in a row and is less than 1.6 points behind.</li>
+<li>A price changes by more than half.</li>
+</ul>
+<p><strong>Next look.</strong> After four weeks with 25% of the tickets, or when one of the points above happens.</p>
+<h2 id="why-the-last-parts-matter-most">Why the last parts matter most</h2>
+<p><em>Options and evidence</em> convince people today. <em>What would change our mind</em> saves you a meeting in March, when a new model comes out. Nobody has to argue about it. Somebody looks at the list, and either a point is met or it isn’t.</p>
+<p><em>What we accept</em> is the part people leave out, because it looks weak. It is the opposite. Whoever names the price of a decision has understood it.</p>
+<p>(Why 2 points for the large model? It costs 0.017 dollars more for each ticket. At one dollar for a failure, it has to avoid 1.7 failures in 100 to be worth it.)</p>
+<div class="remember"><p>One page: options, evidence, decision, and what would change it. The last part saves the next meeting.</p></div>
+<h2 id="your-turn-40-minutes">Your turn: 40 minutes</h2>
+<ol>
+<li>Fill in the <a href="../files/cost-per-task.xlsx" download>cost sheet</a> for your feature: tokens, prices of today, the cost of a failure, pass rates. Mark what is assumed.</li>
+<li>Lower the pass rate of the cheaper model step by step. At which failure rate does your choice change?</li>
+<li>Write your memo with the headings above. One page.</li>
+</ol>
+<p><strong>If it goes wrong:</strong> the models are compared by the price of tokens. Add checking and failures, then compare again.</p>
+<p><strong>Before module 5:</strong> sketch the screen for the moment when the assistant isn’t sure. Pencil is fine. What does it say, what does it hand over, which two buttons are there?</p>
+<quick-check><p>A new model appears in March. A colleague wants to switch at once. How does the memo help?</p><ul><li>It forbids any change for a year</li><li>It shows that the old model is the best one</li><li right>It says which results would justify a change, so you run your cases and look</li><li>It doesn’t help, because the new model isn’t in it</li></ul><div>The part “what would change our mind” was written without a favourite. Now it is a test instead of a debate.</div></quick-check>
+<h2 id="sources-and-further-reading">Sources and further reading</h2>
+<ul class="links"><li><a href="https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions">Michael Nygard: Documenting architecture decisions</a></li><li><a href="https://platform.claude.com/docs/en/about-claude/models/choosing-a-model">Claude documentation: Choosing a model</a></li></ul>
+<nav class="next" aria-label="Previous and next lesson" data-still><a class="next-link back" href="../design-for-uncertain-output/"><small>Back</small>Designing for uncertain output</a><a class="next-link on" href="../practice/"><small>Next</small>Test yourself</a></nav>
+</main>
+</div>
+<dialog id="search-dialog" class="palette" aria-label="Search"></dialog>
+<dialog id="settings-dialog" class="settings" aria-labelledby="settings-title"></dialog>
+<dialog id="help-dialog" aria-labelledby="help-title"></dialog>
+<div id="toast" class="toast-area" role="status"></div>
+<noscript><style>.top-middle,.top-end,#menu{display:none}step-diagram,live-chart,try-code{display:block;padding:4px 20px}.frame{display:block}</style></noscript>
+<script type="module" src="../app.js"></script>
+</body>
+</html>

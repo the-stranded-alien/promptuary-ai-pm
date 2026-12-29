@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en" data-facet="amber">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The cost of a completed task · AI Product</title>
+<meta name="description" content="A small model costs one twentieth of a medium one. In our example, it is still twice as expensive. The reason is in one short formula, and it changes how you…">
+<meta name="application-name" content="AI Product">
+<meta name="apple-mobile-web-app-title" content="AI Product">
+<meta property="og:site_name" content="Promptuary AI Product">
+<meta property="og:title" content="The cost of a completed task · Promptuary AI Product">
+<meta property="og:description" content="A small model costs one twentieth of a medium one. In our example, it is still twice as expensive. The reason is in one short formula, and it changes how you…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ai-pm.promptuary.in/cost-per-completed-task/">
+<meta property="og:image" content="https://ai-pm.promptuary.in/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Promptuary AI Product: logo and address">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ai-pm.promptuary.in/cost-per-completed-task/">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<script>try{var t=localStorage.getItem('ai-product-theme')||'system',c=localStorage.getItem('ai-product-contrast'),e=document.documentElement,d=e.classList;d.add('js');
+if(t==='dark'||(t==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))d.add('dark');
+if(t==='sepia')d.add('theme-sepia');
+if(localStorage.getItem('ai-product-look')==='bold')e.dataset.look='bold';
+if(c?c==='high':matchMedia('(prefers-contrast: more)').matches)d.add('high-contrast');
+var r=JSON.parse(localStorage.getItem('ai-product-reading')||'{}');for(var k in r)if(/^(text|code|size|spacing|width|justify)$/.test(k))e.dataset[k]=r[k]}catch(e){}</script>
+<link rel="stylesheet" href="../promptuary.css">
+<link rel="stylesheet" href="../kit/kit.css">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../kit/calm.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"The cost of a completed task","description":"A small model costs one twentieth of a medium one. In our example, it is still twice as expensive. The reason is in one short formula, and it changes how you compare models.","url":"https://ai-pm.promptuary.in/cost-per-completed-task/","inLanguage":"en","isAccessibleForFree":true,"learningResourceType":"Lesson","educationalLevel":"Beginner","timeRequired":"PT7M","dateModified":"2026-12-29","isPartOf":{"@type":"Course","@id":"https://ai-pm.promptuary.in/#course","name":"Promptuary AI Product","url":"https://ai-pm.promptuary.in/","description":"A course for people who own an AI feature: choose the use case, set its limits, test it with 30 cases, count the cost of a finished task, and decide on the launch. No code.","provider":{"@type":"Organization","name":"Promptuary","url":"https://promptuary.in/"}},"publisher":{"@type":"Organization","name":"Promptuary","url":"https://promptuary.in/"}}</script>
+</head>
+<body>
+<a class="skip" href="#page">Skip to content</a>
+<header class="top">
+  <div class="top-start">
+    <button id="menu-button" class="pr-icon-btn" aria-label="Lessons" data-tooltip="Lessons" aria-expanded="false" aria-controls="menu"></button>
+    <a class="lockup" href="../"><img src="../favicon.svg" alt="" width="28" height="28"><b>Promptuary</b><span>AI Product</span></a>
+  </div>
+  <div class="top-middle"><button id="search-button" class="search-button" aria-haspopup="dialog"></button></div>
+  <div class="top-end">
+    <button id="search-icon" class="pr-icon-btn" aria-label="Search" data-tooltip="Search" aria-haspopup="dialog"></button>
+    <button id="theme-button" class="pr-icon-btn"></button>
+    <button id="settings-button" class="pr-icon-btn" aria-label="Settings" data-tooltip="Settings" aria-haspopup="dialog"></button>
+    <button id="help-button" class="pr-icon-btn" aria-label="Help" data-tooltip="Help" aria-haspopup="dialog"></button>
+  </div>
+</header>
+<div class="frame">
+  <nav id="menu" aria-label="Lessons"></nav>
+  <main id="page" tabindex="-1" class="guide" data-at="cost-per-completed-task">
+<p class="facts" data-still><span>4. Latency, cost, model and UX trade-offs</span><span>Beginner</span><span>7 min</span></p>
+<h1>The cost of a completed task</h1>
+<p class="lead">A small model costs one twentieth of a medium one. In our example, it is still twice as expensive. The reason is in one short formula, and it changes how you compare models.</p>
+<h2 id="count-finished-work">Count finished work</h2>
+<p>A customer doesn’t want a request to a model. They want a correct reply. So don’t ask what a <em>request</em> costs. Ask what a <strong>completed task</strong> costs.</p>
+<blockquote>
+<p>Cost of a completed task = model cost + share of failures × cost of fixing one</p>
+</blockquote>
+<h2 id="two-models-one-ticket">Two models, one ticket</h2>
+<p>These are <strong>assumptions</strong>, and you will replace them:</p>
+<ul>
+<li>6,000 tokens in and 500 out for each ticket,</li>
+<li>1.00 dollar of staff time to fix one failure,</li>
+<li>the medium model passes 92%, the small one 80%.</li>
+</ul>
+<p>The prices are real: Claude Sonnet 5.6 costs 2.00 dollars in and 10.00 out per million tokens, Claude Haiku 5.5 costs 0.10 and 0.50, both read on 29 December 2026.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<td></td>
+<th>Medium model</th>
+<th>Small model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Model cost of a ticket</td>
+<td>0.0170</td>
+<td>0.0009</td>
+</tr>
+<tr>
+<td>Share of failures</td>
+<td>8%</td>
+<td>20%</td>
+</tr>
+<tr>
+<td>Cost of failures</td>
+<td>0.080</td>
+<td>0.200</td>
+</tr>
+<tr>
+<td><strong>Completed task</strong></td>
+<td><strong>0.097 dollars</strong></td>
+<td><strong>0.201 dollars</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>The small model saves 1.6 cents on each ticket. Then it causes 12 more failures in 100 tickets, and that costs 12 cents a ticket. The cheap model costs <strong>twice as much</strong>.</p>
+<p>Move the sliders. Find the point where the small model wins.</p>
+<live-chart name="cost-per-task" heading="Model cost and the cost of failures"><noscript><p>Model cost and the cost of failures: this chart needs JavaScript.</p></noscript></live-chart>
+<h2 id="when-does-the-cheap-one-win">When does the cheap one win?</h2>
+<p>There is a simple rule. Divide the difference in model cost by the cost of fixing one failure:</p>
+<blockquote>
+<p>(0.0170 − 0.0009) / 1.00 = 0.016</p>
+</blockquote>
+<p>So the small model wins only if its pass rate is less than <strong>1.6 points</strong> lower. 92% against 91%: small. 92% against 90%: medium.</p>
+<p>And if a failure costs only 5 cents, because a person corrects two words and presses Send? Then 1.6 becomes 32 points, and the small model wins easily. <strong>The cost of a failure decides, not the price list.</strong></p>
+<h2 id="do-it-with-your-numbers">Do it with your numbers</h2>
+<p>Open the <a href="../files/cost-per-task.xlsx" download>cost sheet</a>.</p>
+<ol>
+<li>Look at the row “Cost of a completed task”: 0.097 and 0.201.</li>
+<li>Set the pass rate of model B to 91%. Now it wins, just.</li>
+<li>Set it back to 80%, and the cost of fixing a failure to 0.10 in both columns. The small model wins again.</li>
+<li>On the Prices tab, put in the prices of your own provider, with today’s date.</li>
+<li>Put in your own tokens, pass rates and minutes.</li>
+</ol>
+<p><strong>What you should see:</strong> in step 2, 0.097 against 0.091. In step 3, 0.025 against 0.021.</p>
+<h2 id="what-is-a-failure-worth">What is a failure worth?</h2>
+<p>It is the hardest number, and the one that matters most. Take the minutes somebody needs to notice and repair it, times what an hour costs. Add what can’t be repaired: the refund that was promised wrongly, the customer who leaves.</p>
+<p>If you don’t know, use three values: low, likely, high. If the same model wins with all three, you have your answer. If not, you know what to measure next.</p>
+<h2 id="what-goes-wrong">What goes wrong</h2>
+<ul>
+<li><strong>Comparing price lists.</strong> One twentieth sounds like a decision. It is only one of two terms.</li>
+<li><strong>Assumed pass rates that stay assumed.</strong> The 92% and 80% are guesses. The next lesson replaces them.</li>
+<li><strong>Failures nobody notices.</strong> An unnoticed failure costs nothing in the sheet and a lot in real life. That is why somebody reads a sample.</li>
+</ul>
+<div class="remember"><p>Add the cost of failures to the price of the model. The cheaper model often loses.</p></div>
+<quick-check><p>Fixing a failure costs 1 dollar. The small model saves 1.6 cents a ticket, but its pass rate is 5 points lower. Which one is cheaper for a completed task?</p><ul><li>The small one, because it saves on every ticket</li><li>Both are the same</li><li right>The medium one: 5 more failures in 100 cost 5 cents a ticket, and only 1.6 cents are saved</li><li>That can’t be said without the number of tickets</li></ul><div>5 points more failures at 1 dollar are 5 cents for each ticket. The saving is 1.6 cents. The number of tickets multiplies both sides equally.</div></quick-check>
+<h2 id="sources-and-further-reading">Sources and further reading</h2>
+<ul class="links"><li><a href="https://platform.claude.com/docs/en/about-claude/pricing">Claude documentation: Pricing</a></li><li><a href="https://platform.claude.com/docs/en/about-claude/models/choosing-a-model">Claude documentation: Choosing a model</a></li></ul>
+<nav class="next" aria-label="Previous and next lesson" data-still><a class="next-link back" href="../where-money-goes/"><small>Back</small>Where the money goes</a><a class="next-link on" href="../choose-a-model/"><small>Next</small>Choosing a model with your own cases</a></nav>
+</main>
+</div>
+<dialog id="search-dialog" class="palette" aria-label="Search"></dialog>
+<dialog id="settings-dialog" class="settings" aria-labelledby="settings-title"></dialog>
+<dialog id="help-dialog" aria-labelledby="help-title"></dialog>
+<div id="toast" class="toast-area" role="status"></div>
+<noscript><style>.top-middle,.top-end,#menu{display:none}step-diagram,live-chart,try-code{display:block;padding:4px 20px}.frame{display:block}</style></noscript>
+<script type="module" src="../app.js"></script>
+</body>
+</html>

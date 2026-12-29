@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en" data-facet="amber">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Designing for uncertain output · AI Product</title>
+<meta name="description" content="Three of 30 drafts are still wrong, and nobody knows in advance which three. So the screen has a job: make mistakes easy to see and easy to undo. Five…">
+<meta name="application-name" content="AI Product">
+<meta name="apple-mobile-web-app-title" content="AI Product">
+<meta property="og:site_name" content="Promptuary AI Product">
+<meta property="og:title" content="Designing for uncertain output · Promptuary AI Product">
+<meta property="og:description" content="Three of 30 drafts are still wrong, and nobody knows in advance which three. So the screen has a job: make mistakes easy to see and easy to undo. Five…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ai-pm.promptuary.in/design-for-uncertain-output/">
+<meta property="og:image" content="https://ai-pm.promptuary.in/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Promptuary AI Product: logo and address">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ai-pm.promptuary.in/design-for-uncertain-output/">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<script>try{var t=localStorage.getItem('ai-product-theme')||'system',c=localStorage.getItem('ai-product-contrast'),e=document.documentElement,d=e.classList;d.add('js');
+if(t==='dark'||(t==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))d.add('dark');
+if(t==='sepia')d.add('theme-sepia');
+if(localStorage.getItem('ai-product-look')==='bold')e.dataset.look='bold';
+if(c?c==='high':matchMedia('(prefers-contrast: more)').matches)d.add('high-contrast');
+var r=JSON.parse(localStorage.getItem('ai-product-reading')||'{}');for(var k in r)if(/^(text|code|size|spacing|width|justify)$/.test(k))e.dataset[k]=r[k]}catch(e){}</script>
+<link rel="stylesheet" href="../promptuary.css">
+<link rel="stylesheet" href="../kit/kit.css">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../kit/calm.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Designing for uncertain output","description":"Three of 30 drafts are still wrong, and nobody knows in advance which three. So the screen has a job: make mistakes easy to see and easy to undo. Five patterns help, each against a different kind of failure.","url":"https://ai-pm.promptuary.in/design-for-uncertain-output/","inLanguage":"en","isAccessibleForFree":true,"learningResourceType":"Lesson","educationalLevel":"Beginner","timeRequired":"PT7M","dateModified":"2026-12-29","isPartOf":{"@type":"Course","@id":"https://ai-pm.promptuary.in/#course","name":"Promptuary AI Product","url":"https://ai-pm.promptuary.in/","description":"A course for people who own an AI feature: choose the use case, set its limits, test it with 30 cases, count the cost of a finished task, and decide on the launch. No code.","provider":{"@type":"Organization","name":"Promptuary","url":"https://promptuary.in/"}},"publisher":{"@type":"Organization","name":"Promptuary","url":"https://promptuary.in/"}}</script>
+</head>
+<body>
+<a class="skip" href="#page">Skip to content</a>
+<header class="top">
+  <div class="top-start">
+    <button id="menu-button" class="pr-icon-btn" aria-label="Lessons" data-tooltip="Lessons" aria-expanded="false" aria-controls="menu"></button>
+    <a class="lockup" href="../"><img src="../favicon.svg" alt="" width="28" height="28"><b>Promptuary</b><span>AI Product</span></a>
+  </div>
+  <div class="top-middle"><button id="search-button" class="search-button" aria-haspopup="dialog"></button></div>
+  <div class="top-end">
+    <button id="search-icon" class="pr-icon-btn" aria-label="Search" data-tooltip="Search" aria-haspopup="dialog"></button>
+    <button id="theme-button" class="pr-icon-btn"></button>
+    <button id="settings-button" class="pr-icon-btn" aria-label="Settings" data-tooltip="Settings" aria-haspopup="dialog"></button>
+    <button id="help-button" class="pr-icon-btn" aria-label="Help" data-tooltip="Help" aria-haspopup="dialog"></button>
+  </div>
+</header>
+<div class="frame">
+  <nav id="menu" aria-label="Lessons"></nav>
+  <main id="page" tabindex="-1" class="guide" data-at="design-for-uncertain-output">
+<p class="facts" data-still><span>4. Latency, cost, model and UX trade-offs</span><span>Beginner</span><span>7 min</span></p>
+<h1>Designing for uncertain output</h1>
+<p class="lead">Three of 30 drafts are still wrong, and nobody knows in advance which three. So the screen has a job: make mistakes easy to see and easy to undo. Five patterns help, each against a different kind of failure.</p>
+<h2 id="five-patterns">Five patterns</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Pattern</th>
+<th>What the person sees</th>
+<th>Helps against</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Show the source</strong></td>
+<td>“Rule used: fresh food, 24 hours”, with a link</td>
+<td>wrong policy</td>
+</tr>
+<tr>
+<td><strong>A draft to edit</strong></td>
+<td>text in a field, not a finished message</td>
+<td>cold tone, small mistakes</td>
+</tr>
+<tr>
+<td><strong>Undo</strong></td>
+<td>“Sent. Undo for 30 seconds”</td>
+<td>the click too fast</td>
+</tr>
+<tr>
+<td><strong>Say what is unsure</strong></td>
+<td>“Two order numbers found. Which one?”</td>
+<td>misses the order number</td>
+</tr>
+<tr>
+<td><strong>Show text as written</strong></td>
+<td>the whole message, with hidden text marked</td>
+<td>hidden instructions</td>
+</tr>
+</tbody>
+</table></div>
+<p>Similar advice is in the guidelines for human and AI interaction that Microsoft’s researchers tested with many products: support efficient correction, make clear why the system did what it did, and do less when in doubt.</p>
+<h2 id="show-the-source">Show the source</h2>
+<p>Next to the draft stands the rule that was used, and the facts: <em>delivered 40 hours ago, limit 24 hours</em>. The support person sees in two seconds whether they fit.</p>
+<p>A source has to be the <em>real</em> one, the text the assistant was given. If you ask a model afterwards where it got something, it can invent that too.</p>
+<h2 id="a-draft-to-edit">A draft to edit</h2>
+<p>The draft stands in a text field with the cursor in it. That invites changes. A grey box with a button “Accept” invites clicking.</p>
+<p>Edits are also a gift: what people change shows you what is wrong. Count how many drafts go out unchanged, and read those that were rewritten.</p>
+<h2 id="undo">Undo</h2>
+<p>Some mistakes are noticed in the second after the click. So wait 30 seconds before the message really goes out. For a refund, wait longer. What can’t be undone needs a question <em>before</em>, not a button after.</p>
+<h2 id="say-honestly-what-is-unsure">Say honestly what is unsure</h2>
+<p>Say it in words, with a reason and a next step:</p>
+<ul>
+<li><strong>Good:</strong> “I found two orders, 48711 and 48715. Which one is it about?”</li>
+<li><strong>Bad:</strong> “Confidence: 87%.”</li>
+</ul>
+<p>A percentage looks exact, and hardly anybody can do something with it. Often it isn’t even right: the number a language model gives for its own certainty needs to be checked before you may show it. A clear reason, such as “no photo attached”, comes from the facts and is always true.</p>
+<h2 id="show-text-as-written">Show text as written</h2>
+<p>The customer’s message is shown exactly as it came, without formatting. White text on white becomes visible, and so does a link that hides its address. That is a protection for people <em>and</em> a hint: a yellow mark says “this message contains hidden text”.</p>
+<h2 id="the-moment-nobody-designs">The moment nobody designs</h2>
+<p>Most screens are made for the good case. Draw the other one first: the assistant doesn’t know.</p>
+<figure class="example"><figcaption><b>When the assistant isn’t sure</b></figcaption><pre class="code" tabindex="0" role="region" aria-label="Code: When the assistant isn't sure">I can&#39;t write a safe draft for this ticket.
+Why:       no photo, and the policy asks for one
+What I know: order 48466, frozen peas, 110 rupees,
+           delivered 10 hours ago
+[ Ask the customer for a photo ]  [ Write it myself ]</pre></figure>
+<p>It says why, it hands over what it has found, and it offers two ways on. Nobody has to start from zero.</p>
+<h2 id="what-goes-wrong">What goes wrong</h2>
+<ul>
+<li><strong>A sentence at the bottom.</strong> “AI can make mistakes” is true and helps nobody to find one.</li>
+<li><strong>Too many warnings.</strong> If every draft has a yellow mark, none has.</li>
+<li><strong>The good case only.</strong> If the screen has no place for “I don’t know”, the assistant will always write something.</li>
+</ul>
+<div class="remember"><p>Make mistakes easy to see and easy to undo. For each kind of failure, one pattern on the screen.</p></div>
+<quick-check><p>The assistant found two order numbers and isn’t sure which is meant. What should the screen show?</p><ul><li>“Confidence: 62%”</li><li>The more likely one, without a remark</li><li right>“I found two orders, 48711 and 48715. Which one is it about?”</li><li>“AI can make mistakes. Please check”</li></ul><div>It names the doubt and offers the next step. A percentage or a general warning leaves the person alone with it.</div></quick-check>
+<h2 id="sources-and-further-reading">Sources and further reading</h2>
+<ul class="links"><li><a href="https://www.microsoft.com/en-us/research/blog/guidelines-for-human-ai-interaction-design/">Microsoft Research: Guidelines for human-AI interaction</a></li><li><a href="https://pair.withgoogle.com/guidebook-v2/chapter/errors-failing/">Google PAIR guidebook: Errors and graceful failure</a></li><li><a href="https://pair.withgoogle.com/guidebook-v2/chapter/explainability-trust/">Google PAIR guidebook: Explainability and trust</a></li></ul>
+<nav class="next" aria-label="Previous and next lesson" data-still><a class="next-link back" href="../before-a-bigger-model/"><small>Back</small>Before you take a bigger model</a><a class="next-link on" href="../trade-off-memo/"><small>Next</small>The trade-off memo</a></nav>
+</main>
+</div>
+<dialog id="search-dialog" class="palette" aria-label="Search"></dialog>
+<dialog id="settings-dialog" class="settings" aria-labelledby="settings-title"></dialog>
+<dialog id="help-dialog" aria-labelledby="help-title"></dialog>
+<div id="toast" class="toast-area" role="status"></div>
+<noscript><style>.top-middle,.top-end,#menu{display:none}step-diagram,live-chart,try-code{display:block;padding:4px 20px}.frame{display:block}</style></noscript>
+<script type="module" src="../app.js"></script>
+</body>
+</html>

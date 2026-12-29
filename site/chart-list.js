@@ -13,6 +13,12 @@ export function wilson(passed, cases, z = 1.96) {
   return [Math.max(0, (middle - side) / all), Math.min(1, (middle + side) / all)];
 }
 
+/** Dollars for one ticket with 6,000 tokens in and 500 out. Prices for a million tokens, read on 29 December 2026. */
+export const PRICES = { medium: [2, 10], small: [0.1, 0.5], large: [4, 20] };
+export const modelCost = ([read, written]) => (6000 * read + 500 * written) / 1e6;
+/** What a finished ticket costs: the model, and the repair of the share that fails. */
+export const taskCost = (price, pass, fix) => modelCost(price) + (1 - pass) * fix;
+
 export const CHARTS = {
   "pass-rate-interval": {
     height: 320, sliders: [["cases", "Number of cases", 10, 300, 30, 5], ["rate", "Share that pass, in %", 0, 100, 73]],
@@ -28,6 +34,25 @@ export const CHARTS = {
           series: [ln("Edges of the likely range", edge(1), V()), ln("Edges of the likely range", edge(0), V()), ln("Your range", [[cases, low * 100], [cases, high * 100]], A(), { lineStyle: { width: 8, cap: "round" } }), dot("Your score", [[cases, (passed / cases) * 100]], A())],
         },
         says: `${passed} of ${cases} pass, which is ${pc(passed / cases)}. The true pass rate is likely to be between ${pc(low)} and ${pc(high)}.`,
+      };
+    },
+  },
+  "cost-per-task": {
+    height: 320, sliders: [["medium", "Pass rate of the medium model, in %", 70, 100, 92], ["small", "Pass rate of the small model, in %", 70, 100, 80], ["fix", "Cost of fixing one failure, in dollars", 0.05, 3, 1, 0.05]],
+    draw({ medium, small, fix }) {
+      const names = ["Medium model", "Small model"], rates = [medium / 100, small / 100], price = [PRICES.medium, PRICES.small], all = price.map((p, i) => taskCost(p, rates[i], fix));
+      const bar = (name, data, color) => ({ name, type: "bar", stack: "cost", barWidth: "48%", data, itemStyle: { color, borderColor: css("--ink-line"), borderWidth: 1 } });
+      const gap = ((modelCost(price[0]) - modelCost(price[1])) / fix) * 100, [m, k] = all.map((x) => x.toFixed(3)), who = m === k ? "Both cost the same" : `The ${all[0] < all[1] ? "medium" : "small"} model is cheaper`;
+      return {
+        option: {
+          legend: { top: 0, data: ["Model cost", "Cost of failures"] },
+          tooltip: { trigger: "item", formatter: (p) => `${p.name}<br>${p.seriesName}: ${p.value.toFixed(4)} dollars` },
+          grid: { left: 12, right: 24, top: 60, bottom: 12, containLabel: true },
+          xAxis: { type: "category", data: names, axisTick: { show: false } },
+          yAxis: { type: "value", name: "Dollars for a completed task", nameLocation: "end", nameTextStyle: { align: "left" }, min: 0 },
+          series: [bar("Model cost", price.map(modelCost), V()), bar("Cost of failures", rates.map((r) => (1 - r) * fix), A())],
+        },
+        says: `Medium at ${medium}%: ${m} dollars. Small at ${small}%: ${k} dollars. ${who}. With ${fix.toFixed(2)} dollars for a failure, the small one wins only if it is less than ${gap.toFixed(1)} points behind.`,
       };
     },
   },

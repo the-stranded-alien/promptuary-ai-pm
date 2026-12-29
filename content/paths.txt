@@ -25,6 +25,13 @@ three-graders
 trust-the-judge
 what-30-cases-tell-you
 score-to-launch-criterion
+where-time-goes
+where-money-goes
+cost-per-completed-task
+choose-a-model
+before-a-bigger-model
+design-for-uncertain-output
+trade-off-memo
 
 Only the evaluation set
 Module 3 alone: turn “it should be good” into 30 cases with a verdict.

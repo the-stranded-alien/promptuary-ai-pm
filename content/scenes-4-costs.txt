@@ -1,0 +1,27 @@
+@one-slow-reply
+c 0 0 Request | peas without a photo | you
+o 1 0 Order system | | store
+p 2 0 Policy search | | t
+m 2 1 Model | reads, then writes | v
+s 1 1 Screen | draft for the person | q
+# Seconds so far
+- c>o "0.2 s" ={0.2 on the way} :: An invented example, one slow reply. The request sets off: 0.2 seconds.
+- @o o=bad +{0.9 no answer} :: The order system doesn’t answer in time. *0.9 seconds* lost.
+- @o o=ok +{1.6 second try} :: A second attempt works, after 1.6 seconds. Nobody sees any of this.
+- o>p "order found" p=ok +{0.5 policy} :: Finding the right rule takes 0.5 seconds.
+- p>m "6,000 tokens" m=wait +{1.3 first word} :: The model reads everything before it writes. *1.3 seconds* to the first word.
+- m>s "500 tokens" m=ok s=ok +{2.0 writing;= 6.5 in all} :: Writing takes 2.0 seconds. In all *6.5*, and 2.5 of them were the order system.
+@route-easy-cases
+t 0 0 Ticket | | you
+r 1 0 Sorting rule | easy or not? | t
+s 2 0 Small model | 0.0009 dollars | v
+m 2 1 Medium model | 0.017 dollars | v
+c 1 1 Check | amount, order number | q
+p 0 1 Support person | | you
+- t>r "milk, 68 rupees" :: A ticket arrives. A simple rule looks at it first: one order number, one item, a small amount?
+- r>s "easy" s=ok :: Yes, it’s easy. The *small* model writes the draft, for a twentieth of the price.
+- s>c "draft" c=ok :: A formula checks the amount and the order number.
+- t>r "two orders, angry" fresh :: The next ticket has two order numbers and an angry customer.
+- r>m "not easy" m=ok :: In doubt, it goes to the *medium* model. The rule only has to know what is easy.
+- m>c "draft" c=wait :: The same check for every draft, whoever wrote it.
+- c>p "all drafts" p=ok :: A person reads both. Measure the two groups *separately*, or you won’t see which one fails.

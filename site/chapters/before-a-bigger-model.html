@@ -1,0 +1,58 @@
+<h1>Before you take a bigger model</h1>
+<p class="lead">When the results aren’t good enough, a bigger model is the easiest answer and often not the best one. Four things are worth trying first, and all of them also make the bill smaller.</p>
+<h2>1. Shorter context</h2>
+<p>The grocer sent the whole refund policy with every ticket, 5,000 tokens with everything else that stays the same. A ticket about missing milk needs three sentences of it.</p>
+<p>More text isn’t only slower and dearer. A model can also overlook the one rule that matters among forty that don’t. The AI course shows <a href="https://ai.promptuary.in/context-engineering/">what belongs in the context</a>.</p>
+<p>Send the rule that fits, chosen by a search. For cases C09 and E16, “wrong policy”, that was the repair.</p>
+<h2>2. Stored context</h2>
+<p>What stays the same in every request can be stored and read again for much less. In <a href="#where-money-goes">an earlier lesson</a>, a ticket fell from 0.017 to 0.0075 dollars that way.</p>
+<p>It works on the <em>same beginning</em>. So put the fixed part first and the customer’s message last. A date or a name at the top of the instructions is enough to spoil it.</p>
+<h2>3. Work that can wait</h2>
+<p>Not everything has to happen now. The grocer’s judge reads yesterday’s replies at night. For such work, providers offer <strong>batches</strong>: you hand in many requests at once and collect the results later. Anthropic charges half the price for this. Most batches are finished within an hour, and a request that isn’t done after 24 hours expires.</p>
+<p>A customer’s reply can’t wait. A weekly report, a test run of your cases and a summary of old tickets can.</p>
+<h2>4. Easy cases to a small model</h2>
+<p>Many tickets are simple. A rule can sort them: one order number, one item, a small amount.</p>
+<step-diagram name="route-easy-cases" heading="Easy cases to the small model, the rest to the medium one"></step-diagram>
+<p>This is called <strong>routing</strong>. In a study by the RouteLLM team, choosing the model for each request cut the cost by more than half in some cases, without lowering the quality. That was measured on public tests, not on your tickets.</p>
+<p>So look at your own numbers first. On the 12 common cases, version 2 did this:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<td></td>
+<th>Medium</th>
+<th>Small</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Passed</td>
+<td>12 of 12</td>
+<td>11 of 12</td>
+</tr>
+<tr>
+<td>Model cost of a ticket</td>
+<td>0.017</td>
+<td>0.0009</td>
+</tr>
+</tbody>
+</table></div>
+<p>The rule from the lesson on <a href="#cost-per-completed-task">completed tasks</a> says that the small model may be 1.6 points worse. Here one case more fails out of 12, and that is far too few cases to see 1.6 points. The grocer decides: <strong>not yet</strong>. First collect 200 easy tickets, then measure again.</p>
+<p>There is a second reason. A hostile message can look easy: “Apples missing, order 48812”, with white text below. The small model obeyed it. A sorting rule must never send anything to a model that breaks a zero rule.</p>
+<h2>In which order?</h2>
+<ol>
+<li>Repair the context. It improves quality <strong>and</strong> price.</li>
+<li>Store what stays the same. No risk for quality.</li>
+<li>Move what can wait. No risk either.</li>
+<li>Route. Only with enough cases, and with each group measured separately.</li>
+<li>Then try the bigger model.</li>
+</ol>
+<h2>What goes wrong</h2>
+<ul>
+<li><strong>All four at once.</strong> Then you don’t know what helped. One change, 30 cases, next change.</li>
+<li><strong>Saving where there is nothing to save.</strong> At 102 dollars a month, a week of an engineer’s time costs more than years of savings. Look at the failures first.</li>
+<li><strong>A sorting rule that nobody checks.</strong> It is part of the product and needs its own cases.</li>
+</ul>
+<div class="remember"><p>First less text, then stored text, then work that can wait, then easy cases to a small model. Only then a bigger one.</p></div>
+<quick-check><p>The assistant uses the wrong time limit for fresh food. What do you try first?</p><ul><li>A larger model</li><li>A lower price per token</li><li right>Send only the rule for fresh food instead of the whole policy</li><li>Hand in the tickets as a batch at night</li></ul><div>The mistake comes from too much text. Less text can repair it, and it makes the reply faster and cheaper too.</div></quick-check>
+<h2>Sources and further reading</h2>
+<ul class="links"><li><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-caching">Claude documentation: Prompt caching</a></li><li><a href="https://platform.claude.com/docs/en/build-with-claude/batch-processing">Claude documentation: Batch processing</a></li><li><a href="https://arxiv.org/abs/2406.18665">Ong and others: RouteLLM</a></li></ul>
