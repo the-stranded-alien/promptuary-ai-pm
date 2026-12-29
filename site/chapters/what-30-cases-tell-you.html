@@ -1,0 +1,68 @@
+<h1>What 30 cases can tell you</h1>
+<p class="lead">The first version of the refund assistant passed 22 of 30 cases. That sounds like 73%. But with 30 other cases, the same assistant would have scored something else. A score needs a range.</p>
+<h2>One assistant, many scores</h2>
+<p>Your cases are a small sample of everything customers will write. A few easy ones more, and the score goes up. A few hard ones more, and it goes down.</p>
+<step-diagram name="same-assistant-new-cases" heading="The same assistant, three different scores"></step-diagram>
+<p>This is luck, not quality. You can’t remove it, but you can say how large it is. The usual way is a <strong>95% confidence interval</strong>: the range of true pass rates that fit your result. If you repeated the test many times with new cases, about 95 of 100 such ranges would contain the true rate. The AI course explains <a href="https://ai.promptuary.in/confidence/">confidence intervals</a> in more depth.</p>
+<h2>Read the range, not the score</h2>
+<p>Move the two sliders. Start with the number of cases.</p>
+<live-chart name="pass-rate-interval" heading="What a pass rate can hide"></live-chart>
+<p>Four results to compare:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Result</th>
+<th>Score</th>
+<th>Likely range</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>22 of 30, the first version</td>
+<td>73%</td>
+<td>56% to 86%</td>
+</tr>
+<tr>
+<td>27 of 30</td>
+<td>90%</td>
+<td>74% to 97%</td>
+</tr>
+<tr>
+<td>30 of 30</td>
+<td>100%</td>
+<td>89% to 100%</td>
+</tr>
+<tr>
+<td>90 of 100</td>
+<td>90%</td>
+<td>83% to 94%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two things stand out. A perfect score doesn’t mean a perfect assistant: about one case in nine could still go wrong. And to make the range half as wide, you need about four times as many cases.</p>
+<h2>Work it out in a sheet</h2>
+<p>The Pass rate tab of the <a href="files/eval-set.xlsx">evaluation set</a> does this for you. In your own sheet, put the number of passes in <code>B1</code> and the number of cases in <code>B2</code>. These two formulas give the lower and the upper end, as shares you can show as percentages:</p>
+<figure class="example"><figcaption><b>Lower and upper end of the 95% range</b></figcaption><pre class="code" tabindex="0" role="region" aria-label="Code: Lower and upper end of the 95% range">=(B1+1.92-1.96*SQRT(B1*(B2-B1)/B2+0.96))/(B2+3.84)
+=(B1+1.92+1.96*SQRT(B1*(B2-B1)/B2+0.96))/(B2+3.84)</pre></figure>
+<p>This is the <strong>Wilson interval</strong>. The 1.96 stands for 95%, and the other fixed numbers follow from it. The simpler formula in many textbooks fails here: for 30 of 30, it claims that nothing can ever go wrong.</p>
+<h2>What the grocer can decide</h2>
+<p>Suppose the grocer needs at least 90% before a launch.</p>
+<ul>
+<li><strong>22 of 30: stop.</strong> Even the upper end, 86%, is below 90%. No lucky set of cases explains this away.</li>
+<li><strong>27 of 30: not proved.</strong> The score is exactly 90%, but the range goes from 74% to 97%. The true rate can be well below the bar.</li>
+<li><strong>30 of 30: still not proved.</strong> The lower end is 89%.</li>
+</ul>
+<div class="remember"><p>Thirty cases can stop a bad launch. They can’t prove a good one.</p></div>
+<p>One kind of failure needs no range at all. The first version obeyed an instruction hidden in a customer’s message. Once is enough to know that it can happen.</p>
+<p>So report all of it in two sentences: “Version 1 passed 22 of 30 cases: 73%, with a likely range of 56% to 86%. Eight failed, and one of them obeyed a hidden instruction.”</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><strong>Reporting the score alone.</strong> “We are at 90%” sounds the same for 30 cases and for 3,000.</li>
+<li><strong>Celebrating three more passes.</strong> From 22 to 25 of 30 can be luck. The ranges overlap widely.</li>
+<li><strong>Forgetting who chose the cases.</strong> The range covers luck, and nothing else. The grocer’s set has more hostile messages than a normal day, on purpose. Its pass rate is not a forecast for next month’s tickets.</li>
+<li><strong>Testing on cases you have already fixed.</strong> After many repairs on the same 30, the score says how well you know these 30. Add fresh cases.</li>
+</ul>
+<p>How many cases do you need, then? Thirty are a good start, because you can read every one. Before you trust the assistant with more, collect more. To find out <em>how</em> it fails, Husain and Shankar recommend reading at least 100 real outputs.</p>
+<quick-check><p>The new version passes 30 of 30 cases. What do you tell the launch meeting?</p><ul><li>It makes no mistakes, so we can launch</li><li>Nothing, because 30 cases are too few to learn from</li><li right>We found no failures, but the true pass rate could be as low as 89%</li><li>It is right in 95% of all cases</li></ul><div>A perfect score on 30 cases gives a likely range of 89% to 100%. The 95% describes how the range is made. It isn’t the pass rate.</div></quick-check>
+<h2>Sources and further reading</h2>
+<ul class="links"><li><a href="https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm">NIST/SEMATECH e-Handbook of Statistical Methods: Confidence intervals for a proportion (Wilson)</a></li><li><a href="https://hamel.dev/blog/posts/evals-faq/">Hamel Husain and Shreya Shankar: AI evals FAQ</a></li></ul>

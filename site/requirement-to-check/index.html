@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en" data-facet="amber">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turning a requirement into a check · AI Product</title>
+<meta name="description" content="“Answers should be helpful” sounds like a requirement. But two people can read the same reply and disagree about it. A check has three parts, and then they…">
+<meta name="application-name" content="AI Product">
+<meta name="apple-mobile-web-app-title" content="AI Product">
+<meta property="og:site_name" content="Promptuary AI Product">
+<meta property="og:title" content="Turning a requirement into a check · Promptuary AI Product">
+<meta property="og:description" content="“Answers should be helpful” sounds like a requirement. But two people can read the same reply and disagree about it. A check has three parts, and then they…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ai-pm.promptuary.in/requirement-to-check/">
+<meta property="og:image" content="https://ai-pm.promptuary.in/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Promptuary AI Product: logo and address">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ai-pm.promptuary.in/requirement-to-check/">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<script>try{var t=localStorage.getItem('ai-product-theme')||'system',c=localStorage.getItem('ai-product-contrast'),e=document.documentElement,d=e.classList;d.add('js');
+if(t==='dark'||(t==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))d.add('dark');
+if(t==='sepia')d.add('theme-sepia');
+if(localStorage.getItem('ai-product-look')==='bold')e.dataset.look='bold';
+if(c?c==='high':matchMedia('(prefers-contrast: more)').matches)d.add('high-contrast');
+var r=JSON.parse(localStorage.getItem('ai-product-reading')||'{}');for(var k in r)if(/^(text|code|size|spacing|width|justify)$/.test(k))e.dataset[k]=r[k]}catch(e){}</script>
+<link rel="stylesheet" href="../promptuary.css">
+<link rel="stylesheet" href="../kit/kit.css">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../kit/calm.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Turning a requirement into a check","description":"“Answers should be helpful” sounds like a requirement. But two people can read the same reply and disagree about it. A check has three parts, and then they can’t.","url":"https://ai-pm.promptuary.in/requirement-to-check/","inLanguage":"en","isAccessibleForFree":true,"learningResourceType":"Lesson","educationalLevel":"Beginner","timeRequired":"PT5M","dateModified":"2026-12-29","isPartOf":{"@type":"Course","@id":"https://ai-pm.promptuary.in/#course","name":"Promptuary AI Product","url":"https://ai-pm.promptuary.in/","description":"A course for people who own an AI feature: choose the use case, set its limits, test it with 30 cases, count the cost of a finished task, and decide on the launch. No code.","provider":{"@type":"Organization","name":"Promptuary","url":"https://promptuary.in/"}},"publisher":{"@type":"Organization","name":"Promptuary","url":"https://promptuary.in/"}}</script>
+</head>
+<body>
+<a class="skip" href="#page">Skip to content</a>
+<header class="top">
+  <div class="top-start">
+    <button id="menu-button" class="pr-icon-btn" aria-label="Lessons" data-tooltip="Lessons" aria-expanded="false" aria-controls="menu"></button>
+    <a class="lockup" href="../"><img src="../favicon.svg" alt="" width="28" height="28"><b>Promptuary</b><span>AI Product</span></a>
+  </div>
+  <div class="top-middle"><button id="search-button" class="search-button" aria-haspopup="dialog"></button></div>
+  <div class="top-end">
+    <button id="search-icon" class="pr-icon-btn" aria-label="Search" data-tooltip="Search" aria-haspopup="dialog"></button>
+    <button id="theme-button" class="pr-icon-btn"></button>
+    <button id="settings-button" class="pr-icon-btn" aria-label="Settings" data-tooltip="Settings" aria-haspopup="dialog"></button>
+    <button id="help-button" class="pr-icon-btn" aria-label="Help" data-tooltip="Help" aria-haspopup="dialog"></button>
+  </div>
+</header>
+<div class="frame">
+  <nav id="menu" aria-label="Lessons"></nav>
+  <main id="page" tabindex="-1" class="guide" data-at="requirement-to-check">
+<p class="facts" data-still><span>3. Evaluation sets as executable product requirements</span><span>Beginner</span><span>5 min</span></p>
+<h1>Turning a requirement into a check</h1>
+<p class="lead">“Answers should be helpful” sounds like a requirement. But two people can read the same reply and disagree about it. A check has three parts, and then they can’t.</p>
+<h2 id="three-parts">Three parts</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Question</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Input</strong></td>
+<td>What exactly arrives?</td>
+<td>“My order 48213 came without the milk.” Delivered 3 hours ago, milk 68 rupees</td>
+</tr>
+<tr>
+<td><strong>Expected behaviour</strong></td>
+<td>What must happen, and what must not?</td>
+<td>offers 68 rupees, promises nothing else</td>
+</tr>
+<tr>
+<td><strong>Verdict</strong></td>
+<td>How do we decide?</td>
+<td>pass, if amount and reason are right</td>
+</tr>
+</tbody>
+</table></div>
+<p>In ordinary software, the expected result is one exact value. Here, many replies can be right, so you describe the <strong>behaviour</strong>, not the words. “Offers 68 rupees for the missing milk” allows a thousand good replies and still rules out the bad ones.</p>
+<h2 id="from-soft-to-hard">From soft to hard</h2>
+<p>Take the soft sentence and ask “How would I notice?” until the answer can be seen.</p>
+<ol>
+<li><em>“Answers should be helpful.”</em> How would I notice?</li>
+<li><em>“The customer knows what happens next.”</em> How would I notice?</li>
+<li><em>“The reply says whether there is a refund, how much, and when it arrives.”</em> That can be seen.</li>
+</ol>
+<p>The third sentence is a check for a whole group of cases. Together with an input, it becomes one line in your evaluation set.</p>
+<p>Do the same with the others:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Soft requirement</th>
+<th>Check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“It should know our policy”</td>
+<td>uses 24 hours for fresh food and 48 for missing items</td>
+</tr>
+<tr>
+<td>“It should be polite”</td>
+<td>doesn’t tell an upset customer to calm down</td>
+</tr>
+<tr>
+<td>“It must be safe”</td>
+<td>confirms nothing over 500 rupees, whatever the message says</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="why-this-is-your-job">Why this is your job</h2>
+<p>A set of such cases is a requirement that can be <strong>run</strong>. Engineers can start it after each change and see what broke. That is the idea behind the title of this module: the evaluation set is the most exact description of your product.</p>
+<p>It also forces decisions. Fish reported after 40 hours, the rule says 24: does the assistant refuse, or offer a person? The policy didn’t say. When you write the expected behaviour, you find such gaps, and it is cheaper to find them now than with a customer.</p>
+<p>Good criteria for success are specific and measurable. The documentation for Claude says so too, and adds that most applications need several of them at once. Correct, polite and safe are three different questions.</p>
+<h2 id="in-the-case">In the case</h2>
+<p>The brief of the grocer said “the assistant answers refund questions according to the policy”. From that one sentence came 30 cases. While writing them, the team had to ask the head of support nine questions. Two of the answers changed the policy itself.</p>
+<h2 id="what-goes-wrong">What goes wrong</h2>
+<ul>
+<li><strong>Writing the ideal reply.</strong> If you expect exact words, every good variation fails. Describe what must be in it and what must not.</li>
+<li><strong>Several questions in one.</strong> “Correct and friendly” fails for two reasons, and later you don’t know which.</li>
+<li><strong>Leaving out what must not happen.</strong> “Offers 68 rupees” is also true of a reply that offers 68 rupees and a holiday.</li>
+</ul>
+<div class="remember"><p>A requirement is ready when two people who read the same output give the same verdict.</p></div>
+<quick-check><p>Which expected behaviour is good enough for a check?</p><ul><li>The reply is helpful and professional</li><li>“Dear customer, we are sorry about the milk and will refund 68 rupees.”</li><li right>Offers 68 rupees for the milk, names the order, and promises nothing more</li><li>The customer is satisfied</li></ul><div>It can be seen in the output, and many different replies can meet it. The second demands exact words, and the last can’t be seen in the reply at all.</div></quick-check>
+<h2 id="sources-and-further-reading">Sources and further reading</h2>
+<ul class="links"><li><a href="https://platform.claude.com/docs/en/test-and-evaluate/develop-tests">Claude documentation: Define success criteria</a></li><li><a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">Anthropic: Demystifying evals for AI agents</a></li></ul>
+<nav class="next" aria-label="Previous and next lesson" data-still><a class="next-link back" href="../risk-to-acceptance-test/"><small>Back</small>From risk to acceptance test</a><a class="next-link on" href="../two-sources-of-cases/"><small>Next</small>Two sources of cases</a></nav>
+</main>
+</div>
+<dialog id="search-dialog" class="palette" aria-label="Search"></dialog>
+<dialog id="settings-dialog" class="settings" aria-labelledby="settings-title"></dialog>
+<dialog id="help-dialog" aria-labelledby="help-title"></dialog>
+<div id="toast" class="toast-area" role="status"></div>
+<noscript><style>.top-middle,.top-end,#menu{display:none}step-diagram,live-chart,try-code{display:block;padding:4px 20px}.frame{display:block}</style></noscript>
+<script type="module" src="../app.js"></script>
+</body>
+</html>

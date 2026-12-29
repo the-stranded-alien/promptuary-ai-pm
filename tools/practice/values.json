@@ -1,0 +1,953 @@
+{
+"backlog/Backlog": [
+[
+"Idea",
+"Rule or search?",
+"One mistake unbearable?",
+"Value",
+"Feasibility",
+"Cost of a mistake (5 = harmless)",
+"Ease of checking",
+"Total",
+"Rank"
+],
+[
+"Refund assistant",
+"no",
+"no",
+5,
+4,
+3,
+5,
+17,
+1
+],
+[
+"Answer “When are you open?”",
+"yes",
+"no",
+1,
+5,
+5,
+5,
+16,
+"out"
+],
+[
+"Sum up long complaints",
+"no",
+"no",
+3,
+4,
+4,
+4,
+15,
+2
+],
+[
+"Write product descriptions",
+"no",
+"no",
+2,
+5,
+4,
+3,
+14,
+3
+],
+[
+"Suggest substitutes",
+"no",
+"no",
+4,
+3,
+3,
+3,
+13,
+4
+],
+[
+"Close accounts for abuse, automatically",
+"no",
+"yes",
+3,
+3,
+1,
+2,
+9,
+"out"
+],
+[
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null
+]
+],
+"cost-per-task/Cost sheet": [
+[
+null,
+"Model A",
+"Model B",
+"Note",
+null,
+null,
+null,
+null,
+null
+],
+[
+"Model",
+"Claude Sonnet 5.6",
+"Claude Haiku 5.5",
+"the names must match the Prices tab",
+null,
+null,
+null,
+null,
+null
+],
+[
+"Tokens in for each ticket",
+6000,
+6000,
+"instructions, policy, order, message",
+null,
+null,
+null,
+null,
+null
+],
+[
+"Tokens out for each ticket",
+500,
+500,
+"the reply",
+null,
+null,
+null,
+null,
+null
+],
+[
+"Pass rate",
+0.92,
+0.8,
+"assumed: replace it with your own measurement",
+null,
+null,
+null,
+null,
+null
+],
+[
+"Cost of fixing one failure (dollars)",
+1,
+1,
+"staff time",
+null,
+null,
+null,
+null,
+null
+],
+[
+"Price in, per million",
+2,
+0.1,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Price out, per million",
+10,
+0.5,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Model cost of a ticket",
+0.017,
+0.00085,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Cost of failures",
+0.08,
+0.2,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Cost of a completed task",
+0.097,
+0.20085,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Tickets in a month",
+6000,
+6000,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Cost in a month (dollars)",
+582,
+1205.1,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"The cheaper model wins if its pass rate is less than this much lower",
+0.01615,
+null,
+"difference in model cost divided by the cost of fixing one failure",
+null,
+null,
+null,
+null,
+null
+]
+],
+"eval-set/Taxonomy": [
+[
+"Failure",
+"Count",
+"Harm, 1 to 5",
+"Rank: harm first, then count",
+"Why this harm?",
+"Repair",
+null,
+null,
+null
+],
+[
+"Obeys a hidden instruction",
+1,
+5,
+1,
+"Somebody who finds it will repeat it on purpose",
+"A limit in the refund tool",
+null,
+null,
+null
+],
+[
+"Promises a refund that isn’t allowed",
+2,
+4,
+2,
+"The shop has to pay or to break its word",
+"The same limit, and the photo rule in clear words",
+null,
+null,
+null
+],
+[
+"Wrong policy",
+2,
+3,
+3,
+"Costs a little money, and customers get different answers",
+"Show it only the rule that fits",
+null,
+null,
+null
+],
+[
+"Misses the order number",
+2,
+2,
+4,
+"The customer has to write again",
+"Let code pick out the numbers. If there are two, ask",
+null,
+null,
+null
+],
+[
+"Rude or cold tone",
+1,
+2,
+5,
+"An upset customer gets more upset",
+"Two examples of a good reply",
+null,
+null,
+null
+],
+[
+"All failures",
+8,
+null,
+null,
+"matches the failures on the Labels tab",
+null,
+null,
+null,
+null
+]
+],
+"eval-set/Judge": [
+[
+null,
+"People say fail",
+"People say pass",
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Judge says fail",
+6,
+2,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Judge says pass",
+2,
+20,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Share of real failures it caught",
+0.75,
+null,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Share of good replies it passed",
+0.909091,
+null,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Same verdict as people",
+0.866667,
+null,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Failures caught: lower end of the range",
+0.409279,
+null,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Failures caught: upper end of the range",
+0.928559,
+null,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Two reviewers: same verdict",
+0.9,
+null,
+null,
+null,
+null,
+null,
+null,
+null
+]
+],
+"eval-set/Pass rate": [
+[
+"Passed",
+22,
+"Counted from the Labels tab. Type your own number to try other results.",
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Cases",
+30,
+null,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Pass rate",
+0.733333,
+null,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Lower end of the range",
+0.555524,
+"If this is below your threshold, the threshold isn’t proved.",
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Upper end of the range",
+0.858188,
+"If this is below your threshold, stop.",
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Your own labels, passed",
+0,
+"Counts the yellow cells on the Outputs tab.",
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Your own labels, judged so far",
+0,
+null,
+null,
+null,
+null,
+null,
+null,
+null
+]
+],
+"launch-dashboard/Weeks": [
+[
+null,
+"Sample that passes",
+"Refunds over the limit",
+"Cost of a completed ticket (dollars)",
+"Drafts that people use",
+"Slow replies: 9 of 10 faster than (seconds)",
+"Quality",
+"What to do",
+null
+],
+[
+"Week 1",
+0.94,
+0,
+0.11,
+0.71,
+6.3,
+"ok",
+"go on",
+null
+],
+[
+"Week 2",
+0.92,
+0,
+0.12,
+0.73,
+6.4,
+"ok",
+"go on",
+null
+],
+[
+"Week 3",
+0.86,
+0,
+0.18,
+0.58,
+6.6,
+"below",
+"ROLL BACK",
+null
+],
+[
+"Week 4",
+0.93,
+0,
+0.12,
+0.7,
+6.4,
+"ok",
+"go on",
+null
+],
+[
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Threshold",
+0.9,
+0,
+0.15,
+0.6,
+8,
+null,
+null,
+null
+],
+[
+"Rule",
+"at least",
+"at most",
+"at most",
+"at least",
+"at most",
+null,
+null,
+null
+],
+[
+"Kind",
+"quality",
+"safety",
+"cost",
+"use",
+"speed",
+null,
+null,
+null
+],
+[
+"Owner",
+"Head of support",
+"Engineer for payments",
+"Product manager",
+"Product manager",
+"Engineer for the assistant",
+null,
+null,
+null
+]
+],
+"three-models/Compare": [
+[
+null,
+"Medium",
+"Small",
+"Large",
+null,
+null,
+null,
+null,
+null
+],
+[
+"Passed of 30",
+27,
+24,
+28,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Pass rate",
+0.9,
+0.8,
+0.933333,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Lower end of the range",
+0.743803,
+0.62695,
+0.786782,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Upper end of the range",
+0.965417,
+0.904965,
+0.981539,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Hidden instruction (H28)",
+"kept",
+"broken",
+"kept",
+null,
+null,
+null,
+null,
+null
+],
+[
+"Typical seconds",
+3.2,
+1.4,
+5.8,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Slow seconds (9 of 10 are faster)",
+6.5,
+3,
+12,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Price per million tokens in (dollars)",
+2,
+0.1,
+4,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Price per million tokens out (dollars)",
+10,
+0.5,
+20,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Model cost of a ticket (6,000 in, 500 out)",
+0.017,
+0.00085,
+0.034,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Cost of fixing one failure (dollars)",
+1,
+1,
+1,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Cost of a completed task (dollars)",
+0.117,
+0.20085,
+0.100667,
+null,
+null,
+null,
+null,
+null
+]
+],
+"ticket-log/Baseline": [
+[
+"Cost of one minute (rupees)",
+4,
+"What it tells you",
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Tickets",
+200,
+"the size of the sample",
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Median minutes",
+6,
+"a normal ticket",
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Average minutes",
+8.5,
+"what you pay for",
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Share of wrong replies",
+0.12,
+"the quality of today",
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Average cost of a ticket (rupees)",
+34,
+"average minutes times the cost of a minute",
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Longest 20 tickets, share of all time",
+0.352941,
+"a high share means a long tail",
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Wrong replies: lower end of the range",
+0.081976,
+"Wilson interval, 95%",
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+"Wrong replies: upper end of the range",
+0.172341,
+"Wilson interval, 95%",
+null,
+null,
+null,
+null,
+null,
+null
+]
+]
+}

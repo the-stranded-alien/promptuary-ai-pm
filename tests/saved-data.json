@@ -1,0 +1,51 @@
+{
+ "note": "Written by version 0.1. Never change it: it stands for what people have in their browsers.",
+ "keys": {
+  "read": "ai-product-read",
+  "theme": "ai-product-theme",
+  "contrast": "ai-product-contrast",
+  "backup": "ai-product-last-backup",
+  "reading": "ai-product-reading"
+ },
+ "lessons": [
+  "what-you-will-build",
+  "refund-case",
+  "what-30-cases-tell-you"
+ ],
+ "reading": {
+  "text": "lora",
+  "code": "fira",
+  "size": "large",
+  "spacing": "loose"
+ },
+ "browser": {
+  "ai-product-read": "[\"what-you-will-build\",\"refund-case\",\"what-30-cases-tell-you\"]",
+  "ai-product-theme": "dark",
+  "ai-product-contrast": "high",
+  "ai-product-reading": "{\"text\":\"lora\",\"code\":\"fira\",\"size\":\"large\",\"spacing\":\"loose\"}"
+ },
+ "backup": {
+  "app": "promptuary-ai-pm",
+  "version": 1,
+  "appVersion": "0.1",
+  "createdAt": "2026-12-23T15:58:41.003Z",
+  "counts": {
+   "lessons": 3
+  },
+  "lessons": [
+   "what-you-will-build",
+   "refund-case",
+   "what-30-cases-tell-you"
+  ],
+  "settings": {
+   "theme": "dark",
+   "contrast": "high",
+   "reading": {
+    "text": "lora",
+    "code": "fira",
+    "size": "large",
+    "spacing": "loose"
+   }
+  }
+ }
+}

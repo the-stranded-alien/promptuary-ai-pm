@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en" data-facet="amber">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autonomy for each action, not for the product · AI Product</title>
+<meta name="description" content="“Our assistant is at level 3” says almost nothing. Reading an order is harmless, paying one out is not. Give each action its own level, with a reason.">
+<meta name="application-name" content="AI Product">
+<meta name="apple-mobile-web-app-title" content="AI Product">
+<meta property="og:site_name" content="Promptuary AI Product">
+<meta property="og:title" content="Autonomy for each action, not for the product · Promptuary AI Product">
+<meta property="og:description" content="“Our assistant is at level 3” says almost nothing. Reading an order is harmless, paying one out is not. Give each action its own level, with a reason.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ai-pm.promptuary.in/autonomy-per-action/">
+<meta property="og:image" content="https://ai-pm.promptuary.in/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Promptuary AI Product: logo and address">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ai-pm.promptuary.in/autonomy-per-action/">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<script>try{var t=localStorage.getItem('ai-product-theme')||'system',c=localStorage.getItem('ai-product-contrast'),e=document.documentElement,d=e.classList;d.add('js');
+if(t==='dark'||(t==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))d.add('dark');
+if(t==='sepia')d.add('theme-sepia');
+if(localStorage.getItem('ai-product-look')==='bold')e.dataset.look='bold';
+if(c?c==='high':matchMedia('(prefers-contrast: more)').matches)d.add('high-contrast');
+var r=JSON.parse(localStorage.getItem('ai-product-reading')||'{}');for(var k in r)if(/^(text|code|size|spacing|width|justify)$/.test(k))e.dataset[k]=r[k]}catch(e){}</script>
+<link rel="stylesheet" href="../promptuary.css">
+<link rel="stylesheet" href="../kit/kit.css">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../kit/calm.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Autonomy for each action, not for the product","description":"“Our assistant is at level 3” says almost nothing. Reading an order is harmless, paying one out is not. Give each action its own level, with a reason.","url":"https://ai-pm.promptuary.in/autonomy-per-action/","inLanguage":"en","isAccessibleForFree":true,"learningResourceType":"Lesson","educationalLevel":"Beginner","timeRequired":"PT5M","dateModified":"2026-12-29","isPartOf":{"@type":"Course","@id":"https://ai-pm.promptuary.in/#course","name":"Promptuary AI Product","url":"https://ai-pm.promptuary.in/","description":"A course for people who own an AI feature: choose the use case, set its limits, test it with 30 cases, count the cost of a finished task, and decide on the launch. No code.","provider":{"@type":"Organization","name":"Promptuary","url":"https://promptuary.in/"}},"publisher":{"@type":"Organization","name":"Promptuary","url":"https://promptuary.in/"}}</script>
+</head>
+<body>
+<a class="skip" href="#page">Skip to content</a>
+<header class="top">
+  <div class="top-start">
+    <button id="menu-button" class="pr-icon-btn" aria-label="Lessons" data-tooltip="Lessons" aria-expanded="false" aria-controls="menu"></button>
+    <a class="lockup" href="../"><img src="../favicon.svg" alt="" width="28" height="28"><b>Promptuary</b><span>AI Product</span></a>
+  </div>
+  <div class="top-middle"><button id="search-button" class="search-button" aria-haspopup="dialog"></button></div>
+  <div class="top-end">
+    <button id="search-icon" class="pr-icon-btn" aria-label="Search" data-tooltip="Search" aria-haspopup="dialog"></button>
+    <button id="theme-button" class="pr-icon-btn"></button>
+    <button id="settings-button" class="pr-icon-btn" aria-label="Settings" data-tooltip="Settings" aria-haspopup="dialog"></button>
+    <button id="help-button" class="pr-icon-btn" aria-label="Help" data-tooltip="Help" aria-haspopup="dialog"></button>
+  </div>
+</header>
+<div class="frame">
+  <nav id="menu" aria-label="Lessons"></nav>
+  <main id="page" tabindex="-1" class="guide" data-at="autonomy-per-action">
+<p class="facts" data-still><span>2. Copilot vs agent: autonomy and risk</span><span>Beginner</span><span>5 min</span></p>
+<h1>Autonomy for each action, not for the product</h1>
+<p class="lead">“Our assistant is at level 3” says almost nothing. Reading an order is harmless, paying one out is not. Give each action its own level, with a reason.</p>
+<h2 id="list-the-actions-first">List the actions first</h2>
+<p>Write down everything the assistant could do. Use verbs, and split until each line is a single action. “Handles refunds” is a whole department. “Looks up the order” is an action.</p>
+<p>For the refund assistant, that gives seven. Here is the finished map. You find it in the <a href="../files/autonomy-and-risk.xlsx" download>autonomy and risk sheet</a>.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Action</th>
+<th>Level at launch</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Look up the order</td>
+<td>5, observer</td>
+<td>only reads, and only this one order</td>
+</tr>
+<tr>
+<td>Read the policy</td>
+<td>5, observer</td>
+<td>only reads, nothing personal in it</td>
+</tr>
+<tr>
+<td>Draft a reply</td>
+<td>2, collaborator</td>
+<td>a person changes and sends it</td>
+</tr>
+<tr>
+<td>Send the reply</td>
+<td>4, approver</td>
+<td>can’t be called back, and it is a promise</td>
+</tr>
+<tr>
+<td>Refund up to 500 rupees</td>
+<td>4, approver</td>
+<td>small, but it is money</td>
+</tr>
+<tr>
+<td>Refund more than 500 rupees</td>
+<td>1, operator</td>
+<td>a person does it, the assistant shows the facts</td>
+</tr>
+<tr>
+<td>Change payment details</td>
+<td>not offered</td>
+<td>out of scope: too attractive for fraud</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>This is our judgement, not a standard.</strong> The paper describes the levels for whole agents. Using them for single actions is our way of working with them. Another shop can have good reasons to decide differently. What matters is that there <em>is</em> a reason in each row.</p>
+<h2 id="four-rules-we-used">Four rules we used</h2>
+<ol>
+<li><strong>Reading can run alone</strong>, as long as it is limited to what the task needs. “Look up the order” means the order in this ticket, not any order.</li>
+<li><strong>Everything that leaves the house needs a yes</strong> at the beginning. A reply can’t be taken back, and the customer may rely on it.</li>
+<li><strong>Money has a line.</strong> Below 500 rupees, a person approves with one click. Above, a person does it. The line belongs in the refund tool, not in the prompt.</li>
+<li><strong>What you never want isn’t offered as a tool.</strong> The assistant can’t change payment details, because it has no button for it. That is stronger than any ban.</li>
+</ol>
+<h2 id="the-map-changes-over-time">The map changes over time</h2>
+<p>The column says “level at launch” for a reason. Move an action up when you have measured it, one action at a time.</p>
+<p>For example: “Refund up to 500 rupees” could go from 4 to 5 when 100 approved refunds in a row needed no correction. That is an invented rule, but it has the right form: a number, a count, and one action.</p>
+<p>Three things stay fixed, however good the numbers get: refunds above 500 rupees, payment details, and health complaints.</p>
+<h2 id="how-to-do-it-in-an-hour">How to do it in an hour</h2>
+<ol>
+<li>Write each action on a card. Ask support people what is missing. They know the strange ones, such as “calls the driver”.</li>
+<li>Sort the cards into five piles, plus a pile for “not offered”.</li>
+<li>Give a reason for each. If the only reason is “it would be faster”, go down one level.</li>
+<li>Look at the pile for level 5. For each card, ask: what is the worst that could happen, and who would notice?</li>
+</ol>
+<h2 id="what-goes-wrong">What goes wrong</h2>
+<ul>
+<li><strong>Actions that hide others.</strong> “Updates the order” can mean a new note or a new address. Split it.</li>
+<li><strong>Levels without reasons.</strong> In six months, nobody knows why sending needs approval, and somebody removes it.</li>
+<li><strong>Reading without a limit.</strong> Level 5 for “look up any customer” is a data leak that waits for a clever question.</li>
+</ul>
+<div class="remember"><p>One product, many levels. Give every action its own, and write down why.</p></div>
+<quick-check><p>Why is “change payment details” not offered at all, instead of being forbidden in the prompt?</p><ul><li>Because prompts have a limited length</li><li>Because customers never ask for it</li><li right>Because a tool that doesn’t exist can’t be misused, while a ban in a prompt can fail</li><li>Because it would be too expensive</li></ul><div>The assistant can be talked out of a sentence. It can’t use a button it doesn’t have.</div></quick-check>
+<h2 id="sources-and-further-reading">Sources and further reading</h2>
+<ul class="links"><li><a href="https://arxiv.org/abs/2506.12469">Feng, McDonald and Zhang: Levels of autonomy for AI agents</a></li><li><a href="https://genai.owasp.org/llmrisk/llm062025-excessive-agency/">OWASP: Excessive agency (LLM06:2025)</a></li><li><a href="https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf">OpenAI: A practical guide to building agents</a></li></ul>
+<nav class="next" aria-label="Previous and next lesson" data-still><a class="next-link back" href="../five-autonomy-levels/"><small>Back</small>Five autonomy levels</a><a class="next-link on" href="../size-the-risk/"><small>Next</small>Sizing the risk of an action</a></nav>
+</main>
+</div>
+<dialog id="search-dialog" class="palette" aria-label="Search"></dialog>
+<dialog id="settings-dialog" class="settings" aria-labelledby="settings-title"></dialog>
+<dialog id="help-dialog" aria-labelledby="help-title"></dialog>
+<div id="toast" class="toast-area" role="status"></div>
+<noscript><style>.top-middle,.top-end,#menu{display:none}step-diagram,live-chart,try-code{display:block;padding:4px 20px}.frame{display:block}</style></noscript>
+<script type="module" src="../app.js"></script>
+</body>
+</html>

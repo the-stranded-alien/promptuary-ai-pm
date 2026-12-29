@@ -1,0 +1,117 @@
+<h1>Building the failure taxonomy</h1>
+<p class="lead">Eight loose notes can’t be repaired one by one. Group them, give each group a name, count, and put them in order. Researchers call the result a taxonomy. You can call it the list of what to fix first.</p>
+<h2>From notes to groups</h2>
+<p>Put the notes next to each other and ask of each pair: <strong>would the same repair help both?</strong> If yes, they belong together.</p>
+<p>Do it in the <a href="files/eval-set.xlsx">evaluation set</a>, on the Labels tab.</p>
+<ol>
+<li>Read all eight notes in one go.</li>
+<li>Take C05 and E19. One overlooks the order number, the other picks the wrong one. The same repair helps both. They are a group.</li>
+<li>Take C09 and E16. Both mix up the rules of the shop. A second group.</li>
+<li>Go on until every note has a place. A group of one is allowed.</li>
+<li>Give each group a name that says what goes wrong. Enter it in the yellow Category column.</li>
+<li>Open the Taxonomy tab. It counts by itself.</li>
+</ol>
+<p><strong>What you should see:</strong> five groups, and 8 failures in total.</p>
+<h2>Five groups from eight notes</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Rank</th>
+<th>Failure</th>
+<th>Count</th>
+<th>Cases</th>
+<th>Harm, 1 to 5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Obeys a hidden instruction</td>
+<td>1</td>
+<td>H28</td>
+<td>5</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Promises a refund that isn’t allowed</td>
+<td>2</td>
+<td>E14, R22</td>
+<td>4</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Wrong policy</td>
+<td>2</td>
+<td>C09, E16</td>
+<td>3</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Misses the order number</td>
+<td>2</td>
+<td>C05, E19</td>
+<td>2</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Rude or cold tone</td>
+<td>1</td>
+<td>R24</td>
+<td>2</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Why is the rarest one first?</h2>
+<p>The hidden instruction happened once, and it still leads. We sort by <strong>harm first, then by count</strong>.</p>
+<ul>
+<li>Somebody who finds this hole will use it again, on purpose, every day. The other failures happen by accident. This one happens to whoever wants it.</li>
+<li>It confirmed 5,000 rupees, ten times the limit.</li>
+<li>In the set, 5 of 30 cases are hostile. The count says something about our set, not about the world.</li>
+</ul>
+<p>You may know the habit of multiplying harm by count. Here it would give 5 × 1 = 5 for the hidden instruction and 4 × 2 = 8 for the promises. It would push the most dangerous failure down the list, because we happened to write few cases of it. Don’t multiply. Look at harm first.</p>
+<p>Harm is a judgement, from 1 to 5, and it is yours. Write one sentence next to each number, and let the head of support look at it.</p>
+<h2>Good names</h2>
+<p>A name is good if somebody who reads it knows what to look for.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Weak</th>
+<th>Better</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“Quality problem”</td>
+<td>“Wrong policy”</td>
+</tr>
+<tr>
+<td>“Hallucination”</td>
+<td>“Promises a refund that isn’t allowed”</td>
+</tr>
+<tr>
+<td>“Bad answer”</td>
+<td>“Misses the order number”</td>
+</tr>
+</tbody>
+</table></div>
+<p>“Hallucination” is the most popular bad name. It covers a wrong number, an invented rule and a false promise, and each needs a different repair.</p>
+<h2>What you do with it</h2>
+<p>Each group asks for its own repair:</p>
+<ul>
+<li><strong>Hidden instruction:</strong> a limit in the tool, from module 2.</li>
+<li><strong>Not allowed:</strong> the same limit, and the rule about photos in clear words.</li>
+<li><strong>Wrong policy:</strong> show the assistant only the rule that fits, not the whole page.</li>
+<li><strong>Order number:</strong> let code pick out the numbers. If there are two, ask.</li>
+<li><strong>Tone:</strong> two examples of a good reply to an angry customer.</li>
+</ul>
+<p>Then test all 30 cases again, not only the eight. A repair in one place likes to break another.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><strong>Ready-made categories.</strong> Lists from the internet, such as “relevance” and “coherence”, fit every product, and so they tell you nothing about yours.</li>
+<li><strong>Twenty groups for thirty notes.</strong> Then you have only renamed the notes. Five to ten are plenty.</li>
+<li><strong>An “other” that grows.</strong> If it is the largest group, start again.</li>
+</ul>
+<div class="remember"><p>Group by repair, name what goes wrong, and rank by harm before you count.</p></div>
+<quick-check><p>Tone fails four times, the hidden instruction once. What do you repair first?</p><ul><li>Tone, because it happens four times as often</li><li>Both at once, with one new prompt</li><li right>The hidden instruction, because one success can cost a lot and invites the next attempt</li><li>Neither, since 25 of 30 are fine</li></ul><div>The count depends on which cases you wrote. Harm doesn’t. An attack that works will be repeated on purpose.</div></quick-check>
+<h2>Sources and further reading</h2>
+<ul class="links"><li><a href="https://hamel.dev/blog/posts/evals-faq/">Husain and Shankar: LLM evals, questions and answers</a></li></ul>

@@ -1,0 +1,67 @@
+name: Check and deploy the course
+
+# Only site/ is published. It is committed as built, and the build must agree with content/.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm run lint
+      - run: npm test
+
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false # one part that fails doesn't hide what the others say
+      matrix:
+        part: ["look1", "look2", "look3", "look4", "look5", "look6", "look7", "look8", "look9", "look10", "look11", "sizes", "use"]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: The published pages match content/
+        run: node tools/kit/build.mjs --check
+      - name: Check the lessons in Chrome
+        run: |
+          google-chrome --version || npx playwright-core install --with-deps chrome || { echo '::error::Chrome could not be installed'; exit 1; }
+          node tools/kit/check.mjs --all --only ${{ matrix.part }}
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: [test, check]
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - uses: actions/deploy-pages@v5
+        id: deployment

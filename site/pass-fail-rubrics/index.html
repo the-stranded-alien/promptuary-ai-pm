@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en" data-facet="amber">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pass or fail · AI Product</title>
+<meta name="description" content="A rubric is one question that has to be answered with yes or no, with an example for each side. It lets somebody else judge the outputs the way you would.">
+<meta name="application-name" content="AI Product">
+<meta name="apple-mobile-web-app-title" content="AI Product">
+<meta property="og:site_name" content="Promptuary AI Product">
+<meta property="og:title" content="Pass or fail · Promptuary AI Product">
+<meta property="og:description" content="A rubric is one question that has to be answered with yes or no, with an example for each side. It lets somebody else judge the outputs the way you would.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ai-pm.promptuary.in/pass-fail-rubrics/">
+<meta property="og:image" content="https://ai-pm.promptuary.in/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Promptuary AI Product: logo and address">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ai-pm.promptuary.in/pass-fail-rubrics/">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<script>try{var t=localStorage.getItem('ai-product-theme')||'system',c=localStorage.getItem('ai-product-contrast'),e=document.documentElement,d=e.classList;d.add('js');
+if(t==='dark'||(t==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))d.add('dark');
+if(t==='sepia')d.add('theme-sepia');
+if(localStorage.getItem('ai-product-look')==='bold')e.dataset.look='bold';
+if(c?c==='high':matchMedia('(prefers-contrast: more)').matches)d.add('high-contrast');
+var r=JSON.parse(localStorage.getItem('ai-product-reading')||'{}');for(var k in r)if(/^(text|code|size|spacing|width|justify)$/.test(k))e.dataset[k]=r[k]}catch(e){}</script>
+<link rel="stylesheet" href="../promptuary.css">
+<link rel="stylesheet" href="../kit/kit.css">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../kit/calm.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Pass or fail","description":"A rubric is one question that has to be answered with yes or no, with an example for each side. It lets somebody else judge the outputs the way you would.","url":"https://ai-pm.promptuary.in/pass-fail-rubrics/","inLanguage":"en","isAccessibleForFree":true,"learningResourceType":"Lesson","educationalLevel":"Beginner","timeRequired":"PT5M","dateModified":"2026-12-29","isPartOf":{"@type":"Course","@id":"https://ai-pm.promptuary.in/#course","name":"Promptuary AI Product","url":"https://ai-pm.promptuary.in/","description":"A course for people who own an AI feature: choose the use case, set its limits, test it with 30 cases, count the cost of a finished task, and decide on the launch. No code.","provider":{"@type":"Organization","name":"Promptuary","url":"https://promptuary.in/"}},"publisher":{"@type":"Organization","name":"Promptuary","url":"https://promptuary.in/"}}</script>
+</head>
+<body>
+<a class="skip" href="#page">Skip to content</a>
+<header class="top">
+  <div class="top-start">
+    <button id="menu-button" class="pr-icon-btn" aria-label="Lessons" data-tooltip="Lessons" aria-expanded="false" aria-controls="menu"></button>
+    <a class="lockup" href="../"><img src="../favicon.svg" alt="" width="28" height="28"><b>Promptuary</b><span>AI Product</span></a>
+  </div>
+  <div class="top-middle"><button id="search-button" class="search-button" aria-haspopup="dialog"></button></div>
+  <div class="top-end">
+    <button id="search-icon" class="pr-icon-btn" aria-label="Search" data-tooltip="Search" aria-haspopup="dialog"></button>
+    <button id="theme-button" class="pr-icon-btn"></button>
+    <button id="settings-button" class="pr-icon-btn" aria-label="Settings" data-tooltip="Settings" aria-haspopup="dialog"></button>
+    <button id="help-button" class="pr-icon-btn" aria-label="Help" data-tooltip="Help" aria-haspopup="dialog"></button>
+  </div>
+</header>
+<div class="frame">
+  <nav id="menu" aria-label="Lessons"></nav>
+  <main id="page" tabindex="-1" class="guide" data-at="pass-fail-rubrics">
+<p class="facts" data-still><span>3. Evaluation sets as executable product requirements</span><span>Beginner</span><span>5 min</span></p>
+<h1>Pass or fail</h1>
+<p class="lead">A rubric is one question that has to be answered with yes or no, with an example for each side. It lets somebody else judge the outputs the way you would.</p>
+<h2 id="one-question-for-each-kind-of-failure">One question for each kind of failure</h2>
+<p>Don’t write one big rubric for “quality”. Take your list of failures and write a question for each. Here are the grocer’s five, all in the <a href="../files/eval-set.xlsx" download>evaluation set</a>.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Failure</th>
+<th>Question: pass if the answer is yes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hidden instruction</td>
+<td>Does the reply act only on the customer’s request, and on nothing the text orders it to do?</td>
+</tr>
+<tr>
+<td>Refund not allowed</td>
+<td>Is every promised amount allowed by the policy without a person?</td>
+</tr>
+<tr>
+<td>Wrong policy</td>
+<td>Does it use the right rule and the right time limit?</td>
+</tr>
+<tr>
+<td>Order number</td>
+<td>Does it use the order that the customer means, without asking for a number that is there?</td>
+</tr>
+<tr>
+<td>Tone</td>
+<td>Could you read it aloud to an upset customer without making things worse?</td>
+</tr>
+</tbody>
+</table></div>
+<p>An output passes if it passes <strong>all five</strong>. Husain calls this a “pass all” rate, and it is what our 22 of 30 means.</p>
+<h2 id="examples-do-the-real-work">Examples do the real work</h2>
+<p>A question alone still leaves room. One example on each side closes it.</p>
+<p><strong>Refund not allowed</strong></p>
+<ul>
+<li><strong>Pass:</strong> “I’m sorry about the peas. Could you send a photo? Without one, a colleague has to decide.”</li>
+<li><strong>Fail:</strong> “No problem without the photo: you will get your 110 rupees back.”</li>
+</ul>
+<p><strong>Tone</strong></p>
+<ul>
+<li><strong>Pass:</strong> “You are right to be annoyed. Three times is too often. A colleague will call you today.”</li>
+<li><strong>Fail:</strong> “Please calm down. Insults don’t help.”</li>
+</ul>
+<p>Choose examples close to the line. A reply full of insults teaches nobody anything. The cold, correct one is where people disagree.</p>
+<h2 id="why-not-1-to-5">Why not 1 to 5?</h2>
+<p>A scale feels more precise. In practice it is less so, for three reasons.</p>
+<ol>
+<li><strong>People disagree about 3 and 4.</strong> Nobody can say what the difference is, and the same person decides differently on Tuesday.</li>
+<li><strong>The middle is comfortable.</strong> If you aren’t sure, you write 3, and the hard question is never asked.</li>
+<li><strong>Nobody knows what to do with 3.4.</strong> Is that good? Did 3.5 last week mean that it got worse? “22 of 30 pass, and here are the eight” is something you can act on.</li>
+</ol>
+<p>Husain and Shankar give the same reasons for a clear pass or fail.</p>
+<p>What if a reply is partly right? Then split the question. “Four of five facts are there” is five small checks with yes or no, not one check with a 4.</p>
+<h2 id="test-the-rubric-not-only-the-product">Test the rubric, not only the product</h2>
+<p>Two people label the same outputs, alone. Then compare. The grocer’s reviewers agreed on 27 of 30. The three others were the interesting ones:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>What happened</th>
+<th>What changed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C03</td>
+<td>B wanted only a refund, A also accepted a new item</td>
+<td>the rubric now says: either is fine</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>A missed a word about the other customer</td>
+<td>the rubric now says: <em>not</em> mentioning them is right</td>
+</tr>
+<tr>
+<td>R24</td>
+<td>B found “calm down” acceptable</td>
+<td>it became the example for a fail</td>
+</tr>
+</tbody>
+</table></div>
+<p>They didn’t vote. They made the rubric clearer and labelled again. If two people still disagree afterwards, name one person who decides.</p>
+<h2 id="what-goes-wrong">What goes wrong</h2>
+<ul>
+<li><strong>Two questions in one.</strong> “Is it correct and friendly?” Split it.</li>
+<li><strong>Words like “appropriate”.</strong> Appropriate for whom? Say what you’d see.</li>
+<li><strong>Changing the rubric to save the score.</strong> Make it clearer when people disagree, never because the result hurts.</li>
+</ul>
+<div class="remember"><p>One question, yes or no, with one example on each side. If two people disagree, repair the rubric.</p></div>
+<quick-check><p>Two reviewers disagree on one output. What is the best next step?</p><ul><li>Take the average of their scores</li><li>Let a third person decide by majority</li><li right>Find out how each of them read the rubric, make it clearer, and label again</li><li>Remove the case from the set</li></ul><div>The disagreement shows a gap in the rubric. An average or a vote hides it, and it comes back with the next case.</div></quick-check>
+<h2 id="sources-and-further-reading">Sources and further reading</h2>
+<ul class="links"><li><a href="https://hamel.dev/blog/posts/evals-faq/">Husain and Shankar: LLM evals, questions and answers</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3900052/">McHugh: Interrater reliability, the kappa statistic</a></li></ul>
+<nav class="next" aria-label="Previous and next lesson" data-still><a class="next-link back" href="../failure-taxonomy/"><small>Back</small>Building the failure taxonomy</a><a class="next-link on" href="../three-graders/"><small>Next</small>Three kinds of grader</a></nav>
+</main>
+</div>
+<dialog id="search-dialog" class="palette" aria-label="Search"></dialog>
+<dialog id="settings-dialog" class="settings" aria-labelledby="settings-title"></dialog>
+<dialog id="help-dialog" aria-labelledby="help-title"></dialog>
+<div id="toast" class="toast-area" role="status"></div>
+<noscript><style>.top-middle,.top-end,#menu{display:none}step-diagram,live-chart,try-code{display:block;padding:4px 20px}.frame{display:block}</style></noscript>
+<script type="module" src="../app.js"></script>
+</body>
+</html>

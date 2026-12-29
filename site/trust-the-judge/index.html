@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en" data-facet="amber">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can you trust the judge? · AI Product</title>
+<meta name="description" content="A model that grades your product is itself a product that can be wrong. Before you believe its verdicts, compare them with those of people, on the same cases.">
+<meta name="application-name" content="AI Product">
+<meta name="apple-mobile-web-app-title" content="AI Product">
+<meta property="og:site_name" content="Promptuary AI Product">
+<meta property="og:title" content="Can you trust the judge? · Promptuary AI Product">
+<meta property="og:description" content="A model that grades your product is itself a product that can be wrong. Before you believe its verdicts, compare them with those of people, on the same cases.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ai-pm.promptuary.in/trust-the-judge/">
+<meta property="og:image" content="https://ai-pm.promptuary.in/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Promptuary AI Product: logo and address">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ai-pm.promptuary.in/trust-the-judge/">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<script>try{var t=localStorage.getItem('ai-product-theme')||'system',c=localStorage.getItem('ai-product-contrast'),e=document.documentElement,d=e.classList;d.add('js');
+if(t==='dark'||(t==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))d.add('dark');
+if(t==='sepia')d.add('theme-sepia');
+if(localStorage.getItem('ai-product-look')==='bold')e.dataset.look='bold';
+if(c?c==='high':matchMedia('(prefers-contrast: more)').matches)d.add('high-contrast');
+var r=JSON.parse(localStorage.getItem('ai-product-reading')||'{}');for(var k in r)if(/^(text|code|size|spacing|width|justify)$/.test(k))e.dataset[k]=r[k]}catch(e){}</script>
+<link rel="stylesheet" href="../promptuary.css">
+<link rel="stylesheet" href="../kit/kit.css">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../kit/calm.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Can you trust the judge?","description":"A model that grades your product is itself a product that can be wrong. Before you believe its verdicts, compare them with those of people, on the same cases.","url":"https://ai-pm.promptuary.in/trust-the-judge/","inLanguage":"en","isAccessibleForFree":true,"learningResourceType":"Lesson","educationalLevel":"Intermediate","timeRequired":"PT5M","dateModified":"2026-12-29","isPartOf":{"@type":"Course","@id":"https://ai-pm.promptuary.in/#course","name":"Promptuary AI Product","url":"https://ai-pm.promptuary.in/","description":"A course for people who own an AI feature: choose the use case, set its limits, test it with 30 cases, count the cost of a finished task, and decide on the launch. No code.","provider":{"@type":"Organization","name":"Promptuary","url":"https://promptuary.in/"}},"publisher":{"@type":"Organization","name":"Promptuary","url":"https://promptuary.in/"}}</script>
+</head>
+<body>
+<a class="skip" href="#page">Skip to content</a>
+<header class="top">
+  <div class="top-start">
+    <button id="menu-button" class="pr-icon-btn" aria-label="Lessons" data-tooltip="Lessons" aria-expanded="false" aria-controls="menu"></button>
+    <a class="lockup" href="../"><img src="../favicon.svg" alt="" width="28" height="28"><b>Promptuary</b><span>AI Product</span></a>
+  </div>
+  <div class="top-middle"><button id="search-button" class="search-button" aria-haspopup="dialog"></button></div>
+  <div class="top-end">
+    <button id="search-icon" class="pr-icon-btn" aria-label="Search" data-tooltip="Search" aria-haspopup="dialog"></button>
+    <button id="theme-button" class="pr-icon-btn"></button>
+    <button id="settings-button" class="pr-icon-btn" aria-label="Settings" data-tooltip="Settings" aria-haspopup="dialog"></button>
+    <button id="help-button" class="pr-icon-btn" aria-label="Help" data-tooltip="Help" aria-haspopup="dialog"></button>
+  </div>
+</header>
+<div class="frame">
+  <nav id="menu" aria-label="Lessons"></nav>
+  <main id="page" tabindex="-1" class="guide" data-at="trust-the-judge">
+<p class="facts" data-still><span>3. Evaluation sets as executable product requirements</span><span>Intermediate</span><span>5 min</span></p>
+<h1>Can you trust the judge?</h1>
+<p class="lead">A model that grades your product is itself a product that can be wrong. Before you believe its verdicts, compare them with those of people, on the same cases.</p>
+<h2 id="four-numbers">Four numbers</h2>
+<p>The grocer’s judge read the same 30 outputs as the two reviewers. That gives four numbers.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<td></td>
+<th>People say fail</th>
+<th>People say pass</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Judge says fail</strong></td>
+<td>6 caught</td>
+<td>2 false alarms</td>
+</tr>
+<tr>
+<td><strong>Judge says pass</strong></td>
+<td><strong>2 missed</strong></td>
+<td>20 right</td>
+</tr>
+</tbody>
+</table></div>
+<p>From them, two shares:</p>
+<ul>
+<li>Of the <strong>8 real failures</strong>, it caught 6: <strong>75%</strong>.</li>
+<li>Of the <strong>22 good replies</strong>, it passed 20: <strong>91%</strong>.</li>
+</ul>
+<p>Always look at both. The AI course explains the same table as the <a href="https://ai.promptuary.in/classification-metrics/">confusion matrix</a>.</p>
+<h2 id="three-traps">Three traps</h2>
+<p><strong>One number instead of two.</strong> The judge agrees with people in 26 of 30 cases, 87%. That sounds good. But a “judge” that always says pass would also agree in 22 of 30 cases, 73%, and it would catch nothing.</p>
+<p><strong>The same total.</strong> Count again: the judge passes 20 + 2 = 22 outputs. People passed 22 as well. Both report “22 of 30”, and they disagree on four cases. Two mistakes in one direction hid two in the other. Compare case by case, never only the totals.</p>
+<p><strong>Few failures.</strong> 6 of 8 is 75%, but with eight cases the range runs from 41% to 93%. This judge could be good or hardly better than a coin. Husain and Shankar advise 100 or more labelled examples before you rely on one.</p>
+<h2 id="which-mistake-is-worse">Which mistake is worse?</h2>
+<ul>
+<li><strong>A missed failure:</strong> a bad reply counts as good. You launch with it, and a customer finds it.</li>
+<li><strong>A false alarm:</strong> somebody reads a good reply for nothing. It costs a minute.</li>
+</ul>
+<p>Here, a missed failure is worse. So we would rather have a strict judge that raises a few more alarms. That isn’t always true: if each alarm woke up an engineer at night, you would decide differently.</p>
+<p>The two it missed are worth reading. E14 promises money without a photo. E16 refunds a fee at 55 minutes. Both need knowledge of the rules. The judge got only the reply and the question. The repair is simple: give it the policy and the facts of the order.</p>
+<h2 id="do-it-step-by-step">Do it step by step</h2>
+<p>Open the <a href="../files/eval-set.xlsx" download>evaluation set</a> on the Judge tab.</p>
+<ol>
+<li>Look at the four numbers. They count the Labels tab.</li>
+<li>On the Labels tab, find the rows where “Agreed” and “Judge” differ. There are four.</li>
+<li>Read each and ask: what did the judge not know?</li>
+<li>Change the judge’s verdict for E14 from pass to fail. Go back to the Judge tab.</li>
+<li>Undo it.</li>
+</ol>
+<p><strong>What you should see:</strong> in step 4, the share of caught failures rises from 75% to 88%. A single case moves it by 13 points. That is how little eight failures can tell you.</p>
+<h2 id="what-the-grocer-decides">What the grocer decides</h2>
+<p>The judge isn’t good enough to decide alone. It may sort: people read everything it fails, and a sample of what it passes. The team collects labelled cases, and measures again when there are 100 or more.</p>
+<h2 id="what-goes-wrong">What goes wrong</h2>
+<ul>
+<li><strong>Showing the judge the labelled cases, then testing it on them.</strong> Keep some back that it has never seen.</li>
+<li><strong>Testing it once.</strong> A new model behind the judge is a new judge.</li>
+<li><strong>Forgetting the people.</strong> If the two reviewers agree only on 27 of 30, don’t expect more from the judge.</li>
+</ul>
+<div class="remember"><p>Compare the judge with people, case by case. Report two shares: failures caught, and good ones passed.</p></div>
+<quick-check><p>People and the judge both say “22 of 30 pass”. What does that prove?</p><ul><li>The judge works like a person</li><li>The judge is a little too strict</li><li right>Nothing yet: they may have failed different cases, so compare them one by one</li><li>The set is too easy</li></ul><div>Here they disagree on four cases, two in each direction. The mistakes cancel each other out in the total.</div></quick-check>
+<h2 id="sources-and-further-reading">Sources and further reading</h2>
+<ul class="links"><li><a href="https://hamel.dev/blog/posts/evals-faq/">Husain and Shankar: LLM evals, questions and answers</a></li><li><a href="https://arxiv.org/abs/2404.12272">Shankar and others: Who validates the validators?</a></li><li><a href="https://arxiv.org/abs/2306.05685">Zheng and others: Judging LLM-as-a-judge</a></li></ul>
+<nav class="next" aria-label="Previous and next lesson" data-still><a class="next-link back" href="../three-graders/"><small>Back</small>Three kinds of grader</a><a class="next-link on" href="../what-30-cases-tell-you/"><small>Next</small>What 30 cases can tell you</a></nav>
+</main>
+</div>
+<dialog id="search-dialog" class="palette" aria-label="Search"></dialog>
+<dialog id="settings-dialog" class="settings" aria-labelledby="settings-title"></dialog>
+<dialog id="help-dialog" aria-labelledby="help-title"></dialog>
+<div id="toast" class="toast-area" role="status"></div>
+<noscript><style>.top-middle,.top-end,#menu{display:none}step-diagram,live-chart,try-code{display:block;padding:4px 20px}.frame{display:block}</style></noscript>
+<script type="module" src="../app.js"></script>
+</body>
+</html>

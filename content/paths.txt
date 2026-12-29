@@ -1,0 +1,40 @@
+AI Product Management
+The whole course, from the first idea to the go/no-go decision.
+what-you-will-build
+refund-case
+when-output-varies
+problems-that-suit-ai
+score-a-backlog
+value-hypothesis
+baseline-before-build
+ai-feature-brief
+assistant-copilot-agent
+five-autonomy-levels
+autonomy-per-action
+size-the-risk
+how-agents-fail
+a-malicious-ticket
+risk-to-acceptance-test
+requirement-to-check
+two-sources-of-cases
+design-30-cases
+read-the-outputs
+failure-taxonomy
+pass-fail-rubrics
+three-graders
+trust-the-judge
+what-30-cases-tell-you
+score-to-launch-criterion
+
+Only the evaluation set
+Module 3 alone: turn “it should be good” into 30 cases with a verdict.
+requirement-to-check
+two-sources-of-cases
+design-30-cases
+read-the-outputs
+failure-taxonomy
+pass-fail-rubrics
+three-graders
+trust-the-judge
+what-30-cases-tell-you
+score-to-launch-criterion

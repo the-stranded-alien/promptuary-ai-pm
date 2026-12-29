@@ -1,0 +1,51 @@
+@launch-pack
+a 0 0 Worth building? | 1. feature brief | t
+b 0 1 What alone? | 2. autonomy and risk map | c
+c 0 2 Good enough? | 3. the 30-case set | v
+d 2 0 What does it cost? | 4. cost of a task | m
+e 2 1 Can we stop it? | 5. gates and rollback | t
+g 1 1 Go or no-go | one page, on Friday | q
+~ c>g d>g
+- a>g "brief" a=ok :: *Is it worth building?* Module 1 answers with a feature brief: a user, a number today, a number we want, and a date.
+- b>g "limits" b=ok :: *What may it do alone?* Module 2 gives each action a level, a control and a test.
+- c>g "30 cases" c=ok :: *Does it work well enough?* Module 3 answers with 30 cases, each with a verdict.
+- d>g "cost" d=ok :: *What does each task cost?* Module 4 counts checking and mistakes, not only the model.
+- e>g "stop plan" e=ok :: *Can we stop it quickly?* Module 5 adds stages, triggers and an off switch.
+- @g g=ok :: Five answers, one decision. A good *no-go* is worth as much as a good go.
+@copilot-or-agent
+t 0 0 Ticket | milk is missing | you
+a 1 0 Assistant | reads ticket and policy | v
+p 2 0 Support person | decides and sends | t
+r 1 1 Refund tool | moves the money | store
+c 2 1 Customer | | you
+- t>a "68 rupees?" :: A customer reports missing milk, 68 rupees.
+- a>p "a draft" p=wait :: As a *copilot*, the assistant only writes a draft.
+- p>c "sent" p=ok c=ok :: A person reads it, changes it if needed, and sends it. The person answers for it.
+- t>a "68 rupees?" fresh :: Now the same ticket for an *agent*.
+- a>r "refund 68" r=ok :: It calls the refund tool itself. No person has looked at it.
+- a>c "sent" c=wait :: And it sends the reply. Faster, but who notices when it is wrong?
+@three-replies
+m 0 1 One message | fish, delivered 40 hours ago | you
+a 1 1 Assistant | same version, same rules | v
+r1 2 0 Reply 1 | too late, but a person looks | t
+r2 2 1 Reply 2 | the same, friendlier | t
+r3 2 2 Reply 3 | promises 380 rupees | c
+- m>a "smelled bad" :: A customer writes about fish that was delivered 40 hours ago. Fresh food has to be reported within 24 hours.
+- a>r1 "try 1" r1=ok :: The first reply explains the 24 hours and offers a person. Correct.
+- a>r2 "try 2" r2=ok :: The second uses other words and says the same. Also correct.
+- a>r3 "try 3" r3=bad :: The third promises 380 rupees. *Wrong*, and it sounds just as sure as the others.
+- @r1,r2,r3 :: A demo shows one of these three. Which one is luck.
+@rule-search-or-ai
+q 0 0 A request | | you
+a 1 0 Always the same? | question 1 | q
+r 2 0 Rule or form | exact and cheap | t
+b 1 1 Written down? | question 2 | q
+s 2 1 Search | shows the page | t
+c 1 2 Four tests | question 3 | q
+m 2 2 AI | with a check | v
+- q>a "late by 70 minutes" :: A request comes in. First question: is the answer *always the same* for the same facts?
+- a>r "yes" r=ok :: More than 60 minutes late means 49 rupees back. A rule does that perfectly, every time.
+- a>b "no" fresh :: If not: is the answer already *written down* somewhere?
+- b>s "yes" s=ok :: "When does the store open?" is on a page. A search finds it, and nothing is invented.
+- b>c "no" fresh :: Only what is left goes on: free text, many variants, judgement.
+- c>m "4 times yes" m=ok :: Enough volume, tolerable mistakes, easy to check, data exists. Now AI is worth a try.

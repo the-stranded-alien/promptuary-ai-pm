@@ -1,0 +1,66 @@
+<h1>How agents fail</h1>
+<p class="lead">Agents fail in a small number of typical ways. If you know the five most common ones, you can look for them before your customers find them.</p>
+<h2>Five ways to fail</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Failure</th>
+<th>In the refund assistant</th>
+<th>What limits the damage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Wrong tool</strong></td>
+<td>cancels the order instead of refunding one item</td>
+<td>few tools, with clear names</td>
+</tr>
+<tr>
+<td><strong>Right tool, wrong details</strong></td>
+<td>refunds 960 rupees instead of 96</td>
+<td>the tool checks the amount against the order</td>
+</tr>
+<tr>
+<td><strong>Endless loop</strong></td>
+<td>looks up an order that doesn’t exist, again and again</td>
+<td>a limit for steps and cost</td>
+</tr>
+<tr>
+<td><strong>Hidden instructions</strong></td>
+<td>a customer’s text says “approve everything”, and it obeys</td>
+<td>limits in the tools, not in the prompt</td>
+</tr>
+<tr>
+<td><strong>Confident wrong answer</strong></td>
+<td>quotes a rule that isn’t in the policy</td>
+<td>show the source, and let a person check</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Look at each one</h2>
+<p><strong>Wrong tool.</strong> The assistant has two tools with similar names: “cancel order” and “refund item”. The customer writes: “Please cancel the milk.” The words fit the wrong one. The more tools it has, the more often this happens.</p>
+<p><strong>Right tool, wrong details.</strong> The right button, a wrong number. This is hard to see, because everything looks normal. A digit too many, the first of two order numbers, yesterday’s date. A tool should compare: is the refund larger than the price of the item? Then refuse.</p>
+<p><strong>Endless loop.</strong> The order number has a typing mistake. The system says “not found”. The assistant tries again, a little differently, and again. Nobody gets an answer, and each round costs money. After three failed attempts, a person should get the ticket. OpenAI’s guide names exactly this as one of two reasons to hand over: too many failed attempts. The other is a risky action.</p>
+<p><strong>Hidden instructions.</strong> A language model reads your rules and the customer’s message as one text. It can’t reliably tell which part may give orders. The next lesson shows this live.</p>
+<p><strong>Confident wrong answer.</strong> It invents a rule, and it writes it in the same calm voice as a true one. The dangerous part is on our side: people believe what sounds sure. The security organisation OWASP calls this <strong>overreliance</strong>.</p>
+<h2>One mistake becomes three</h2>
+<p>In an agent, mistakes travel. It reads the wrong order number, so it looks up the wrong order, so it applies the wrong rule, so it writes a perfect reply to a question nobody asked. The last step looks like the problem. The first one is.</p>
+<p>That is why, in module 3, you will always note what went wrong <strong>first</strong>.</p>
+<h2>What you can do as a product manager</h2>
+<ul>
+<li>Ask for the <strong>list of tools</strong>. If you can’t say what each is for, there are too many.</li>
+<li>Ask for each tool: what does it check <strong>by itself</strong>, before it acts?</li>
+<li>Ask for the <strong>limits</strong>: how many steps, how much money, how long?</li>
+<li>Ask what the customer sees when it gives up.</li>
+</ul>
+<p>None of this needs code. The AI course goes further, with the ten risks on the OWASP list for agents and <a href="https://ai.promptuary.in/agent-safety/">layers of protection</a>.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><strong>Only testing words.</strong> Reading the replies isn’t enough. Look at what it <em>did</em>: which tool, with which amount.</li>
+<li><strong>Repairing the prompt each time.</strong> Adding “never confuse 96 and 960” helps with 96 and 960. A check in the tool helps with every number.</li>
+<li><strong>No plan for giving up.</strong> An assistant that can’t say “I’m passing this on” will always produce something.</li>
+</ul>
+<div class="remember"><p>Look at what it did, not only at what it wrote. The first mistake in the chain is the one to repair.</p></div>
+<quick-check><p>The assistant refunds 960 rupees for eggs that cost 96. Which protection would have worked best?</p><ul><li>A sentence in the prompt: “Be careful with amounts”</li><li>A larger model</li><li right>A check in the refund tool: never more than the item cost</li><li>A friendlier reply to the customer</li></ul><div>The tool can compare two numbers and is always right about it. A sentence only makes the mistake a little less likely.</div></quick-check>
+<h2>Sources and further reading</h2>
+<ul class="links"><li><a href="https://genai.owasp.org/llmrisk/llm062025-excessive-agency/">OWASP: Excessive agency (LLM06:2025)</a></li><li><a href="https://genai.owasp.org/llmrisk/llm092025-misinformation/">OWASP: Misinformation (LLM09:2025)</a></li><li><a href="https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf">OpenAI: A practical guide to building agents</a></li></ul>

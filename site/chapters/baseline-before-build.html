@@ -1,0 +1,100 @@
+<h1>Baseline before build</h1>
+<p class="lead">After the launch, you can’t measure how things were before it. So measure now. It takes an afternoon, and without it no result of your feature means anything.</p>
+<h2>Three numbers from the log</h2>
+<p>Most teams already have a log: tickets, orders, calls. Take a sample, and work out three numbers.</p>
+<ol>
+<li><strong>How long does one take?</strong> From opening a ticket to sending the reply.</li>
+<li><strong>How many are wrong?</strong> Read them again and compare with the policy.</li>
+<li><strong>What does one cost?</strong> Minutes times the cost of a minute.</li>
+</ol>
+<p>The grocer took 200 tickets from November, spread over the whole month. You find them in the <a href="files/ticket-log.xlsx">ticket log</a>, with the finished sums on the Baseline tab.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Number</th>
+<th>Result</th>
+<th>How</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Median handling time</td>
+<td><strong>6.0 minutes</strong></td>
+<td>half take less, half take more</td>
+</tr>
+<tr>
+<td>Average handling time</td>
+<td><strong>8.5 minutes</strong></td>
+<td>all minutes divided by 200</td>
+</tr>
+<tr>
+<td>Wrong replies</td>
+<td><strong>24 of 200, 12%</strong></td>
+<td>read again by a second person</td>
+</tr>
+<tr>
+<td>Cost of one ticket</td>
+<td><strong>34 rupees</strong></td>
+<td>8.5 minutes at 4 rupees a minute</td>
+</tr>
+<tr>
+<td>Time for the longest 20 tickets</td>
+<td><strong>35% of all time</strong></td>
+<td>600 of 1,700 minutes</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Why two kinds of middle?</h2>
+<p>The median says 6 minutes, the average 8.5. Both are right. They answer different questions.</p>
+<ul>
+<li>The <strong>median</strong> is the ticket in the middle. It shows what a normal ticket feels like, and a few extreme ones can’t move it.</li>
+<li>The <strong>average</strong> is pulled up by the long ones. It is what you pay: 200 tickets at 8.5 minutes are 1,700 minutes, and the median can’t tell you that.</li>
+</ul>
+<p>When the two are far apart, look for a <strong>long tail</strong>: a few cases that take very long. Here, 20 tickets, one in ten, eat up more than a third of the time.</p>
+<p>That changes the plan. An assistant that saves two minutes on every simple ticket helps. But if it can’t do anything for the long tickets, a third of the cost stays as it is. Read those 20 before you build. In the grocer’s log, all 20 are about amounts over 500 rupees: they wait for a decision, not for a text.</p>
+<h2>How to do it</h2>
+<p>In the sheet, all of it is five formulas:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>What</th>
+<th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Median</td>
+<td><code>=MEDIAN(F2:F201)</code></td>
+</tr>
+<tr>
+<td>Average</td>
+<td><code>=AVERAGE(F2:F201)</code></td>
+</tr>
+<tr>
+<td>Share of wrong replies</td>
+<td><code>=COUNTIF(G2:G201,&quot;no&quot;)/COUNTA(G2:G201)</code></td>
+</tr>
+<tr>
+<td>Average cost</td>
+<td><code>=AVERAGE(H2:H201)</code></td>
+</tr>
+<tr>
+<td>Share of the longest 20</td>
+<td><code>=SUMIF(F2:F201,&quot;&gt;=&quot;&amp;LARGE(F2:F201,20))/SUM(F2:F201)</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>No log? Then time ten tasks with a watch. Ten tell you little about the rare cases, but they beat a guess, and you will see things that no log shows: the second window, the note on paper, the question across the desk.</p>
+<h2>How sure is the 12%?</h2>
+<p>It is a sample, so it has a range. 24 of 200 means that the true share is likely to be between 8% and 17%. That is good enough to plan with. How to work it out is the subject of <a href="#what-30-cases-tell-you">a later lesson</a>.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><strong>Only good days.</strong> Take tickets from the whole month, with weekends and the last days before a holiday.</li>
+<li><strong>Measuring what is easy.</strong> “Tickets closed” is in every system. “Replies that were wrong” needs somebody who reads, and it matters more.</li>
+<li><strong>Counting only the writing.</strong> If looking up the order takes half the time, measure it too. Perhaps that is the feature.</li>
+<li><strong>Changing the definition later.</strong> Write down when the clock starts and stops, and use the same rule after the launch.</li>
+</ul>
+<div class="remember"><p>Measure today’s work before you change it. After the launch, that number is gone for ever.</p></div>
+<quick-check><p>The median handling time is 6 minutes and the average 8.5. What does that tell you?</p><ul><li>One of the two was worked out wrongly</li><li>Most tickets take 8.5 minutes</li><li right>Most tickets are quick, and a few very long ones pull the average up</li><li>The team became slower during the month</li></ul><div>The average reacts to extreme values and the median doesn’t. A gap between them points to a long tail, and that is worth reading.</div></quick-check>
+<h2>Sources and further reading</h2>
+<ul class="links"><li><a href="https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm">NIST/SEMATECH e-Handbook of Statistical Methods: Measures of location</a></li></ul>

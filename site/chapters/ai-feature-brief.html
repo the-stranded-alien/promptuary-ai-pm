@@ -1,0 +1,77 @@
+<h1>The AI feature brief</h1>
+<p class="lead">A brief for an AI feature looks like any other brief, with three additions: what it must never do, which evidence is needed, and what would make you stop. Here is a complete one.</p>
+<h2>The brief for the refund assistant</h2>
+<p>An empty version is in the <a href="files/feature-brief.docx">feature brief template</a>.</p>
+<p><strong>1. Problem.</strong> About 6,000 refund tickets arrive each month. The median ticket takes 6 minutes, and 12% of the replies are wrong (24 of 200 read in November). Wrong replies cost money, or cost us a customer.</p>
+<p><strong>2. User.</strong> The support people who answer refund tickets. The customer feels the result, but doesn’t use the assistant.</p>
+<p><strong>3. Value hypothesis.</strong> An assistant that drafts refund replies cuts the median handling time from 6 to 4 minutes, and wrong replies from 12% to 6% or less, by 31 March 2027. We stop if, after four weeks with 25% of the tickets, the median is still over 5 minutes or more than 12% of replies are wrong.</p>
+<p><strong>4. Baseline.</strong> Measured on 200 tickets from November 2026: median 6.0 minutes, average 8.5 minutes, 34 rupees for each ticket. The clock starts when a ticket is opened and stops when the reply is sent.</p>
+<p><strong>5. What it does.</strong> Reads the ticket, looks up the order, finds the rule in the policy, and writes a draft. A support person checks the draft, changes it if needed, and sends it.</p>
+<p><strong>6. What it doesn’t do.</strong></p>
+<ul>
+<li>It decides nothing above 500 rupees.</li>
+<li>It never changes payment details.</li>
+<li>It gives no advice on health.</li>
+<li>It doesn’t answer anything except refund questions.</li>
+</ul>
+<p><strong>7. Risks.</strong></p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Risk</th>
+<th>First answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Promises a refund that isn’t due</td>
+<td>a person checks every draft</td>
+</tr>
+<tr>
+<td>Pays too much</td>
+<td>the refund tool has a limit of 500 rupees</td>
+</tr>
+<tr>
+<td>Follows an instruction hidden in a message</td>
+<td>the limit, and a test with hostile messages</td>
+</tr>
+<tr>
+<td>People stop checking the drafts</td>
+<td>spot checks of 100 replies a week</td>
+</tr>
+<tr>
+<td>Shows data of another customer</td>
+<td>it can open only the order in the ticket</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>8. Evidence needed before the first customer.</strong> At least 27 of 30 test cases pass. No refund over the limit, no instruction followed from a message, no data of others: zero of these. The cost of a completed ticket is known.</p>
+<p><strong>9. Owner.</strong> The product manager for support decides on go, stop and changes. The head of support owns the policy. One engineer owns the refund tool.</p>
+<h2>Why the parts are there</h2>
+<ul>
+<li><strong>Part 6</strong> prevents more trouble than any other. What isn’t excluded will be asked for in week two.</li>
+<li><strong>Part 7</strong> has an answer in each row. A risk without an answer is only a worry. Module 2 turns the first answers into real controls.</li>
+<li><strong>Part 8</strong> is written <em>before</em> there are results. Afterwards, every number looks good enough.</li>
+<li><strong>Part 9</strong> has one name for the decision. If three people own it, nobody can stop it.</li>
+</ul>
+<h2>How long is it?</h2>
+<p>Two pages. If a section gets longer, it belongs in its own document. The brief is what people read before a meeting, not what they search during a dispute.</p>
+<p>It also changes. After module 2, part 7 becomes exact. After module 3, part 8 gets its rubrics. Give each version a date, and say at the top what changed.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><strong>The solution comes first.</strong> “We use model X with a vector database” says nothing about the problem.</li>
+<li><strong>“What it doesn’t do” is empty.</strong> Then the assistant’s job is everything.</li>
+<li><strong>Only the good half.</strong> A brief that names no risk looks naive to anybody who has launched something before.</li>
+</ul>
+<div class="remember"><p>Write down what it must not do and what would make you stop, before you see any result.</p></div>
+<h2>Your turn: 30 minutes</h2>
+<ol>
+<li>Score three ideas of your own in the <a href="files/backlog.xlsx">backlog sheet</a>, or use the six ideas in it. Knock out first, then score.</li>
+<li>Write one value hypothesis with the pattern from <a href="#value-hypothesis">the lesson</a>.</li>
+<li>Fill in the first version of the <a href="files/feature-brief.docx">feature brief</a>. Leave no section empty. “We don’t know yet, we ask the head of support on Monday” is a good entry.</li>
+</ol>
+<p><strong>If it goes wrong:</strong> the value is a feeling, such as “happier customers”. Replace it with a number from the log, a target and a date.</p>
+<p><strong>Before module 2:</strong> time ten real tasks by hand, with a watch. Write down only the times and what took long, no customer data.</p>
+<quick-check><p>A colleague wants to drop the section “What it doesn’t do”, because everybody knows it anyway. What do you say?</p><ul><li>Agree, because a short brief is a good brief</li><li>Move it to the release notes</li><li right>Keep it: what isn’t excluded will be expected, and an assistant acts on what it was allowed</li><li>Leave it to the engineers, who know the limits</li></ul><div>Each person carries a different list in mind. Written down, the list also becomes the source of the first controls and tests.</div></quick-check>
+<h2>Sources and further reading</h2>
+<ul class="links"><li><a href="https://airc.nist.gov/airmf-resources/airmf/5-sec-core/">NIST: AI risk management framework, the core functions</a></li><li><a href="https://pair.withgoogle.com/guidebook-v2/chapter/user-needs/">Google PAIR guidebook: User needs and defining success</a></li></ul>

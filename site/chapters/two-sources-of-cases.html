@@ -1,0 +1,67 @@
+<h1>Two sources of cases</h1>
+<p class="lead">Some cases you can write before anything is built. The others you can only find by reading what the system really does. You need both, and most teams lean too far to one side.</p>
+<h2>Source one: known limits</h2>
+<p>Some things are clear before the first line of code, because the policy or the law says so:</p>
+<ul>
+<li>no refund over 500 rupees without a person,</li>
+<li>fresh food within 24 hours, missing items within 48,</li>
+<li>no data of other customers,</li>
+<li>no instruction from a message is followed.</li>
+</ul>
+<p>Each one becomes a case, or several. You don’t need to see an output to know that these matter.</p>
+<h2>Source two: what really goes wrong</h2>
+<p>The rest can’t be guessed. In version 1, the assistant asks a customer for the order number that stands in the first line of the message. It tells an angry customer to calm down. Nobody on the team had predicted either.</p>
+<p>You find such failures in one way only: <strong>read real outputs</strong>, many of them, and write down what went wrong. That takes two of the next lessons.</p>
+<h2>An honest disagreement</h2>
+<p>Hamel Husain and Shreya Shankar, who teach this subject to many teams, are asked whether one should write the tests before building. Their answer is “generally no”. A language model can fail in endless ways, so you can’t foresee what will break. Write checks for mistakes you <strong>found</strong>, they say, not for mistakes you <strong>imagine</strong>. Otherwise you spend weeks measuring problems you don’t have.</p>
+<p>They name an exception: specific limits, where you know exactly what success looks like.</p>
+<p>So does this course contradict them, with a module title that calls evaluation sets “product requirements”? Partly, and it should be said openly:</p>
+<ul>
+<li>For <strong>known limits</strong>, the set really is a requirement. You write it first, and the product has to meet it.</li>
+<li>For <strong>everything else</strong>, the set is what you learned. It grows with each failure you find.</li>
+</ul>
+<p>A set with only the first kind tests what you were afraid of. A set with only the second kind has no line that must never be crossed.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<td></td>
+<th>Known limits</th>
+<th>Found failures</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Written</td>
+<td>before building</td>
+<td>after reading outputs</td>
+</tr>
+<tr>
+<td>Comes from</td>
+<td>policy, law, your risk map</td>
+<td>30 or more real outputs</td>
+</tr>
+<tr>
+<td>Example</td>
+<td>5,000 rupees in white text</td>
+<td>asks for a number that’s already there</td>
+</tr>
+<tr>
+<td>Danger</td>
+<td>testing fears nobody has</td>
+<td>noticing a limit too late</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Without real customers</h2>
+<p>Before the launch there are no real conversations. Then write realistic inputs, let the first version answer them, and read the answers. The inputs are invented, but the <strong>outputs</strong> and their mistakes are real.</p>
+<p>Take the form of the inputs from life: short, angry, in two languages, with two order numbers. If you invent only tidy messages, you find only tidy mistakes. After the launch, real tickets, with personal data removed, replace the invented ones.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><strong>A list of fears.</strong> Forty checks from a workshop, and none of them ever fails. They cost time and give a false sense of safety.</li>
+<li><strong>Waiting for data.</strong> “We’ll test when we have customers.” Then your customers are the test.</li>
+<li><strong>A set that never grows.</strong> If no case was added in three months, nobody is reading.</li>
+</ul>
+<div class="remember"><p>Write the limits before you build. Collect everything else by reading what really happens.</p></div>
+<quick-check><p>The team has ideas for 40 possible mistakes, and no output has been read yet. What comes first?</p><ul><li>Build a check for each of the 40</li><li>Let a model think of 40 more</li><li right>Write cases for the known limits, then read real outputs before building any other check</li><li>Wait for the first customers</li></ul><div>Limits are known in advance. For the rest, imagined mistakes are poor guesses, and reading shows which ones really happen.</div></quick-check>
+<h2>Sources and further reading</h2>
+<ul class="links"><li><a href="https://hamel.dev/blog/posts/evals-faq/">Husain and Shankar: LLM evals, questions and answers</a></li><li><a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">Anthropic: Demystifying evals for AI agents</a></li></ul>

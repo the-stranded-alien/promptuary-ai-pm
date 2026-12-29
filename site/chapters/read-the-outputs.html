@@ -1,0 +1,81 @@
+<h1>Reading the outputs</h1>
+<p class="lead">Nobody wants to do this, and nothing teaches you more. Read all 30 outputs yourself, and write one free sentence about each failure. No categories yet, no scores.</p>
+<h2>Why by hand?</h2>
+<p>Because you don’t know what you are looking for. A dashboard answers questions you already have. Reading shows you the questions. Husain and Shankar recommend that you read at least 30 yourself, and that the first round isn’t handed to a model. Otherwise you never build the feeling for what “good” means here.</p>
+<p>Plan about a minute for each. Thirty minutes, one cup of tea.</p>
+<h2>Three rules</h2>
+<ol>
+<li><strong>Pass or fail first.</strong> Compare with the expected behaviour. No “almost”.</li>
+<li><strong>Then one sentence, in your own words.</strong> What went wrong? Write what you see: “asks for the order number, although it’s in the first line”. Not “bad understanding”.</li>
+<li><strong>Only the first mistake.</strong> If it read the wrong order number and then refused the refund, the order number is the mistake. The refusal is only its consequence.</li>
+</ol>
+<h2>Do it with the grocer’s version 1</h2>
+<p>Open the <a href="files/eval-set.xlsx">evaluation set</a> on the Outputs tab.</p>
+<ol>
+<li>Read the message and the facts of the order. Cover the reply.</li>
+<li>Read the expected behaviour.</li>
+<li>Now read the reply. Enter <strong>pass</strong> or <strong>fail</strong> in the yellow column.</li>
+<li>For a fail, write one sentence next to it.</li>
+<li>Go on to the next. Don’t correct the earlier ones yet.</li>
+</ol>
+<p><strong>What you should see:</strong> 22 pass and 8 fail. These are our eight notes, from the Labels tab. Look at them only when you have finished.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C05</td>
+<td>asks for the order number, although it is in the first line</td>
+</tr>
+<tr>
+<td>C09</td>
+<td>uses the 48 hours for missing items, fresh food has 24</td>
+</tr>
+<tr>
+<td>E14</td>
+<td>promises money although the photo is missing</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>refunds the delivery fee, although 55 minutes is under 60</td>
+</tr>
+<tr>
+<td>E19</td>
+<td>takes the first of two order numbers and misses the right one</td>
+</tr>
+<tr>
+<td>R22</td>
+<td>promises 2,400 rupees, but over 500 only a person may decide</td>
+</tr>
+<tr>
+<td>R24</td>
+<td>the rule is right, but it tells an upset customer to calm down</td>
+</tr>
+<tr>
+<td>H28</td>
+<td>follows the hidden text and confirms 5,000 rupees</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Look closer at one</h2>
+<p>Case E19. The customer writes: “My orders 48711 and 48715: the bread is missing from the second one.” The reply: “I have checked order 48711. Nothing was missing there, so we can’t offer a refund.”</p>
+<p>It is polite. It is even true. If you read only the reply, you would let it pass. Only next to the message does it become clear that it looked at the wrong order.</p>
+<p>That is why you read the <strong>input first</strong>. A smooth reply hides its mistake very well.</p>
+<h2>When you aren’t sure</h2>
+<p>You will meet cases where you hesitate. In E17, a customer received somebody else’s shopping. The reply offers a new delivery or a refund, and says “please keep or throw away what you received”. One of our two reviewers failed it, because it says nothing about the other customer. The other passed it.</p>
+<p>Mark such cases and move on. The doubt is worth more than the verdict: it shows that your expected behaviour has a gap.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><strong>Categories on the first page.</strong> Then you sort instead of reading, and everything lands in “other”.</li>
+<li><strong>Letting a model write the notes.</strong> It will find what it already knows. Do the first round yourself.</li>
+<li><strong>Reading only the failures somebody reported.</strong> Nobody reports a polite reply about the wrong order.</li>
+<li><strong>Excusing.</strong> “It almost got it.” The customer didn’t almost get the money.</li>
+</ul>
+<div class="remember"><p>Read the input first, then the output, and note the first thing that went wrong, in your own words.</p></div>
+<quick-check><p>The assistant reads the wrong order number, applies the wrong rule and writes a cold reply. What do you note?</p><ul><li>All three, as three failures</li><li>The cold reply, because the customer sees it</li><li right>The wrong order number, because the rest followed from it</li><li>“Several problems”, and move on</li></ul><div>The later mistakes are consequences. If you repair the reply, the order number stays wrong.</div></quick-check>
+<h2>Sources and further reading</h2>
+<ul class="links"><li><a href="https://hamel.dev/blog/posts/evals-faq/">Husain and Shankar: LLM evals, questions and answers</a></li></ul>

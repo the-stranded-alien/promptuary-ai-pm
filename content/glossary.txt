@@ -1,0 +1,35 @@
+Confidence interval | The range of true values that fit what you measured. More cases make it narrower. | what-30-cases-tell-you
+Evaluation set | Test cases with an expected behaviour, run again after every change. | what-30-cases-tell-you
+Pass rate | The share of test cases with an acceptable result: 22 of 30 is 73%. | what-30-cases-tell-you
+Wilson interval | A way to work out the range around a pass rate. It also holds for few cases and for perfect scores. | what-30-cases-tell-you
+Acceptance test | An exact input and an exact expected result that show whether a control works. | risk-to-acceptance-test
+Agent | A system that chooses its own next step and acts through tools, within limits. | assistant-copilot-agent
+Approval fatigue | People click yes without reading, because they are asked too often. | five-autonomy-levels
+Autonomy level | How much is left for the person to do, from operator (1) to observer (5). | five-autonomy-levels
+Average | All values added up, divided by their number. A few extreme values pull it. | baseline-before-build
+Baseline | The number of today, measured before anything changes. | baseline-before-build
+Control | Something that holds even if the model gets it wrong: a permission, a rule outside the model, or an approval. | risk-to-acceptance-test
+Copilot | A system that prepares work. A person checks it and acts. | assistant-copilot-agent
+Edge case | A rare or messy case at the limit of a rule. | design-30-cases
+Expected behaviour | What must be in an output, and what must not, without fixing the words. | requirement-to-check
+Failure taxonomy | The kinds of failure you found, with names, counts and an order. | failure-taxonomy
+False alarm | A good output that a check calls a failure. | trust-the-judge
+Feature brief | Two pages that say what a feature does, what it must never do, and what would stop it. | ai-feature-brief
+Hidden instruction | Text in a message or file that gives orders to the assistant. | a-malicious-ticket
+Known limit | A rule that is clear before anything is built, for example a maximum amount. | two-sources-of-cases
+Launch criterion | The rule for the decision, written before the result is known. | score-to-launch-criterion
+Launch pack | Everything a go/no-go meeting needs, in one folder. | what-you-will-build
+Log | A list of what a system did, and when. | a-malicious-ticket
+Long tail | A few cases that take very long or cost very much. | baseline-before-build
+Median | The value in the middle: half are smaller, half are larger. | baseline-before-build
+Missed failure | A bad output that a check calls good. | trust-the-judge
+Model as judge | A language model that decides whether an output passes, one question at a time. | three-graders
+Overreliance | People believe an answer because it sounds sure. | how-agents-fail
+Prompt | The instructions and the text that a model gets. | a-malicious-ticket
+Prompt injection | An attack that hides instructions in text the assistant reads. | a-malicious-ticket
+Rubric | One question with yes or no, and an example for each side. | pass-fail-rubrics
+Stop condition | The result that ends a project, written down at its start. | value-hypothesis
+Temperature | A setting for how adventurous a model is when it chooses the next words. | when-output-varies
+Tool | Something an assistant can use to act: look up an order, pay a refund. | how-agents-fail
+Value hypothesis | A claim with a number, a target, a date and a stop condition. | value-hypothesis
+Zero tolerance | A rule where one single case is enough for a no. | score-to-launch-criterion

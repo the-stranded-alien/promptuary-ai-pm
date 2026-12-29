@@ -1,0 +1,63 @@
+<h1>Assistant, copilot, agent</h1>
+<p class="lead">The three words are used for everything, often for the same product. Forget the label. Ask who decides, who acts, and who answers for the result.</p>
+<h2>Three words, three answers</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<td></td>
+<th>Who decides?</th>
+<th>Who acts?</th>
+<th>Refund example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Assistant</strong></td>
+<td>the person</td>
+<td>the person</td>
+<td>“What does our policy say about late orders?”</td>
+</tr>
+<tr>
+<td><strong>Copilot</strong></td>
+<td>the person</td>
+<td>the person, with work prepared by the machine</td>
+<td>writes a draft, a person sends it</td>
+</tr>
+<tr>
+<td><strong>Agent</strong></td>
+<td>the machine, within limits</td>
+<td>the machine</td>
+<td>checks, refunds, and tells the customer</td>
+</tr>
+</tbody>
+</table></div>
+<p>The words aren’t protected. One company’s “agent” only answers questions, and another’s “copilot” sends emails by itself. So when somebody says “agent” in a meeting, ask the three questions before you go on.</p>
+<p>And the fourth column that nobody draws: <strong>who answers for it?</strong> In all three rows, your company does. A machine can decide and act. It can’t be responsible.</p>
+<h2>What makes something an agent</h2>
+<p>Technically, an agent is a language model that uses tools in a loop until a goal is reached: it looks at the situation, does something, looks at the result, and goes on. The AI course explains <a href="https://ai.promptuary.in/what-is-an-agent/">what an agent is</a> with a drawing.</p>
+<p>For a product manager, two things follow.</p>
+<ul>
+<li><strong>The path isn’t fixed.</strong> You can’t read a flow chart and know what it will do. You can only limit what it <em>may</em> do.</li>
+<li><strong>Tools are the danger, not words.</strong> A wrong sentence can be corrected. A refund that was paid out has to be collected again.</li>
+</ul>
+<p>If the steps are always the same, you don’t need an agent. Anthropic’s guide for builders advises to find the simplest solution possible, and to add complexity only when it is needed. A fixed sequence with one AI step in the middle is cheaper, faster and easier to test.</p>
+<h2>The same ticket, three products</h2>
+<p>A customer reports missing milk, 68 rupees.</p>
+<ol>
+<li>The <strong>assistant</strong> answers a support person’s question: “Missing items are refunded within 48 hours.” The person does the rest.</li>
+<li>The <strong>copilot</strong> has read the ticket already. The draft is waiting, with the order and the rule next to it. The person reads and sends.</li>
+<li>The <strong>agent</strong> has looked up the order, refunded 68 rupees and written to the customer. The person sees a line in a log.</li>
+</ol>
+<p>From one to three, the work for people shrinks. So does the chance to catch a mistake before the customer sees it.</p>
+<h2>What the grocer chose</h2>
+<p>The brief says: a copilot that writes drafts. Later, small refunds might run alone. This is a normal way to begin. You learn how often the drafts are right while a person still reads each one, and that number decides about the next step.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><strong>Selling the label.</strong> “We have an agent now” isn’t a benefit. Time saved is.</li>
+<li><strong>An agent by accident.</strong> Somebody adds a Send button that is pressed by default. Nobody decided it, but the machine now acts.</li>
+<li><strong>A person as decoration.</strong> Someone who approves 300 drafts an hour isn’t deciding anything. On paper it’s a copilot. In truth it’s an agent with a witness.</li>
+</ul>
+<div class="remember"><p>Don’t ask what it is called. Ask who decides, who acts, and who answers for it.</p></div>
+<quick-check><p>A tool prepares refunds, and a person has to approve 400 of them each hour. What is it really?</p><ul><li>A copilot, because a person approves</li><li>An assistant, because it only prepares</li><li right>In practice an agent, because nobody can judge a case in nine seconds</li><li>It depends on the model behind it</li></ul><div>400 an hour are 9 seconds each. The approval exists on paper, but the decision is made by the machine.</div></quick-check>
+<h2>Sources and further reading</h2>
+<ul class="links"><li><a href="https://www.anthropic.com/engineering/building-effective-agents">Anthropic: Building effective agents</a></li><li><a href="https://arxiv.org/abs/2506.12469">Feng, McDonald and Zhang: Levels of autonomy for AI agents</a></li></ul>

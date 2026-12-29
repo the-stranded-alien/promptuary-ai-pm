@@ -1,0 +1,7 @@
+/* What only this course needs. The rest is in kit/kit.css. */
+@media(min-width:1280px){main.guide{column-gap:28px;padding:40px 16px 80px 40px}}
+/* A long module name stays beside its colour */
+#menu summary b[style]{position:relative;padding-left:21px}#menu summary b[style]::before{position:absolute;left:0;top:.3em}
+/* The menu has no link to the code */
+.menu-foot a[href^="https://github.com/"]{display:none}
+.menu-foot p:has(>a[href^="https://github.com/"]){display:none}

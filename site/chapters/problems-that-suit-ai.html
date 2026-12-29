@@ -1,0 +1,69 @@
+<h1>Which problems suit AI</h1>
+<p class="lead">The best AI feature is sometimes a form with two buttons. Before you ask how to build it with AI, ask whether something simpler already gives the right answer.</p>
+<h2>First, try to say no</h2>
+<step-diagram name="rule-search-or-ai" heading="A request finds its way"></step-diagram>
+<p>Two questions sort out most ideas:</p>
+<ol>
+<li><strong>Is the answer always the same for the same facts?</strong> Then write a <strong>rule</strong> or build a <strong>form</strong>. “More than 60 minutes late: 49 rupees back” needs no judgement. A rule is exact, costs almost nothing, and you can explain it.</li>
+<li><strong>Is the answer written down somewhere?</strong> Then a <strong>search</strong> can show it. Opening hours, delivery areas and the refund policy itself are pages. A search shows the original, so nothing can be invented.</li>
+</ol>
+<p>Google’s own guide for engineers begins with the same advice. Its first rule says not to be afraid to launch a product without machine learning.</p>
+<h2>Then, four tests</h2>
+<p>What is left are tasks with free text, many variants and some judgement. They suit AI if they pass four tests.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Ask</th>
+<th>Refund replies</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Volume</strong></td>
+<td>Does it happen often enough to be worth the effort?</td>
+<td>6,000 a month: yes</td>
+</tr>
+<tr>
+<td><strong>Tolerable mistakes</strong></td>
+<td>Can we live with some errors, or catch them in time?</td>
+<td>yes, if a person checks</td>
+</tr>
+<tr>
+<td><strong>Easy to check</strong></td>
+<td>Can somebody see in seconds whether it is right?</td>
+<td>yes: order, policy, amount</td>
+</tr>
+<tr>
+<td><strong>Data</strong></td>
+<td>Do examples exist to test it with?</td>
+<td>yes: past tickets</td>
+</tr>
+</tbody>
+</table></div>
+<p>All four matter, and the third is the one people forget. If checking a result takes as long as doing the work, the feature saves nothing. Worse, people will stop checking.</p>
+<h2>Three examples from the grocer</h2>
+<ul>
+<li><strong>“Is my order more than 60 minutes late?”</strong> The time is in the system. A rule.</li>
+<li><strong>“Do you deliver to my street?”</strong> It is written down. A search, or a form with the postcode.</li>
+<li><strong>“The bag was wet and the bread is ruined, but the rest is fine, I think?”</strong> Free text, a photo, two rules that could apply. Here, AI can help.</li>
+</ul>
+<p>One feature often mixes them. In the refund assistant, a rule compares the delivery time with 60 minutes, a search finds the policy, and AI only reads the message and writes the reply. The less you leave to the model, the less can go wrong.</p>
+<h2>When AI is the wrong choice</h2>
+<p>Google’s guidebook for people who design with AI names some cases where it is probably not better:</p>
+<ul>
+<li>People need to <strong>predict</strong> exactly what will happen, as with a Cancel button.</li>
+<li>The information is <strong>simple and always the same</strong>, as in a payment form.</li>
+<li>A <strong>mistake is very expensive</strong>, and the gain is small.</li>
+<li>You must be able to <strong>explain every step</strong>.</li>
+</ul>
+<h2>What goes wrong</h2>
+<ul>
+<li><strong>Starting with the technology.</strong> “We need something with AI” is a wish, not a problem. Start with a task that costs time or causes mistakes.</li>
+<li><strong>Testing the easy half.</strong> Volume and data are quickly checked. Ask about mistakes and checking first, because that is where ideas die.</li>
+<li><strong>Replacing a rule that works.</strong> An AI that is right in 97 of 100 cases is a step back from a rule that is right in 100.</li>
+</ul>
+<div class="remember"><p>Use a rule if the answer is always the same, a search if it is written down, and AI only for what is left.</p></div>
+<quick-check><p>Customers often ask how much they will get back when an order is late. The fee is always 49 rupees after 60 minutes. What do you build?</p><ul><li>An AI assistant, because customers ask in free text</li><li>An AI assistant with a very good prompt</li><li right>A rule that compares the times and shows the amount</li><li>Nothing, because it is too simple</li></ul><div>The same facts always give the same answer. A rule is exact and costs almost nothing, and AI would only add mistakes.</div></quick-check>
+<h2>Sources and further reading</h2>
+<ul class="links"><li><a href="https://developers.google.com/machine-learning/guides/rules-of-ml">Google: Rules of machine learning, rule 1</a></li><li><a href="https://pair.withgoogle.com/guidebook-v2/chapter/user-needs/">Google PAIR guidebook: User needs and defining success</a></li><li><a href="https://www.anthropic.com/engineering/building-effective-agents">Anthropic: Building effective agents</a></li></ul>

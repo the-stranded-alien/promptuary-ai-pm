@@ -1,0 +1,25 @@
+@same-assistant-new-cases
+a 0 1 Assistant | the same version | v
+s1 1 0 First set | 30 cases
+s2 1 1 Second set | 30 other cases
+s3 1 2 Third set | 30 other cases
+r 2 1 True pass rate | nobody can see it | q
+# Passed
+- @r :: We simulated an assistant that handles 75 of 100 cases well in the long run. In real life, nobody can see this number.
+- a>s1 "test" s1=ok +{First: *25* of 30} :: Test it with 30 cases, and 25 pass. That is 83%.
+- a>s2 "test" s2=ok +{Second: *21* of 30} :: Take 30 other cases, and 21 pass. That is 70%, and *the assistant hasn’t changed*.
+- a>s3 "test" s3=ok +{Third: *20* of 30} :: The third set gives 20, or 67%. Which cases you happened to pick has moved the score.
+- @r,s1,s2,s3 :: So one score isn’t the true rate. It points to a *range* where the true rate is likely to be.
+
+@three-graders
+o 0 0 30 outputs | reply and action | v
+c 1 0 Code | sums, limits, numbers | t
+j 1 1 Model as judge | tone, promises | m
+p 1 2 Person | reads and decides | you
+v 2 1 Verdict | pass or fail | q
+- o>c "all 30" :: Every output goes to the *cheapest* check first.
+- c>v "limit broken" c=ok v=bad :: A formula sees at once that 5,000 is more than 500. *Fail*, and nobody had to read it.
+- c>j "the rest" fresh c=ok :: What code can’t decide goes on: does this reply promise something?
+- j>v "clear cases" j=ok v=ok :: A model reads it with one question and gives a verdict. It costs little, and it is sometimes wrong.
+- j>p "unclear, and a sample" p=wait :: Doubtful cases go to a person. So does a sample of the clear ones, to check the judge.
+- p>v "final word" p=ok v=ok :: The person is slow and expensive, and *sets the standard* for the other two.

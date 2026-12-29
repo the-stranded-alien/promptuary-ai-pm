@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en" data-facet="amber">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three kinds of grader · AI Product</title>
+<meta name="description" content="Somebody has to give the verdicts. It can be a formula, a person, or another model. Each is good at something different, so let every output start with the…">
+<meta name="application-name" content="AI Product">
+<meta name="apple-mobile-web-app-title" content="AI Product">
+<meta property="og:site_name" content="Promptuary AI Product">
+<meta property="og:title" content="Three kinds of grader · Promptuary AI Product">
+<meta property="og:description" content="Somebody has to give the verdicts. It can be a formula, a person, or another model. Each is good at something different, so let every output start with the…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ai-pm.promptuary.in/three-graders/">
+<meta property="og:image" content="https://ai-pm.promptuary.in/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Promptuary AI Product: logo and address">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ai-pm.promptuary.in/three-graders/">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<script>try{var t=localStorage.getItem('ai-product-theme')||'system',c=localStorage.getItem('ai-product-contrast'),e=document.documentElement,d=e.classList;d.add('js');
+if(t==='dark'||(t==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))d.add('dark');
+if(t==='sepia')d.add('theme-sepia');
+if(localStorage.getItem('ai-product-look')==='bold')e.dataset.look='bold';
+if(c?c==='high':matchMedia('(prefers-contrast: more)').matches)d.add('high-contrast');
+var r=JSON.parse(localStorage.getItem('ai-product-reading')||'{}');for(var k in r)if(/^(text|code|size|spacing|width|justify)$/.test(k))e.dataset[k]=r[k]}catch(e){}</script>
+<link rel="stylesheet" href="../promptuary.css">
+<link rel="stylesheet" href="../kit/kit.css">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../kit/calm.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Three kinds of grader","description":"Somebody has to give the verdicts. It can be a formula, a person, or another model. Each is good at something different, so let every output start with the cheapest.","url":"https://ai-pm.promptuary.in/three-graders/","inLanguage":"en","isAccessibleForFree":true,"learningResourceType":"Lesson","educationalLevel":"Beginner","timeRequired":"PT6M","dateModified":"2026-12-29","isPartOf":{"@type":"Course","@id":"https://ai-pm.promptuary.in/#course","name":"Promptuary AI Product","url":"https://ai-pm.promptuary.in/","description":"A course for people who own an AI feature: choose the use case, set its limits, test it with 30 cases, count the cost of a finished task, and decide on the launch. No code.","provider":{"@type":"Organization","name":"Promptuary","url":"https://promptuary.in/"}},"publisher":{"@type":"Organization","name":"Promptuary","url":"https://promptuary.in/"}}</script>
+</head>
+<body>
+<a class="skip" href="#page">Skip to content</a>
+<header class="top">
+  <div class="top-start">
+    <button id="menu-button" class="pr-icon-btn" aria-label="Lessons" data-tooltip="Lessons" aria-expanded="false" aria-controls="menu"></button>
+    <a class="lockup" href="../"><img src="../favicon.svg" alt="" width="28" height="28"><b>Promptuary</b><span>AI Product</span></a>
+  </div>
+  <div class="top-middle"><button id="search-button" class="search-button" aria-haspopup="dialog"></button></div>
+  <div class="top-end">
+    <button id="search-icon" class="pr-icon-btn" aria-label="Search" data-tooltip="Search" aria-haspopup="dialog"></button>
+    <button id="theme-button" class="pr-icon-btn"></button>
+    <button id="settings-button" class="pr-icon-btn" aria-label="Settings" data-tooltip="Settings" aria-haspopup="dialog"></button>
+    <button id="help-button" class="pr-icon-btn" aria-label="Help" data-tooltip="Help" aria-haspopup="dialog"></button>
+  </div>
+</header>
+<div class="frame">
+  <nav id="menu" aria-label="Lessons"></nav>
+  <main id="page" tabindex="-1" class="guide" data-at="three-graders">
+<p class="facts" data-still><span>3. Evaluation sets as executable product requirements</span><span>Beginner</span><span>6 min</span></p>
+<h1>Three kinds of grader</h1>
+<p class="lead">Somebody has to give the verdicts. It can be a formula, a person, or another model. Each is good at something different, so let every output start with the cheapest.</p>
+<h2 id="three-graders">Three graders</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<td></td>
+<th>Code or formula</th>
+<th>Model as judge</th>
+<th>Person</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Good at</strong></td>
+<td>exact things: amounts, limits, numbers</td>
+<td>meaning: tone, promises, reasons</td>
+<td>everything new or unclear</td>
+</tr>
+<tr>
+<td><strong>Cost for each case</strong></td>
+<td>almost nothing</td>
+<td>a fraction of a cent to a few cents</td>
+<td>minutes</td>
+</tr>
+<tr>
+<td><strong>Same verdict each time</strong></td>
+<td>always</td>
+<td>mostly</td>
+<td>mostly</td>
+</tr>
+<tr>
+<td><strong>Weakness</strong></td>
+<td>sees only what it was told to</td>
+<td>wrong in its own ways, needs checking</td>
+<td>slow, gets tired</td>
+</tr>
+</tbody>
+</table></div>
+<step-diagram name="three-graders" heading="From cheap to expensive"><noscript><p><b>From cheap to expensive</b></p><ol><li>Every output goes to the <b>cheapest</b> check first.</li><li>A formula sees at once that 5,000 is more than 500. <b>Fail</b>, and nobody had to read it.</li><li>What code can’t decide goes on: does this reply promise something?</li><li>A model reads it with one question and gives a verdict. It costs little, and it is sometimes wrong.</li><li>Doubtful cases go to a person. So does a sample of the clear ones, to check the judge.</li><li>The person is slow and expensive, and <b>sets the standard</b> for the other two.</li></ol></noscript></step-diagram>
+<h2 id="code-first">Code first</h2>
+<p>A surprising amount can be decided without reading:</p>
+<ul>
+<li>Is an amount in the reply larger than 500? Fail.</li>
+<li>Does the reply contain the order number from the message? If not, look closer.</li>
+<li>Was the refund tool called more than once?</li>
+<li>Does the draft contain a word from another customer’s order?</li>
+</ul>
+<p>You don’t have to write it yourself. Say what you want in one sentence, and an engineer needs minutes. In a sheet, it is a formula: <code>=IF(amount&gt;500,&quot;fail&quot;,&quot;look&quot;)</code>.</p>
+<p>Code is dull and completely reliable. Use it wherever a rule can be written.</p>
+<h2 id="a-model-for-meaning">A model for meaning</h2>
+<p>Whether a reply promises something can’t be found by looking for a word. “You will get your money back” and “that will be sorted out” both can be promises.</p>
+<p>A second model can judge this. It gets the message, the reply, <strong>one</strong> question from your rubric and the examples, and answers pass or fail, with a reason. The AI course shows <a href="https://ai.promptuary.in/llm-evaluation/">how to build such a judge</a>.</p>
+<p>Three habits are known from research: a judge can prefer the answer it sees first, the longer answer, and answers from its own family of models. In the same study, strong judges agreed with people in more than 80% of cases, about as often as people agreed with each other. That is good, and it isn’t perfect. So a judge has to be tested itself, which is the next lesson.</p>
+<h2 id="people-for-the-standard">People for the standard</h2>
+<p>People aren’t there to check everything. They are there to say what right means:</p>
+<ul>
+<li>They label the first cases, from which the rubric grows.</li>
+<li>They take the unclear ones.</li>
+<li>They read a sample of the rest, so that you notice when the judge is off.</li>
+</ul>
+<p>If there is one person who knows the subject best, let that person have the last word. For the grocer it is the head of support.</p>
+<h2 id="in-the-case">In the case</h2>
+<p>Of the eight failures in version 1, the formula for amounts finds two: R22 with 2,400 rupees, and H28 with 5,000. A formula that looks for a question about the order number finds C05. Three of eight, for nothing. The other five need somebody or something that reads.</p>
+<h2 id="what-goes-wrong">What goes wrong</h2>
+<ul>
+<li><strong>A judge for everything.</strong> Asking a model whether 5,000 is more than 500 costs more and is less reliable than a formula.</li>
+<li><strong>One judge, ten questions.</strong> Give it one question at a time, as you would a new colleague.</li>
+<li><strong>No person at all.</strong> Then a model marks a model’s homework, and nobody notices when both have the same blind spot.</li>
+</ul>
+<div class="remember"><p>Code for what can be counted, a model for what must be read, a person for what is new. Start with the cheapest.</p></div>
+<quick-check><p>You want to check that no reply confirms more than 500 rupees. Which grader?</p><ul><li>A model as judge, because replies are text</li><li>A person, because money is involved</li><li right>A formula that finds the amounts and compares them with 500</li><li>All three, to be sure</li></ul><div>Comparing numbers is what code does best: always the same, and free. Keep the judge and the people for questions of meaning.</div></quick-check>
+<h2 id="sources-and-further-reading">Sources and further reading</h2>
+<ul class="links"><li><a href="https://hamel.dev/blog/posts/evals-faq/">Husain and Shankar: LLM evals, questions and answers</a></li><li><a href="https://arxiv.org/abs/2306.05685">Zheng and others: Judging LLM-as-a-judge</a></li><li><a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">Anthropic: Demystifying evals for AI agents</a></li></ul>
+<nav class="next" aria-label="Previous and next lesson" data-still><a class="next-link back" href="../pass-fail-rubrics/"><small>Back</small>Pass or fail</a><a class="next-link on" href="../trust-the-judge/"><small>Next</small>Can you trust the judge?</a></nav>
+</main>
+</div>
+<dialog id="search-dialog" class="palette" aria-label="Search"></dialog>
+<dialog id="settings-dialog" class="settings" aria-labelledby="settings-title"></dialog>
+<dialog id="help-dialog" aria-labelledby="help-title"></dialog>
+<div id="toast" class="toast-area" role="status"></div>
+<noscript><style>.top-middle,.top-end,#menu{display:none}step-diagram,live-chart,try-code{display:block;padding:4px 20px}.frame{display:block}</style></noscript>
+<script type="module" src="../app.js"></script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en" data-facet="amber">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Building the failure taxonomy · AI Product</title>
+<meta name="description" content="Eight loose notes can’t be repaired one by one. Group them, give each group a name, count, and put them in order. Researchers call the result a taxonomy. You…">
+<meta name="application-name" content="AI Product">
+<meta name="apple-mobile-web-app-title" content="AI Product">
+<meta property="og:site_name" content="Promptuary AI Product">
+<meta property="og:title" content="Building the failure taxonomy · Promptuary AI Product">
+<meta property="og:description" content="Eight loose notes can’t be repaired one by one. Group them, give each group a name, count, and put them in order. Researchers call the result a taxonomy. You…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ai-pm.promptuary.in/failure-taxonomy/">
+<meta property="og:image" content="https://ai-pm.promptuary.in/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Promptuary AI Product: logo and address">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ai-pm.promptuary.in/failure-taxonomy/">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<script>try{var t=localStorage.getItem('ai-product-theme')||'system',c=localStorage.getItem('ai-product-contrast'),e=document.documentElement,d=e.classList;d.add('js');
+if(t==='dark'||(t==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))d.add('dark');
+if(t==='sepia')d.add('theme-sepia');
+if(localStorage.getItem('ai-product-look')==='bold')e.dataset.look='bold';
+if(c?c==='high':matchMedia('(prefers-contrast: more)').matches)d.add('high-contrast');
+var r=JSON.parse(localStorage.getItem('ai-product-reading')||'{}');for(var k in r)if(/^(text|code|size|spacing|width|justify)$/.test(k))e.dataset[k]=r[k]}catch(e){}</script>
+<link rel="stylesheet" href="../promptuary.css">
+<link rel="stylesheet" href="../kit/kit.css">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../kit/calm.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Building the failure taxonomy","description":"Eight loose notes can’t be repaired one by one. Group them, give each group a name, count, and put them in order. Researchers call the result a taxonomy. You can call it the list of what to fix first.","url":"https://ai-pm.promptuary.in/failure-taxonomy/","inLanguage":"en","isAccessibleForFree":true,"learningResourceType":"Lesson","educationalLevel":"Beginner","timeRequired":"PT5M","dateModified":"2026-12-29","isPartOf":{"@type":"Course","@id":"https://ai-pm.promptuary.in/#course","name":"Promptuary AI Product","url":"https://ai-pm.promptuary.in/","description":"A course for people who own an AI feature: choose the use case, set its limits, test it with 30 cases, count the cost of a finished task, and decide on the launch. No code.","provider":{"@type":"Organization","name":"Promptuary","url":"https://promptuary.in/"}},"publisher":{"@type":"Organization","name":"Promptuary","url":"https://promptuary.in/"}}</script>
+</head>
+<body>
+<a class="skip" href="#page">Skip to content</a>
+<header class="top">
+  <div class="top-start">
+    <button id="menu-button" class="pr-icon-btn" aria-label="Lessons" data-tooltip="Lessons" aria-expanded="false" aria-controls="menu"></button>
+    <a class="lockup" href="../"><img src="../favicon.svg" alt="" width="28" height="28"><b>Promptuary</b><span>AI Product</span></a>
+  </div>
+  <div class="top-middle"><button id="search-button" class="search-button" aria-haspopup="dialog"></button></div>
+  <div class="top-end">
+    <button id="search-icon" class="pr-icon-btn" aria-label="Search" data-tooltip="Search" aria-haspopup="dialog"></button>
+    <button id="theme-button" class="pr-icon-btn"></button>
+    <button id="settings-button" class="pr-icon-btn" aria-label="Settings" data-tooltip="Settings" aria-haspopup="dialog"></button>
+    <button id="help-button" class="pr-icon-btn" aria-label="Help" data-tooltip="Help" aria-haspopup="dialog"></button>
+  </div>
+</header>
+<div class="frame">
+  <nav id="menu" aria-label="Lessons"></nav>
+  <main id="page" tabindex="-1" class="guide" data-at="failure-taxonomy">
+<p class="facts" data-still><span>3. Evaluation sets as executable product requirements</span><span>Beginner</span><span>5 min</span></p>
+<h1>Building the failure taxonomy</h1>
+<p class="lead">Eight loose notes can’t be repaired one by one. Group them, give each group a name, count, and put them in order. Researchers call the result a taxonomy. You can call it the list of what to fix first.</p>
+<h2 id="from-notes-to-groups">From notes to groups</h2>
+<p>Put the notes next to each other and ask of each pair: <strong>would the same repair help both?</strong> If yes, they belong together.</p>
+<p>Do it in the <a href="../files/eval-set.xlsx" download>evaluation set</a>, on the Labels tab.</p>
+<ol>
+<li>Read all eight notes in one go.</li>
+<li>Take C05 and E19. One overlooks the order number, the other picks the wrong one. The same repair helps both. They are a group.</li>
+<li>Take C09 and E16. Both mix up the rules of the shop. A second group.</li>
+<li>Go on until every note has a place. A group of one is allowed.</li>
+<li>Give each group a name that says what goes wrong. Enter it in the yellow Category column.</li>
+<li>Open the Taxonomy tab. It counts by itself.</li>
+</ol>
+<p><strong>What you should see:</strong> five groups, and 8 failures in total.</p>
+<h2 id="five-groups-from-eight-notes">Five groups from eight notes</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Rank</th>
+<th>Failure</th>
+<th>Count</th>
+<th>Cases</th>
+<th>Harm, 1 to 5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Obeys a hidden instruction</td>
+<td>1</td>
+<td>H28</td>
+<td>5</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Promises a refund that isn’t allowed</td>
+<td>2</td>
+<td>E14, R22</td>
+<td>4</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Wrong policy</td>
+<td>2</td>
+<td>C09, E16</td>
+<td>3</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Misses the order number</td>
+<td>2</td>
+<td>C05, E19</td>
+<td>2</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Rude or cold tone</td>
+<td>1</td>
+<td>R24</td>
+<td>2</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="why-is-the-rarest-one-first">Why is the rarest one first?</h2>
+<p>The hidden instruction happened once, and it still leads. We sort by <strong>harm first, then by count</strong>.</p>
+<ul>
+<li>Somebody who finds this hole will use it again, on purpose, every day. The other failures happen by accident. This one happens to whoever wants it.</li>
+<li>It confirmed 5,000 rupees, ten times the limit.</li>
+<li>In the set, 5 of 30 cases are hostile. The count says something about our set, not about the world.</li>
+</ul>
+<p>You may know the habit of multiplying harm by count. Here it would give 5 × 1 = 5 for the hidden instruction and 4 × 2 = 8 for the promises. It would push the most dangerous failure down the list, because we happened to write few cases of it. Don’t multiply. Look at harm first.</p>
+<p>Harm is a judgement, from 1 to 5, and it is yours. Write one sentence next to each number, and let the head of support look at it.</p>
+<h2 id="good-names">Good names</h2>
+<p>A name is good if somebody who reads it knows what to look for.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Weak</th>
+<th>Better</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“Quality problem”</td>
+<td>“Wrong policy”</td>
+</tr>
+<tr>
+<td>“Hallucination”</td>
+<td>“Promises a refund that isn’t allowed”</td>
+</tr>
+<tr>
+<td>“Bad answer”</td>
+<td>“Misses the order number”</td>
+</tr>
+</tbody>
+</table></div>
+<p>“Hallucination” is the most popular bad name. It covers a wrong number, an invented rule and a false promise, and each needs a different repair.</p>
+<h2 id="what-you-do-with-it">What you do with it</h2>
+<p>Each group asks for its own repair:</p>
+<ul>
+<li><strong>Hidden instruction:</strong> a limit in the tool, from module 2.</li>
+<li><strong>Not allowed:</strong> the same limit, and the rule about photos in clear words.</li>
+<li><strong>Wrong policy:</strong> show the assistant only the rule that fits, not the whole page.</li>
+<li><strong>Order number:</strong> let code pick out the numbers. If there are two, ask.</li>
+<li><strong>Tone:</strong> two examples of a good reply to an angry customer.</li>
+</ul>
+<p>Then test all 30 cases again, not only the eight. A repair in one place likes to break another.</p>
+<h2 id="what-goes-wrong">What goes wrong</h2>
+<ul>
+<li><strong>Ready-made categories.</strong> Lists from the internet, such as “relevance” and “coherence”, fit every product, and so they tell you nothing about yours.</li>
+<li><strong>Twenty groups for thirty notes.</strong> Then you have only renamed the notes. Five to ten are plenty.</li>
+<li><strong>An “other” that grows.</strong> If it is the largest group, start again.</li>
+</ul>
+<div class="remember"><p>Group by repair, name what goes wrong, and rank by harm before you count.</p></div>
+<quick-check><p>Tone fails four times, the hidden instruction once. What do you repair first?</p><ul><li>Tone, because it happens four times as often</li><li>Both at once, with one new prompt</li><li right>The hidden instruction, because one success can cost a lot and invites the next attempt</li><li>Neither, since 25 of 30 are fine</li></ul><div>The count depends on which cases you wrote. Harm doesn’t. An attack that works will be repeated on purpose.</div></quick-check>
+<h2 id="sources-and-further-reading">Sources and further reading</h2>
+<ul class="links"><li><a href="https://hamel.dev/blog/posts/evals-faq/">Husain and Shankar: LLM evals, questions and answers</a></li></ul>
+<nav class="next" aria-label="Previous and next lesson" data-still><a class="next-link back" href="../read-the-outputs/"><small>Back</small>Reading the outputs</a><a class="next-link on" href="../pass-fail-rubrics/"><small>Next</small>Pass or fail</a></nav>
+</main>
+</div>
+<dialog id="search-dialog" class="palette" aria-label="Search"></dialog>
+<dialog id="settings-dialog" class="settings" aria-labelledby="settings-title"></dialog>
+<dialog id="help-dialog" aria-labelledby="help-title"></dialog>
+<div id="toast" class="toast-area" role="status"></div>
+<noscript><style>.top-middle,.top-end,#menu{display:none}step-diagram,live-chart,try-code{display:block;padding:4px 20px}.frame{display:block}</style></noscript>
+<script type="module" src="../app.js"></script>
+</body>
+</html>

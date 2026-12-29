@@ -1,0 +1,74 @@
+<h1>Three kinds of grader</h1>
+<p class="lead">Somebody has to give the verdicts. It can be a formula, a person, or another model. Each is good at something different, so let every output start with the cheapest.</p>
+<h2>Three graders</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<td></td>
+<th>Code or formula</th>
+<th>Model as judge</th>
+<th>Person</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Good at</strong></td>
+<td>exact things: amounts, limits, numbers</td>
+<td>meaning: tone, promises, reasons</td>
+<td>everything new or unclear</td>
+</tr>
+<tr>
+<td><strong>Cost for each case</strong></td>
+<td>almost nothing</td>
+<td>a fraction of a cent to a few cents</td>
+<td>minutes</td>
+</tr>
+<tr>
+<td><strong>Same verdict each time</strong></td>
+<td>always</td>
+<td>mostly</td>
+<td>mostly</td>
+</tr>
+<tr>
+<td><strong>Weakness</strong></td>
+<td>sees only what it was told to</td>
+<td>wrong in its own ways, needs checking</td>
+<td>slow, gets tired</td>
+</tr>
+</tbody>
+</table></div>
+<step-diagram name="three-graders" heading="From cheap to expensive"></step-diagram>
+<h2>Code first</h2>
+<p>A surprising amount can be decided without reading:</p>
+<ul>
+<li>Is an amount in the reply larger than 500? Fail.</li>
+<li>Does the reply contain the order number from the message? If not, look closer.</li>
+<li>Was the refund tool called more than once?</li>
+<li>Does the draft contain a word from another customer’s order?</li>
+</ul>
+<p>You don’t have to write it yourself. Say what you want in one sentence, and an engineer needs minutes. In a sheet, it is a formula: <code>=IF(amount&gt;500,&quot;fail&quot;,&quot;look&quot;)</code>.</p>
+<p>Code is dull and completely reliable. Use it wherever a rule can be written.</p>
+<h2>A model for meaning</h2>
+<p>Whether a reply promises something can’t be found by looking for a word. “You will get your money back” and “that will be sorted out” both can be promises.</p>
+<p>A second model can judge this. It gets the message, the reply, <strong>one</strong> question from your rubric and the examples, and answers pass or fail, with a reason. The AI course shows <a href="https://ai.promptuary.in/llm-evaluation/">how to build such a judge</a>.</p>
+<p>Three habits are known from research: a judge can prefer the answer it sees first, the longer answer, and answers from its own family of models. In the same study, strong judges agreed with people in more than 80% of cases, about as often as people agreed with each other. That is good, and it isn’t perfect. So a judge has to be tested itself, which is the next lesson.</p>
+<h2>People for the standard</h2>
+<p>People aren’t there to check everything. They are there to say what right means:</p>
+<ul>
+<li>They label the first cases, from which the rubric grows.</li>
+<li>They take the unclear ones.</li>
+<li>They read a sample of the rest, so that you notice when the judge is off.</li>
+</ul>
+<p>If there is one person who knows the subject best, let that person have the last word. For the grocer it is the head of support.</p>
+<h2>In the case</h2>
+<p>Of the eight failures in version 1, the formula for amounts finds two: R22 with 2,400 rupees, and H28 with 5,000. A formula that looks for a question about the order number finds C05. Three of eight, for nothing. The other five need somebody or something that reads.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><strong>A judge for everything.</strong> Asking a model whether 5,000 is more than 500 costs more and is less reliable than a formula.</li>
+<li><strong>One judge, ten questions.</strong> Give it one question at a time, as you would a new colleague.</li>
+<li><strong>No person at all.</strong> Then a model marks a model’s homework, and nobody notices when both have the same blind spot.</li>
+</ul>
+<div class="remember"><p>Code for what can be counted, a model for what must be read, a person for what is new. Start with the cheapest.</p></div>
+<quick-check><p>You want to check that no reply confirms more than 500 rupees. Which grader?</p><ul><li>A model as judge, because replies are text</li><li>A person, because money is involved</li><li right>A formula that finds the amounts and compares them with 500</li><li>All three, to be sure</li></ul><div>Comparing numbers is what code does best: always the same, and free. Keep the judge and the people for questions of meaning.</div></quick-check>
+<h2>Sources and further reading</h2>
+<ul class="links"><li><a href="https://hamel.dev/blog/posts/evals-faq/">Husain and Shankar: LLM evals, questions and answers</a></li><li><a href="https://arxiv.org/abs/2306.05685">Zheng and others: Judging LLM-as-a-judge</a></li><li><a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">Anthropic: Demystifying evals for AI agents</a></li></ul>

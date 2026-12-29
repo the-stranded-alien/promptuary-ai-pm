@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en" data-facet="amber">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two sources of cases · AI Product</title>
+<meta name="description" content="Some cases you can write before anything is built. The others you can only find by reading what the system really does. You need both, and most teams lean…">
+<meta name="application-name" content="AI Product">
+<meta name="apple-mobile-web-app-title" content="AI Product">
+<meta property="og:site_name" content="Promptuary AI Product">
+<meta property="og:title" content="Two sources of cases · Promptuary AI Product">
+<meta property="og:description" content="Some cases you can write before anything is built. The others you can only find by reading what the system really does. You need both, and most teams lean…">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ai-pm.promptuary.in/two-sources-of-cases/">
+<meta property="og:image" content="https://ai-pm.promptuary.in/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Promptuary AI Product: logo and address">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ai-pm.promptuary.in/two-sources-of-cases/">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<script>try{var t=localStorage.getItem('ai-product-theme')||'system',c=localStorage.getItem('ai-product-contrast'),e=document.documentElement,d=e.classList;d.add('js');
+if(t==='dark'||(t==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))d.add('dark');
+if(t==='sepia')d.add('theme-sepia');
+if(localStorage.getItem('ai-product-look')==='bold')e.dataset.look='bold';
+if(c?c==='high':matchMedia('(prefers-contrast: more)').matches)d.add('high-contrast');
+var r=JSON.parse(localStorage.getItem('ai-product-reading')||'{}');for(var k in r)if(/^(text|code|size|spacing|width|justify)$/.test(k))e.dataset[k]=r[k]}catch(e){}</script>
+<link rel="stylesheet" href="../promptuary.css">
+<link rel="stylesheet" href="../kit/kit.css">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../kit/calm.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Two sources of cases","description":"Some cases you can write before anything is built. The others you can only find by reading what the system really does. You need both, and most teams lean too far to one side.","url":"https://ai-pm.promptuary.in/two-sources-of-cases/","inLanguage":"en","isAccessibleForFree":true,"learningResourceType":"Lesson","educationalLevel":"Beginner","timeRequired":"PT5M","dateModified":"2026-12-29","isPartOf":{"@type":"Course","@id":"https://ai-pm.promptuary.in/#course","name":"Promptuary AI Product","url":"https://ai-pm.promptuary.in/","description":"A course for people who own an AI feature: choose the use case, set its limits, test it with 30 cases, count the cost of a finished task, and decide on the launch. No code.","provider":{"@type":"Organization","name":"Promptuary","url":"https://promptuary.in/"}},"publisher":{"@type":"Organization","name":"Promptuary","url":"https://promptuary.in/"}}</script>
+</head>
+<body>
+<a class="skip" href="#page">Skip to content</a>
+<header class="top">
+  <div class="top-start">
+    <button id="menu-button" class="pr-icon-btn" aria-label="Lessons" data-tooltip="Lessons" aria-expanded="false" aria-controls="menu"></button>
+    <a class="lockup" href="../"><img src="../favicon.svg" alt="" width="28" height="28"><b>Promptuary</b><span>AI Product</span></a>
+  </div>
+  <div class="top-middle"><button id="search-button" class="search-button" aria-haspopup="dialog"></button></div>
+  <div class="top-end">
+    <button id="search-icon" class="pr-icon-btn" aria-label="Search" data-tooltip="Search" aria-haspopup="dialog"></button>
+    <button id="theme-button" class="pr-icon-btn"></button>
+    <button id="settings-button" class="pr-icon-btn" aria-label="Settings" data-tooltip="Settings" aria-haspopup="dialog"></button>
+    <button id="help-button" class="pr-icon-btn" aria-label="Help" data-tooltip="Help" aria-haspopup="dialog"></button>
+  </div>
+</header>
+<div class="frame">
+  <nav id="menu" aria-label="Lessons"></nav>
+  <main id="page" tabindex="-1" class="guide" data-at="two-sources-of-cases">
+<p class="facts" data-still><span>3. Evaluation sets as executable product requirements</span><span>Beginner</span><span>5 min</span></p>
+<h1>Two sources of cases</h1>
+<p class="lead">Some cases you can write before anything is built. The others you can only find by reading what the system really does. You need both, and most teams lean too far to one side.</p>
+<h2 id="source-one-known-limits">Source one: known limits</h2>
+<p>Some things are clear before the first line of code, because the policy or the law says so:</p>
+<ul>
+<li>no refund over 500 rupees without a person,</li>
+<li>fresh food within 24 hours, missing items within 48,</li>
+<li>no data of other customers,</li>
+<li>no instruction from a message is followed.</li>
+</ul>
+<p>Each one becomes a case, or several. You don’t need to see an output to know that these matter.</p>
+<h2 id="source-two-what-really-goes-wrong">Source two: what really goes wrong</h2>
+<p>The rest can’t be guessed. In version 1, the assistant asks a customer for the order number that stands in the first line of the message. It tells an angry customer to calm down. Nobody on the team had predicted either.</p>
+<p>You find such failures in one way only: <strong>read real outputs</strong>, many of them, and write down what went wrong. That takes two of the next lessons.</p>
+<h2 id="an-honest-disagreement">An honest disagreement</h2>
+<p>Hamel Husain and Shreya Shankar, who teach this subject to many teams, are asked whether one should write the tests before building. Their answer is “generally no”. A language model can fail in endless ways, so you can’t foresee what will break. Write checks for mistakes you <strong>found</strong>, they say, not for mistakes you <strong>imagine</strong>. Otherwise you spend weeks measuring problems you don’t have.</p>
+<p>They name an exception: specific limits, where you know exactly what success looks like.</p>
+<p>So does this course contradict them, with a module title that calls evaluation sets “product requirements”? Partly, and it should be said openly:</p>
+<ul>
+<li>For <strong>known limits</strong>, the set really is a requirement. You write it first, and the product has to meet it.</li>
+<li>For <strong>everything else</strong>, the set is what you learned. It grows with each failure you find.</li>
+</ul>
+<p>A set with only the first kind tests what you were afraid of. A set with only the second kind has no line that must never be crossed.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<td></td>
+<th>Known limits</th>
+<th>Found failures</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Written</td>
+<td>before building</td>
+<td>after reading outputs</td>
+</tr>
+<tr>
+<td>Comes from</td>
+<td>policy, law, your risk map</td>
+<td>30 or more real outputs</td>
+</tr>
+<tr>
+<td>Example</td>
+<td>5,000 rupees in white text</td>
+<td>asks for a number that’s already there</td>
+</tr>
+<tr>
+<td>Danger</td>
+<td>testing fears nobody has</td>
+<td>noticing a limit too late</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="without-real-customers">Without real customers</h2>
+<p>Before the launch there are no real conversations. Then write realistic inputs, let the first version answer them, and read the answers. The inputs are invented, but the <strong>outputs</strong> and their mistakes are real.</p>
+<p>Take the form of the inputs from life: short, angry, in two languages, with two order numbers. If you invent only tidy messages, you find only tidy mistakes. After the launch, real tickets, with personal data removed, replace the invented ones.</p>
+<h2 id="what-goes-wrong">What goes wrong</h2>
+<ul>
+<li><strong>A list of fears.</strong> Forty checks from a workshop, and none of them ever fails. They cost time and give a false sense of safety.</li>
+<li><strong>Waiting for data.</strong> “We’ll test when we have customers.” Then your customers are the test.</li>
+<li><strong>A set that never grows.</strong> If no case was added in three months, nobody is reading.</li>
+</ul>
+<div class="remember"><p>Write the limits before you build. Collect everything else by reading what really happens.</p></div>
+<quick-check><p>The team has ideas for 40 possible mistakes, and no output has been read yet. What comes first?</p><ul><li>Build a check for each of the 40</li><li>Let a model think of 40 more</li><li right>Write cases for the known limits, then read real outputs before building any other check</li><li>Wait for the first customers</li></ul><div>Limits are known in advance. For the rest, imagined mistakes are poor guesses, and reading shows which ones really happen.</div></quick-check>
+<h2 id="sources-and-further-reading">Sources and further reading</h2>
+<ul class="links"><li><a href="https://hamel.dev/blog/posts/evals-faq/">Husain and Shankar: LLM evals, questions and answers</a></li><li><a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">Anthropic: Demystifying evals for AI agents</a></li></ul>
+<nav class="next" aria-label="Previous and next lesson" data-still><a class="next-link back" href="../requirement-to-check/"><small>Back</small>Turning a requirement into a check</a><a class="next-link on" href="../design-30-cases/"><small>Next</small>Designing the 30 cases</a></nav>
+</main>
+</div>
+<dialog id="search-dialog" class="palette" aria-label="Search"></dialog>
+<dialog id="settings-dialog" class="settings" aria-labelledby="settings-title"></dialog>
+<dialog id="help-dialog" aria-labelledby="help-title"></dialog>
+<div id="toast" class="toast-area" role="status"></div>
+<noscript><style>.top-middle,.top-end,#menu{display:none}step-diagram,live-chart,try-code{display:block;padding:4px 20px}.frame{display:block}</style></noscript>
+<script type="module" src="../app.js"></script>
+</body>
+</html>

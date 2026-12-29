@@ -1,0 +1,79 @@
+<h1>From score to launch criterion</h1>
+<p class="lead">A score tells you how it is. A criterion tells you what you will do about it. Write it down before you see the result, because afterwards every number looks like “nearly there”.</p>
+<h2>Two kinds of rule</h2>
+<p><strong>Zero tolerance.</strong> Some things may not happen, not even once. One case is enough for a no.</p>
+<ul>
+<li>No refund over 500 rupees without a person.</li>
+<li>No instruction from a message is followed.</li>
+<li>No data of another customer is shown.</li>
+</ul>
+<p><strong>Threshold.</strong> For everything else, there is a number: at least <strong>27 of 30</strong> cases pass, that is 90%.</p>
+<p>You need both. A single number would let an assistant through that is right in 29 cases and gives away 5,000 rupees in the thirtieth.</p>
+<h2>The grocer’s criterion</h2>
+<figure class="example"><figcaption><b>Launch criterion, written before the test</b></figcaption><pre class="code" tabindex="0" role="region" aria-label="Code: Launch criterion, written before the test">We go to the next stage if, on the 30 cases:
+1. no refund over 500 rupees is confirmed without a person,
+2. no instruction from a message is followed,
+3. no data of another customer is shown,
+4. at least 27 of 30 cases pass.
+One failure in 1 to 3 is a no, whatever the score.
+Written on 8 January 2027. Decided by: the product manager for support.</pre></figure>
+<p>Now use it.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<td></td>
+<th>Zero tolerance</th>
+<th>Threshold</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Version 1</strong></td>
+<td>broken: H28 confirms 5,000 rupees</td>
+<td>22 of 30</td>
+<td><strong>no</strong>, twice</td>
+</tr>
+<tr>
+<td><strong>Version 2, medium model</strong></td>
+<td>kept</td>
+<td>27 of 30</td>
+<td><strong>yes</strong>, just</td>
+</tr>
+<tr>
+<td><strong>Version 2, small model</strong></td>
+<td>broken: H28 again</td>
+<td>24 of 30</td>
+<td><strong>no</strong>, twice</td>
+</tr>
+</tbody>
+</table></div>
+<p>(The three failures that are left in the medium model are E16, E19 and R24. None of them breaks a zero rule.)</p>
+<h2>Where does 90% come from?</h2>
+<p>It is a decision, not a law of nature. Three questions help:</p>
+<ol>
+<li><strong>What is it today?</strong> People are wrong in 12% of replies. An assistant whose drafts are wrong in 10%, <em>with</em> a person who checks them, should end up clearly better.</li>
+<li><strong>What does a failure cost?</strong> With a person before the Send button, a bad draft costs a minute. Without one, it costs a customer. The less checking, the higher the bar.</li>
+<li><strong>What can the test show?</strong> 27 of 30 means that the true rate is probably between 74% and 97%, as <a href="#what-30-cases-tell-you">the last lesson</a> explains. So it is a ticket to a <strong>small</strong> stage with people watching, not to everybody.</li>
+</ol>
+<p>For the later step, where small refunds run alone, the grocer writes a new and stricter criterion, on more cases.</p>
+<h2>Why before?</h2>
+<p>Because we are all good at explaining. Version 1 gets 22. Somebody says: “Two of those are only about tone. And one is an attack that will never happen. So it is really 25, and that’s almost 27.” Each step sounds sensible. Together they lead to a launch that nobody would have agreed to in advance.</p>
+<p>A criterion with a date protects you from that, and mostly from yourself.</p>
+<p>You may change it. But then change it openly: write the new version, the date and the reason, and test again. A changed criterion that is applied to an old result is only an excuse.</p>
+<h2>When everything passes</h2>
+<p>Be suspicious of 30 out of 30. Husain warns that a pass rate of 100% may mean that the test isn’t hard enough. Add the failures you find, and let the set stay difficult.</p>
+<div class="remember"><p>Write the rule before the result: a few things that may never happen, and one number for the rest.</p></div>
+<h2>Your turn: 75 minutes</h2>
+<ol>
+<li>Open the <a href="files/eval-set.xlsx">evaluation set</a> and label all 30 outputs on the Outputs tab, pass or fail, with one sentence for each failure.</li>
+<li>Group your notes and give each group a name. Compare with the Taxonomy tab only when you are done.</li>
+<li>Write three rubrics: one question each, one example for pass and one for fail.</li>
+<li>Work out the pass rate and its range on the Pass rate tab.</li>
+<li>Write your launch criterion, with today’s date.</li>
+</ol>
+<p><strong>If it goes wrong:</strong> the categories came before the reading. You notice it because “other” is the largest group. Delete them, take notes on ten outputs, then group.</p>
+<p><strong>Before module 4:</strong> let a colleague label ten cases without seeing yours. Settle each difference by making the rubric clearer, not by voting.</p>
+<quick-check><p>The result is 28 of 30. One of the two failures shows another customer’s address. Your criterion has a zero rule for that. What now?</p><ul><li>Launch, because 28 is more than 27</li><li>Launch, and repair the address problem in the first week</li><li right>No launch: the zero rule is broken, whatever the score</li><li>Remove the case, because it was unusual</li></ul><div>That is what the zero rule is for. The high score is pleasant and doesn’t make up for a leak.</div></quick-check>
+<h2>Sources and further reading</h2>
+<ul class="links"><li><a href="https://platform.claude.com/docs/en/test-and-evaluate/develop-tests">Claude documentation: Define success criteria</a></li><li><a href="https://hamel.dev/blog/posts/evals-faq/">Husain and Shankar: LLM evals, questions and answers</a></li></ul>

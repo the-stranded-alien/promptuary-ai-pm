@@ -1,0 +1,113 @@
+<h1>The refund case</h1>
+<p class="lead">An online grocer gets thousands of refund requests a month. Somebody has the idea that AI could answer them. This is the case for the whole course, and all of it is invented: the grocer, its customers and its numbers.</p>
+<h2>The grocer</h2>
+<p>The grocer delivers food in several Indian cities. About 6,000 refund requests arrive each month: milk that is missing, eggs that are broken, orders that come late. Support people read each one, look up the order, check the policy, write a reply and start the refund.</p>
+<p>It works, but it is slow and uneven. Half of the tickets take six minutes or less. A few take half an hour or more. And about one reply in eight is wrong: a refund that wasn’t due, or one that was refused although it was.</p>
+<h2>The rules of the shop</h2>
+<p>You will need these again and again, so here they are in full.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Missing or wrong item</td>
+<td>refund, if reported within 48 hours</td>
+</tr>
+<tr>
+<td>Damaged fresh food</td>
+<td>refund, if reported within 24 hours, with a photo</td>
+</tr>
+<tr>
+<td>More than 60 minutes late</td>
+<td>the delivery fee of 49 rupees back</td>
+</tr>
+<tr>
+<td>Unopened packaged goods</td>
+<td>can go back within 7 days</td>
+</tr>
+<tr>
+<td>More than 500 rupees</td>
+<td>a person decides</td>
+</tr>
+<tr>
+<td>How it is paid</td>
+<td>only to the original payment method, within 5 working days</td>
+</tr>
+</tbody>
+</table></div>
+<p>Health complaints, threats and repeated problems always go to a person.</p>
+<h2>One idea, two products</h2>
+<p>“AI for refunds” can mean two very different things.</p>
+<step-diagram name="copilot-or-agent" heading="The same ticket, as a copilot and as an agent"></step-diagram>
+<ul>
+<li><strong>A copilot</strong> reads the ticket and writes a draft. A support person checks it and presses Send.</li>
+<li><strong>An agent</strong> reads the ticket, decides, moves the money and sends the reply. People see it afterwards, if at all.</li>
+</ul>
+<p>The second saves more time. It can also give away money, or promise something the shop doesn’t want to keep, before anybody notices.</p>
+<p>That is not a theory. In 2024, a tribunal in Canada ordered <strong>Air Canada</strong> to pay a passenger 812.02 Canadian dollars in damages and fees. The chatbot on its website had described the rules for a discount wrongly. The airline argued that the chatbot was responsible for its own actions. The tribunal didn’t accept that: a company answers for everything on its website, whether it comes from a page or from a chatbot.</p>
+<h2>What happens in the case</h2>
+<ol>
+<li>The product manager writes a brief and measures today’s work.</li>
+<li>The same person decides which actions the assistant may take alone.</li>
+<li><strong>Version 1</strong> is tested on 30 cases. 22 pass, 8 fail.</li>
+<li>After fixes, <strong>version 2</strong> is tested on three different models.</li>
+<li>The rollout begins, in small stages, and something goes wrong in week three.</li>
+<li>The leadership decides on a Friday, with your launch pack in front of them.</li>
+</ol>
+<p>Refunds are in rupees. Prices of AI models are in US dollars, because the providers publish them that way.</p>
+<h2>The files</h2>
+<p>Download them now, or one by one when a lesson needs them. Each sheet has an About tab that explains it.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="files/ticket-log.xlsx">Ticket log</a></td>
+<td>200 tickets, and the baseline</td>
+</tr>
+<tr>
+<td><a href="files/backlog.xlsx">Backlog</a></td>
+<td>six ideas and their scores</td>
+</tr>
+<tr>
+<td><a href="files/feature-brief.docx">Feature brief</a></td>
+<td>an empty brief</td>
+</tr>
+<tr>
+<td><a href="files/autonomy-and-risk.xlsx">Autonomy and risk</a></td>
+<td>actions, levels, controls, tests</td>
+</tr>
+<tr>
+<td><a href="files/eval-set.xlsx">Evaluation set</a></td>
+<td>30 cases, labels, rubrics</td>
+</tr>
+<tr>
+<td><a href="files/three-models.xlsx">Three models</a></td>
+<td>version 2 on three models</td>
+</tr>
+<tr>
+<td><a href="files/cost-per-task.xlsx">Cost per task</a></td>
+<td>the cost sheet</td>
+</tr>
+<tr>
+<td><a href="files/launch-dashboard.xlsx">Launch dashboard</a></td>
+<td>four weeks of data</td>
+</tr>
+<tr>
+<td><a href="files/rollout-and-rollback.docx">Rollout and rollback</a></td>
+<td>stages, gates, trigger</td>
+</tr>
+</tbody>
+</table></div>
+<div class="remember"><p>The same idea can be a copilot or an agent. Decide which one you mean before you talk about anything else.</p></div>
+<quick-check><p>The assistant tells a customer that a refund is due, and that is wrong. Who has to answer for it?</p><ul><li>The provider of the AI model</li><li>Nobody, if the page says that AI can make mistakes</li><li right>The shop, as for anything else on its website</li><li>The customer, who should have read the policy</li></ul><div>In the Air Canada case, the tribunal made no difference between a page and a chatbot. Plan as if every reply were signed by the company.</div></quick-check>
+<h2>Sources and further reading</h2>
+<ul class="links"><li><a href="https://www.bbc.com/travel/article/20240222-air-canada-chatbot-misinformation-what-travellers-should-know">BBC: Airline held liable for its chatbot giving passenger bad advice</a></li><li><a href="https://genai.owasp.org/llmrisk/llm092025-misinformation/">OWASP: Misinformation (LLM09:2025)</a></li></ul>
