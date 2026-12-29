@@ -1,0 +1,39 @@
+<h1>Fallback to people that works</h1>
+<p class="lead">“A person takes over” is written in every plan. In real life, it often means a full inbox that nobody opens. A fallback has three parts: when, with what, and to whom.</p>
+<h2>When to hand over</h2>
+<p>Write the list before the launch. The grocer hands over when:</p>
+<ul>
+<li><strong>the rules say so:</strong> more than 500 rupees, health, threats, a repeated problem,</li>
+<li><strong>something is missing:</strong> no photo, no order found after three attempts,</li>
+<li><strong>two answers are possible:</strong> two order numbers, two rules,</li>
+<li><strong>the customer asks for it.</strong> Always, without a discussion.</li>
+</ul>
+<p>OpenAI’s guide for agents names two reasons for a person to step in: too many failed attempts, and actions with a high risk. The other two are ours.</p>
+<h2>What goes with it</h2>
+<p>The person should not have to start from zero, and the customer should not have to tell the story twice.</p>
+<step-diagram name="hand-over" heading="A case goes to a person"></step-diagram>
+<figure class="example"><figcaption><b>What a person needs</b></figcaption><pre class="code" tabindex="0" role="region" aria-label="Code: What a person needs">Customer:  wrote at 14:02, order 48770, soap
+Why me:    health complaint (rule: always a person)
+Said so far: &#34;A colleague will call you today.&#34;
+Checked:   delivered yesterday, no other complaint
+Next step: call, ask about symptoms, no advice</pre></figure>
+<p>Five lines. The most important one is the third: what did the assistant already <strong>promise</strong>?</p>
+<h2>Does anybody have time?</h2>
+<p>This question decides whether the fallback is real. Do the sum.</p>
+<p>The grocer has 6,000 tickets a month, about 200 a day. If 15% are handed over, that is <strong>30 a day</strong>. At 12 minutes each, it is 6 hours: nearly one full person. Who is that?</p>
+<p>If the answer is “the team will manage”, the fallback exists on paper only. Either plan the hours, or hand over less, or launch smaller.</p>
+<p>And say something honest to the customer. “A colleague will call you today” is only good if it happens today. “By tomorrow evening” that is kept beats “at once” that isn’t.</p>
+<h2>Keep people in practice</h2>
+<p>If the assistant writes every easy reply for a year, new colleagues never learn the easy cases. Then one day it is switched off. So let everybody answer a few tickets a week by hand.</p>
+<p>The AI course goes deeper into <a href="https://ai.promptuary.in/human-in-the-loop/">approvals and handing over</a>, also for agents that act alone.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><strong>The dead end.</strong> “I can’t help with that.” Full stop. The customer writes again, angrier.</li>
+<li><strong>Handing over everything.</strong> At 60%, you have built an expensive way of sorting mail. Look at the reasons and repair the most frequent one.</li>
+<li><strong>Handing over nothing.</strong> Zero cases isn’t a success. It is a sign that the assistant doesn’t know its limits.</li>
+<li><strong>Hidden exits.</strong> Customers who have to write “human” three times remember it.</li>
+</ul>
+<div class="remember"><p>A fallback has a trigger, a hand-over note and a person with time. If one is missing, it is only a sentence.</p></div>
+<quick-check><p>Your plan says: “In difficult cases, a person takes over.” What is the first question to ask?</p><ul><li>Which model decides what is difficult?</li><li>Can we avoid difficult cases?</li><li right>How many cases a day will that be, and who has the time for them?</li><li>How do we apologise?</li></ul><div>Without planned hours, the cases pile up. The number and the person make a fallback out of a sentence.</div></quick-check>
+<h2>Sources and further reading</h2>
+<ul class="links"><li><a href="https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf">OpenAI: A practical guide to building agents</a></li><li><a href="https://pair.withgoogle.com/guidebook-v2/chapter/errors-failing/">Google PAIR guidebook: Errors and graceful failure</a></li></ul>

@@ -1,0 +1,87 @@
+<h1>Rollout in stages</h1>
+<p class="lead">Don’t launch on one day. Open five doors, one after another, and put a gate in front of each: a number, a time window, and a person who says yes or no.</p>
+<h2>Five stages</h2>
+<step-diagram name="rollout-gates" heading="Five stages, and one step back"></step-diagram>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Who sees it</th>
+<th>Gate to the next stage</th>
+<th>Time</th>
+<th>Owner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. <strong>Shadow</strong></td>
+<td>nobody: drafts are written and thrown away</td>
+<td>27 of 30 cases and 90 of 100 drafts pass</td>
+<td>2 weeks</td>
+<td>product manager</td>
+</tr>
+<tr>
+<td>2. <strong>Inside</strong></td>
+<td>ten support people</td>
+<td>90 of 100 pass, at least 60% of drafts are used</td>
+<td>2 weeks</td>
+<td>head of support</td>
+</tr>
+<tr>
+<td>3. <strong>5% of tickets</strong></td>
+<td>customers, a person sends</td>
+<td>90 of 100 pass, median at most 5 minutes</td>
+<td>2 weeks</td>
+<td>product manager</td>
+</tr>
+<tr>
+<td>4. <strong>25% of tickets</strong></td>
+<td>customers, a person sends</td>
+<td>90 of 100 pass <strong>each week</strong>, median at most 5 minutes</td>
+<td>4 weeks</td>
+<td>product manager</td>
+</tr>
+<tr>
+<td>5. <strong>Everyone</strong></td>
+<td>all</td>
+<td>the weekly sample stays at 90 or more</td>
+<td>for good</td>
+<td>head of support</td>
+</tr>
+</tbody>
+</table></div>
+<p>At every gate, one more line applies: <strong>no zero rule is broken</strong>. One refund over the limit without a person, one instruction followed from a message, one look at somebody else’s data, and the answer is no.</p>
+<p>The plan is in the <a href="files/rollout-and-rollback.docx">rollout template</a>.</p>
+<h2>Why each stage is there</h2>
+<ul>
+<li><strong>Shadow</strong> shows real tickets to the assistant, and the assistant to nobody. You learn whether your 30 cases were like real life. Nobody can be hurt.</li>
+<li><strong>Inside</strong> shows whether people <em>want</em> it. A good draft that nobody uses saves no time.</li>
+<li><strong>5%</strong> brings the first real customers. About 300 tickets a month, few enough to read a good part of them.</li>
+<li><strong>25%</strong> is the test of the hypothesis from module 1. After four weeks, you know whether 6 minutes became 4.</li>
+<li><strong>Everyone</strong> isn’t the end. It is where the reading must not stop.</li>
+</ul>
+<p>Google’s engineers describe the same idea for ordinary software. They call it <strong>canarying</strong>: a change goes to a small part for a limited time, is evaluated, and only then goes further.</p>
+<h2>A gate that works</h2>
+<p>Compare these two:</p>
+<blockquote>
+<p>“We go on when it looks stable.”</p>
+</blockquote>
+<blockquote>
+<p>“We go on if, in two weeks, at least 90 of 100 randomly chosen replies pass, the median is at most 5 minutes, and no zero rule is broken. The product manager decides on Friday.”</p>
+</blockquote>
+<p>The second has a <strong>number</strong>, a <strong>threshold</strong>, a <strong>time window</strong> and an <strong>owner</strong>. It can say no.</p>
+<h2>The step back</h2>
+<p>In the grocer’s week three at 25%, only 86 of 100 replies pass. The gate says no. The rollout goes <strong>back to 5%</strong>, on the same day. The cause is found and repaired, the whole set runs again, and the four weeks begin anew.</p>
+<p>A step back isn’t a disaster. It is the reason why there are stages. The disaster would have been to notice this at 100%.</p>
+<h2>Who gets the 5%?</h2>
+<p>Choose at random, by the last digits of the order number, for example. If you give it only to your friendliest customers, or only easy tickets, the number at the gate says nothing about the next stage.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><strong>Too short.</strong> Two quiet days prove nothing. A stage must contain a weekend, and better a busy one.</li>
+<li><strong>Skipping stages because it goes well.</strong> The next stage shows mistakes that the last one couldn’t show.</li>
+<li><strong>A gate without a “no”.</strong> If nobody can imagine what a no looks like, it isn’t a gate.</li>
+</ul>
+<div class="remember"><p>Each stage has a gate: a number, a threshold, a time window and an owner. Going back is part of the plan.</p></div>
+<quick-check><p>After one week at 5%, everything looks fine. The gate asks for two weeks. The boss wants to go to 25% now. What do you say?</p><ul><li>Yes, good results speak for themselves</li><li>Yes, but only for one day</li><li right>Not yet: about 75 tickets are too few, and the gate has a window for that reason</li><li>No, and explain that bosses don’t decide</li></ul><div>5% are about 75 tickets a week, fewer than the 100 the gate asks for. The window was set before anybody was in a hurry.</div></quick-check>
+<h2>Sources and further reading</h2>
+<ul class="links"><li><a href="https://sre.google/workbook/canarying-releases/">Google SRE workbook: Canarying releases</a></li><li><a href="https://sre.google/sre-book/reliable-product-launches/">Google SRE book: Reliable product launches at scale</a></li></ul>

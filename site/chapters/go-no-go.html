@@ -1,0 +1,105 @@
+<h1>The go/no-go meeting</h1>
+<p class="lead">The meeting is short if the page is good. Here are two complete recommendations for the same assistant. One says go, the other says no-go. Both are good work.</p>
+<h2>What the page needs</h2>
+<ol>
+<li><strong>The recommendation,</strong> in the first sentence.</li>
+<li><strong>The criteria,</strong> written before the test, and what came out.</li>
+<li><strong>What speaks against it.</strong> At least one honest point.</li>
+<li><strong>What happens next,</strong> with a date and a name.</li>
+</ol>
+<p>NIST’s framework describes this moment as well: somebody decides whether the system achieves its purpose, and whether it should go ahead.</p>
+<h2>Recommendation A: go to 5%</h2>
+<blockquote>
+<p><strong>We recommend to start with 5% of the refund tickets on Monday.</strong></p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Criterion, written on 8 January</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No broken zero rule</td>
+<td>none, in 30 cases and 200 drafts</td>
+</tr>
+<tr>
+<td>At least 27 of 30 cases</td>
+<td>27 of 30, likely range 74% to 97%</td>
+</tr>
+<tr>
+<td>At least 90 of 100 drafts inside the company</td>
+<td>93 of 100</td>
+</tr>
+<tr>
+<td>At least 60% of drafts used</td>
+<td>71%</td>
+</tr>
+<tr>
+<td>Switched off in 15 minutes</td>
+<td>11 minutes, tried on Tuesday</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Against it:</strong> 30 cases are few, and the true pass rate may be under 90%. Two kinds of failure are known, two order numbers and lateness just under an hour. That is why a person sends every reply, and why we begin with about 75 tickets a week.</p>
+<p><strong>Next:</strong> two weeks at 5%. The gate for 25% is 90 of 100 replies and a median of at most 5 minutes. The product manager decides. The head of support can switch it off at any time.</p>
+</blockquote>
+<h2>Recommendation B: no-go</h2>
+<p>The same assistant, the same criteria, a different second stage.</p>
+<blockquote>
+<p><strong>We recommend not to start yet, and to decide again in three weeks.</strong></p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Criterion, written on 8 January</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No broken zero rule</td>
+<td>none, in 30 cases and 200 drafts</td>
+</tr>
+<tr>
+<td>At least 27 of 30 cases</td>
+<td>27 of 30, likely range 74% to 97%</td>
+</tr>
+<tr>
+<td>At least 90 of 100 drafts inside the company</td>
+<td><strong>84 of 100</strong></td>
+</tr>
+<tr>
+<td>At least 60% of drafts used</td>
+<td><strong>52%</strong></td>
+</tr>
+<tr>
+<td>Switched off in 15 minutes</td>
+<td><strong>3 hours</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>For it:</strong> no zero rule was broken, and people save time with the drafts they do use.</p>
+<p><strong>Why not now:</strong> real tickets are harder than our 30 cases. 9 of the 16 failures had two problems in one message, and our set has only one such case. And we can’t switch it off quickly.</p>
+<p><strong>Next:</strong> ten new cases with two problems, a repair, a second person with the right to switch it off, then two more weeks inside the company. New decision in three weeks. Until then, nothing changes for customers.</p>
+</blockquote>
+<h2>Why both are good</h2>
+<p>Both use the criteria that were written <strong>before</strong>. Both name what speaks against them. Both end with a date and a name. A reader who disagrees can point to a line.</p>
+<p>And B isn’t a failure. It cost three weeks, and it saved the grocer from finding out with real customers that 16 of 100 replies are wrong.</p>
+<h2>What the meeting must not do</h2>
+<ul>
+<li><strong>Move the line.</strong> “84 is nearly 90.” Then why was there a line?</li>
+<li><strong>Collect opinions.</strong> Ask “Which criterion do you doubt?”, not “How do you feel about it?”</li>
+<li><strong>End with “go, but …”.</strong> A go with five conditions is a no that nobody dared to say.</li>
+</ul>
+<div class="remember"><p>First the recommendation, then the criteria and results, then what speaks against it, then the next step.</p></div>
+<h2>Your turn: 30 minutes</h2>
+<ol>
+<li>Fill in the <a href="files/rollout-and-rollback.docx">rollout and rollback plan</a>: a gate for each stage, with number, threshold, time window and owner.</li>
+<li>Write the trigger for a rollback, and the name of the person who may do it.</li>
+<li>Write your recommendation in one paragraph. Begin with “We recommend”.</li>
+</ol>
+<p><strong>If it goes wrong:</strong> a gate says “looks stable”. Give it a number, a threshold and a time window.</p>
+<p><strong>Before the capstone:</strong> hold a ten-minute go/no-go with a colleague who plays the sceptic. They may ask only one question, again and again: “How do you know?”</p>
+<quick-check><p>In the meeting, somebody says: “84 of 100 is nearly 90, let’s start.” What do you answer?</p><ul><li>Agree, because six replies hardly matter</li><li>Ask everybody for their feeling and vote</li><li right>The line was drawn before the test for this moment. Let’s say what we repair, and when we decide again</li><li>Lower the criterion to 80, so that it is consistent</li></ul><div>A criterion that gives way under pressure isn’t one. The way out is a repair and a date, not a new line.</div></quick-check>
+<h2>Sources and further reading</h2>
+<ul class="links"><li><a href="https://airc.nist.gov/airmf-resources/airmf/5-sec-core/">NIST: AI risk management framework, the core functions</a></li><li><a href="https://sre.google/workbook/canarying-releases/">Google SRE workbook: Canarying releases</a></li></ul>

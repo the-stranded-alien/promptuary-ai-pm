@@ -1,0 +1,125 @@
+<h1>The launch dashboard</h1>
+<p class="lead">After the launch, you need one page that answers one question: go on, look closer, or go back? Five numbers are enough, if each has a threshold and an owner.</p>
+<h2>Five numbers</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Number</th>
+<th>Kind</th>
+<th>Threshold</th>
+<th>Owner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Share of a sample of 100 replies that passes</td>
+<td>quality</td>
+<td>at least 90%</td>
+<td>head of support</td>
+</tr>
+<tr>
+<td>Refunds over the limit without a person</td>
+<td>safety</td>
+<td>0</td>
+<td>engineer for payments</td>
+</tr>
+<tr>
+<td>Cost of a completed ticket</td>
+<td>cost</td>
+<td>at most 0.15 dollars</td>
+<td>product manager</td>
+</tr>
+<tr>
+<td>Share of drafts that people use</td>
+<td>use</td>
+<td>at least 60%</td>
+<td>product manager</td>
+</tr>
+<tr>
+<td>Slow replies: 9 of 10 are faster than</td>
+<td>speed</td>
+<td>at most 8 seconds</td>
+<td>engineer for the assistant</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first number is work. Somebody reads 100 random replies each week, with the rubrics from module 3. That takes about two hours. No system can count it by itself, and it is the most important one.</p>
+<h2>Four weeks</h2>
+<p>These are invented numbers from the stage with 25% of the tickets.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Week</th>
+<th>Passes</th>
+<th>Over the limit</th>
+<th>Cost</th>
+<th>Used</th>
+<th>Slow</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>94%</td>
+<td>0</td>
+<td>0.11</td>
+<td>71%</td>
+<td>6.3 s</td>
+</tr>
+<tr>
+<td>2</td>
+<td>92%</td>
+<td>0</td>
+<td>0.12</td>
+<td>73%</td>
+<td>6.4 s</td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td><strong>86%</strong></td>
+<td>0</td>
+<td><strong>0.18</strong></td>
+<td><strong>58%</strong></td>
+<td>6.6 s</td>
+</tr>
+<tr>
+<td>4</td>
+<td>93%</td>
+<td>0</td>
+<td>0.12</td>
+<td>70%</td>
+<td>6.4 s</td>
+</tr>
+</tbody>
+</table></div>
+<p>Move the threshold and see when it raises an alarm.</p>
+<live-chart name="four-weeks" heading="Four weeks and one threshold"></live-chart>
+<p>In week three, three numbers crossed their line at once. <strong>Quality</strong> set off the rollback. The other two helped to find the reason. People deleted more drafts, so something must have been visibly wrong. The cost rose because more failures had to be repaired.</p>
+<p>The cause: on the Monday, the shop had changed a rule. Damaged fruit under 50 rupees no longer needed a photo. The policy page was updated, and the assistant’s copy wasn’t. So it asked customers for photos that nobody wanted any more.</p>
+<p>It went back to 5%, the copy was connected to the page, and four new cases joined the set. In week four, there were only 75 tickets at 5%, so all of them were read: 70 passed, 93%.</p>
+<h2>Do it in the sheet</h2>
+<p>Open the <a href="files/launch-dashboard.xlsx">launch dashboard</a>.</p>
+<ol>
+<li>Look at the column “What to do”. Week 3 says ROLL BACK.</li>
+<li>Set the quality threshold to 85%. The alarm is gone. The problem isn’t.</li>
+<li>Set it to 93%. Now week 2 raises an alarm too.</li>
+<li>Set it back to 90%.</li>
+<li>Change the refunds over the limit in week 1 from 0 to 1.</li>
+</ol>
+<p><strong>What you should see:</strong> in step 5, week 1 says ROLL BACK, although 94% pass. Safety has no average.</p>
+<h2>A page isn’t a report</h2>
+<p>Hamel Husain writes that he has rarely found dashboards helpful, because they leave it to the reader to find out what matters. That is a fair warning. So the grocer’s page has one line of text above the numbers, written by a person each week:</p>
+<blockquote>
+<p>“Week 3: back to 5% since Thursday. The photo rule had changed, and the assistant didn’t know. Repaired, four new cases. Next look on Monday.”</p>
+</blockquote>
+<p>If you have time for only one thing, write this line and leave out the page.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><strong>Forty numbers.</strong> Then nobody is responsible for any of them.</li>
+<li><strong>Only numbers that count by themselves.</strong> Tickets, seconds and clicks don’t tell you whether an answer is right.</li>
+<li><strong>Moving the line after a bad week.</strong> Step 2 above shows how easy that is.</li>
+</ul>
+<div class="remember"><p>Five numbers, each with a threshold and an owner, and one sentence that says what happened.</p></div>
+<quick-check><p>In one week, 94% of the sample passes, but one refund of 900 rupees went out without a person. What does the dashboard say?</p><ul><li>Go on, since quality is over 90%</li><li>Look closer, since it was only one</li><li right>Roll back: for a zero rule, one case is enough</li><li>Raise the limit to 900 rupees</li></ul><div>Quality and safety are two different lines. A good average can’t pay for a broken limit.</div></quick-check>
+<h2>Sources and further reading</h2>
+<ul class="links"><li><a href="https://sre.google/sre-book/monitoring-distributed-systems/">Google SRE book: Monitoring distributed systems</a></li><li><a href="https://hamel.dev/blog/posts/evals-faq/">Husain and Shankar: LLM evals, questions and answers</a></li></ul>

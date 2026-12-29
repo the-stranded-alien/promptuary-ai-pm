@@ -15,8 +15,6 @@
 
 @generate parts
 
-Module 5 and the capstone are being written and will appear here.
-
 ## Who it is for
 
 Product managers, founders and business analysts who own an AI feature, or soon will. You can write a user story, use formulas and filters in a spreadsheet, and have talked to a chat assistant.

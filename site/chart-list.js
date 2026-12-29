@@ -19,6 +19,9 @@ export const modelCost = ([read, written]) => (6000 * read + 500 * written) / 1e
 /** What a finished ticket costs: the model, and the repair of the share that fails. */
 export const taskCost = (price, pass, fix) => modelCost(price) + (1 - pass) * fix;
 
+/** Invented: the share of the weekly sample that passes, in %, in four weeks of the rollout. */
+export const WEEKS = [94, 92, 86, 93];
+
 export const CHARTS = {
   "pass-rate-interval": {
     height: 320, sliders: [["cases", "Number of cases", 10, 300, 30, 5], ["rate", "Share that pass, in %", 0, 100, 73]],
@@ -53,6 +56,23 @@ export const CHARTS = {
           series: [bar("Model cost", price.map(modelCost), V()), bar("Cost of failures", rates.map((r) => (1 - r) * fix), A())],
         },
         says: `Medium at ${medium}%: ${m} dollars. Small at ${small}%: ${k} dollars. ${who}. With ${fix.toFixed(2)} dollars for a failure, the small one wins only if it is less than ${gap.toFixed(1)} points behind.`,
+      };
+    },
+  },
+  "four-weeks": {
+    height: 320, sliders: [["line", "Threshold for the weekly sample, in %", 80, 98, 90]],
+    draw({ line }) {
+      const below = WEEKS.flatMap((v, i) => (v < line ? [i + 1] : [])), first = below[0], names = WEEKS.map((_, i) => `Week ${i + 1}`);
+      return {
+        option: {
+          legend: { top: 0, data: ["Sample that passes", "Below the threshold", "Threshold"] },
+          tooltip: { trigger: "item", formatter: (p) => `${p.name}<br>${p.seriesName}: ${p.value}%` },
+          grid: { left: 12, right: 24, top: 60, bottom: 12, containLabel: true },
+          xAxis: { type: "category", data: names, axisTick: { show: false } },
+          yAxis: { type: "value", name: "Share that passes", nameLocation: "end", nameTextStyle: { align: "left" }, min: 75, max: 100, axisLabel: { formatter: "{value}%" } },
+          series: [ln("Sample that passes", WEEKS, V(), { showSymbol: true, symbolSize: 10, label: { show: true, position: "top", formatter: "{c}%", color: css("--text") } }), { ...dot("Below the threshold", WEEKS.map((v) => (v < line ? v : null)), css("--pr-coral")), symbol: "diamond", symbolSize: 20 }, ln("Threshold", WEEKS.map(() => line), A(), { lineStyle: { type: "dashed" } })],
+        },
+        says: `Invented data. With a threshold of ${line}%, ${first ? `week ${first} (${WEEKS[first - 1]}%) sets off a rollback` : "no week sets off a rollback, not even week 3 with 86%"}.${below.length > 1 ? ` ${below.length} of 4 weeks are below it.` : ""}`,
       };
     },
   },

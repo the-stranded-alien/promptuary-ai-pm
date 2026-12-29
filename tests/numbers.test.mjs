@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { test } from 'node:test'
-import { CHARTS, PRICES, taskCost, wilson } from '../site/chart-list.js'
+import { CHARTS, PRICES, taskCost, WEEKS, wilson } from '../site/chart-list.js'
 
 const lesson = readFileSync(join(import.meta.dirname, '../content/04-module-3.md'), 'utf8'), pc = (v) => `${Math.round(v * 100)}%`
 const RANGES = [[22, 30, '56%', '86%'], [27, 30, '74%', '97%'], [30, 30, '89%', '100%'], [90, 100, '83%', '94%']]
@@ -42,4 +42,9 @@ test('the cost of a completed task is the same in the text, the chart and both s
   assert.deepEqual([[PRICES.medium, 27], [PRICES.small, 24], [PRICES.large, 28]].map(([p, k], i) => { const x = round(taskCost(p, k / 30, 1)); assert.equal(round(cell('three-models/Compare', 'Cost of a completed', i + 1)), x); return x }), ['0.117', '0.201', '0.101'])
   assert.equal(round(taskCost(PRICES.large, 27 / 30, 1)), '0.134'); assert.deepEqual([wilson(24, 30), wilson(28, 30)].map((r) => r.map(pc)), [['63%', '90%'], ['79%', '98%']])
   assert.deepEqual(['Typical', 'Slow'].map((n) => [1, 2, 3].map((i) => cell('three-models/Compare', n, i))), [[3.2, 1.4, 5.8], [6.5, 3, 12]])
+})
+test('the four weeks are the same in the text, the chart and the sheet, and the points of the two packs add up', () => {
+  assert.deepEqual(sheets['launch-dashboard/Weeks'].slice(1, 5).map((r) => Math.round(r[1] * 100)), WEEKS); WEEKS.forEach((v, i) => assert.match(module(5), new RegExp(`\\| \\*{0,2}${i + 1}\\*{0,2} \\| \\*{0,2}${v}%`))); assert.equal(sheets['launch-dashboard/Weeks'][3][7], 'ROLL BACK')
+  says(CHARTS['four-weeks'].draw({ line: 90 }).says, 'week 3 (86%) sets off a rollback'); assert.deepEqual(wilson(86, 100).map(pc), ['78%', '91%']); says(module(5), '78% to 91%')
+  const rows = [...read('content/07-capstone.md').matchAll(/^\| [^|]+ \| (\d+) \| (\d+) \| (\d+) \|$/gm)].slice(0, 7).map((r) => r.slice(1).map(Number)); assert.deepEqual([0, 1, 2].map((i) => rows.reduce((n, r) => n + r[i], 0)), [100, 23, 86])
 })

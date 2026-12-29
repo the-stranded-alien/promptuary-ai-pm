@@ -32,6 +32,15 @@ choose-a-model
 before-a-bigger-model
 design-for-uncertain-output
 trade-off-memo
+human-fallback
+rollout-in-stages
+rollback-plan
+launch-dashboard
+legal-questions-early
+learning-after-launch
+go-no-go
+capstone
+capstone-samples
 
 Only the evaluation set
 Module 3 alone: turn “it should be good” into 30 cases with a verdict.

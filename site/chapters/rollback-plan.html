@@ -1,0 +1,71 @@
+<h1>The rollback plan</h1>
+<p class="lead">The question “Can we switch it off?” always gets a yes. Then ask: who, how, how fast, and have you tried it? A rollback plan answers this on half a page, before anybody needs it.</p>
+<h2>Six lines</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Question</th>
+<th>The grocer’s answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Trigger</strong></td>
+<td>fewer than 90 of 100 pass in the weekly sample, or one broken zero rule</td>
+</tr>
+<tr>
+<td><strong>Who may do it?</strong></td>
+<td>the head of support, stand-in: the product manager. No meeting</td>
+</tr>
+<tr>
+<td><strong>How?</strong></td>
+<td>the switch “Refund drafts” on the admin page</td>
+</tr>
+<tr>
+<td><strong>How long?</strong></td>
+<td>15 minutes at most, measured</td>
+</tr>
+<tr>
+<td><strong>What happens to open tickets?</strong></td>
+<td>drafts stay visible, a person checks each one</td>
+</tr>
+<tr>
+<td><strong>Who is told what?</strong></td>
+<td>support team at once, customers only if they got a wrong answer</td>
+</tr>
+</tbody>
+</table></div>
+<h2>The trigger is a number</h2>
+<p>“If there are serious problems” is not a trigger, because people disagree about “serious” exactly when they are under pressure. “Fewer than 90 of 100” needs no discussion.</p>
+<p>One detail for the honest: 86 of 100 has a likely range of 78% to 91%. So it <em>could</em> be bad luck. The grocer goes back all the same. A few days at 5% cost little, and a real problem at 25% costs a lot. With a trigger, a false alarm is the cheaper mistake.</p>
+<h2>Back to what?</h2>
+<p>There are two ways, and you should have both:</p>
+<ul>
+<li><strong>One stage back.</strong> From 25% to 5%. For a drop in quality.</li>
+<li><strong>Off.</strong> Everybody answers by hand, as before. For a broken zero rule.</li>
+</ul>
+<p>“As before” needs the old way to still exist. Don’t delete the old forms and text blocks on launch day.</p>
+<h2>Try it</h2>
+<p>A switch that nobody has ever pressed is a hope. The grocer tried it one quiet Tuesday in the second stage. It took <strong>3 hours</strong>. The switch worked. But the only person with the right to press it was on a train.</p>
+<p>After that, a second person got the right, and the way to the switch was written down. The next attempt took <strong>11 minutes</strong>. This is the most useful afternoon of the whole rollout.</p>
+<p>The risk framework of NIST asks for the same thing in dry words: there must be mechanisms to switch off or replace AI systems, and the responsibility for it must be assigned and understood. Google’s account of large launches speaks of “kill switches”, built in before the first user arrived.</p>
+<h2>Write the messages now</h2>
+<p>At the moment itself, nobody writes well. So both texts are ready.</p>
+<figure class="example"><figcaption><b>To the support team</b></figcaption><pre class="code" tabindex="0" role="region" aria-label="Code: To the support team">We have switched off the refund assistant at [time].
+Please answer refund tickets by hand, as before.
+Open drafts stay visible, but check them against the policy.
+News at [time], from [name].</pre></figure>
+<figure class="example"><figcaption><b>To a customer who got a wrong answer</b></figcaption><pre class="code" tabindex="0" role="region" aria-label="Code: To a customer who got a wrong answer">On [date], you received a wrong answer about order [number].
+[What is right.] You don&#39;t have to do anything.
+If you have a question, reply here. A person will answer.</pre></figure>
+<p>No excuses, no “technical problem”. What was wrong, what is right, what happens now.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><strong>Too many people have to agree.</strong> If the switch needs three signatures, it will be pressed on Monday.</li>
+<li><strong>Punishing whoever presses it.</strong> Say in advance: a false alarm is fine.</li>
+<li><strong>Going on again too early.</strong> Write down what must be true first. For the grocer: cause found, new cases added, whole set passed.</li>
+</ul>
+<div class="remember"><p>A rollback plan has a number, a name and a switch that somebody has really tried.</p></div>
+<quick-check><p>When do you try the off switch for the first time?</p><ul><li>When the first serious problem appears</li><li>After the launch to everyone, when it is worth it</li><li right>In an early stage, on a quiet day, with a stopwatch</li><li>Never, because the engineers have confirmed that it works</li></ul><div>The first attempt nearly always finds something: a missing right, an absent person, a forgotten step. Find it while nothing depends on it.</div></quick-check>
+<h2>Sources and further reading</h2>
+<ul class="links"><li><a href="https://airc.nist.gov/airmf-resources/airmf/5-sec-core/">NIST: AI risk management framework, the core functions</a></li><li><a href="https://sre.google/sre-book/reliable-product-launches/">Google SRE book: Reliable product launches at scale</a></li></ul>

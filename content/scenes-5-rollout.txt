@@ -1,0 +1,24 @@
+@hand-over
+t 0 0 Ticket | a rash from the soap | you
+a 1 0 Assistant | knows when to stop | v
+q 2 0 Queue | urgent ones first | store
+p 2 1 Support person | has time for it | t
+c 0 1 Customer | | you
+- t>a "health" a=wait :: A customer reports a rash. Health is on the list: the assistant must *not* answer this.
+- a>c "a person will call today" c=ok :: It says so at once, with a time that is true.
+- a>q "all it knows" q=ok :: The case goes into a queue with everything it knows: message, order, reason, what it has already said.
+- q>p "urgent" p=ok :: A person takes it, and doesn’t have to ask a single question twice.
+- p>c "calls" c=ok :: The person calls. That only works if somebody *has the time*. Plan it, or the queue is a drawer.
+@rollout-gates
+s 0 0 1. Shadow | nobody sees it, 2 weeks | t
+i 1 0 2. Inside | ten colleagues, 2 weeks | t
+f 2 0 3. 5% | 2 weeks | m
+q 2 1 4. 25% | 4 weeks | m
+e 1 1 5. Everyone | read weekly | v
+- @s s=wait :: *Shadow.* The assistant writes drafts, nobody sees them. Gate: 27 of 30 cases, and 90 of 100 drafts pass. Owner: product manager.
+- s>i "93 of 100" s=ok i=wait :: Passed. Now ten colleagues use it. Gate: 90 of 100 pass, and at least 60% are used. Owner: head of support.
+- i>f "used: 71%" i=ok f=wait :: Passed. Real tickets, 5%, and a person sends each reply. Gate: 90 of 100 pass, median at most 5 minutes.
+- f>q "median 4.5" f=ok q=wait :: Passed. 25% for four weeks. Gate: 90 of 100 pass, *every week*.
+- q>f "week 3: 86" q=bad f=wait :: Week three: 86 of 100. The gate says no, so it goes *back to 5%*, on the same day, without a meeting.
+- f>q "repaired" fresh f=ok q=wait :: The cause is repaired, the whole set passes, 5% looks good. The four weeks begin again.
+- q>e "4 good weeks" q=ok e=ok :: Only now everyone. And a person still reads a sample every week.

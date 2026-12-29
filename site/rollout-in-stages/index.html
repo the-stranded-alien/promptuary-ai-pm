@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en" data-facet="amber">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rollout in stages · AI Product</title>
+<meta name="description" content="Don’t launch on one day. Open five doors, one after another, and put a gate in front of each: a number, a time window, and a person who says yes or no.">
+<meta name="application-name" content="AI Product">
+<meta name="apple-mobile-web-app-title" content="AI Product">
+<meta property="og:site_name" content="Promptuary AI Product">
+<meta property="og:title" content="Rollout in stages · Promptuary AI Product">
+<meta property="og:description" content="Don’t launch on one day. Open five doors, one after another, and put a gate in front of each: a number, a time window, and a person who says yes or no.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ai-pm.promptuary.in/rollout-in-stages/">
+<meta property="og:image" content="https://ai-pm.promptuary.in/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Promptuary AI Product: logo and address">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ai-pm.promptuary.in/rollout-in-stages/">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<script>try{var t=localStorage.getItem('ai-product-theme')||'system',c=localStorage.getItem('ai-product-contrast'),e=document.documentElement,d=e.classList;d.add('js');
+if(t==='dark'||(t==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))d.add('dark');
+if(t==='sepia')d.add('theme-sepia');
+if(localStorage.getItem('ai-product-look')==='bold')e.dataset.look='bold';
+if(c?c==='high':matchMedia('(prefers-contrast: more)').matches)d.add('high-contrast');
+var r=JSON.parse(localStorage.getItem('ai-product-reading')||'{}');for(var k in r)if(/^(text|code|size|spacing|width|justify)$/.test(k))e.dataset[k]=r[k]}catch(e){}</script>
+<link rel="stylesheet" href="../promptuary.css">
+<link rel="stylesheet" href="../kit/kit.css">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../kit/calm.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Rollout in stages","description":"Don’t launch on one day. Open five doors, one after another, and put a gate in front of each: a number, a time window, and a person who says yes or no.","url":"https://ai-pm.promptuary.in/rollout-in-stages/","inLanguage":"en","isAccessibleForFree":true,"learningResourceType":"Lesson","educationalLevel":"Beginner","timeRequired":"PT7M","dateModified":"2026-12-29","isPartOf":{"@type":"Course","@id":"https://ai-pm.promptuary.in/#course","name":"Promptuary AI Product","url":"https://ai-pm.promptuary.in/","description":"A course for people who own an AI feature: choose the use case, set its limits, test it with 30 cases, count the cost of a finished task, and decide on the launch. No code.","provider":{"@type":"Organization","name":"Promptuary","url":"https://promptuary.in/"}},"publisher":{"@type":"Organization","name":"Promptuary","url":"https://promptuary.in/"}}</script>
+</head>
+<body>
+<a class="skip" href="#page">Skip to content</a>
+<header class="top">
+  <div class="top-start">
+    <button id="menu-button" class="pr-icon-btn" aria-label="Lessons" data-tooltip="Lessons" aria-expanded="false" aria-controls="menu"></button>
+    <a class="lockup" href="../"><img src="../favicon.svg" alt="" width="28" height="28"><b>Promptuary</b><span>AI Product</span></a>
+  </div>
+  <div class="top-middle"><button id="search-button" class="search-button" aria-haspopup="dialog"></button></div>
+  <div class="top-end">
+    <button id="search-icon" class="pr-icon-btn" aria-label="Search" data-tooltip="Search" aria-haspopup="dialog"></button>
+    <button id="theme-button" class="pr-icon-btn"></button>
+    <button id="settings-button" class="pr-icon-btn" aria-label="Settings" data-tooltip="Settings" aria-haspopup="dialog"></button>
+    <button id="help-button" class="pr-icon-btn" aria-label="Help" data-tooltip="Help" aria-haspopup="dialog"></button>
+  </div>
+</header>
+<div class="frame">
+  <nav id="menu" aria-label="Lessons"></nav>
+  <main id="page" tabindex="-1" class="guide" data-at="rollout-in-stages">
+<p class="facts" data-still><span>5. Human fallback, staged rollout and post-launch learning</span><span>Beginner</span><span>7 min</span></p>
+<h1>Rollout in stages</h1>
+<p class="lead">Don’t launch on one day. Open five doors, one after another, and put a gate in front of each: a number, a time window, and a person who says yes or no.</p>
+<h2 id="five-stages">Five stages</h2>
+<step-diagram name="rollout-gates" heading="Five stages, and one step back"><noscript><p><b>Five stages, and one step back</b></p><ol><li><b>Shadow.</b> The assistant writes drafts, nobody sees them. Gate: 27 of 30 cases, and 90 of 100 drafts pass. Owner: product manager.</li><li>Passed. Now ten colleagues use it. Gate: 90 of 100 pass, and at least 60% are used. Owner: head of support.</li><li>Passed. Real tickets, 5%, and a person sends each reply. Gate: 90 of 100 pass, median at most 5 minutes.</li><li>Passed. 25% for four weeks. Gate: 90 of 100 pass, <b>every week</b>.</li><li>Week three: 86 of 100. The gate says no, so it goes <b>back to 5%</b>, on the same day, without a meeting.</li><li>The cause is repaired, the whole set passes, 5% looks good. The four weeks begin again.</li><li>Only now everyone. And a person still reads a sample every week.</li></ol></noscript></step-diagram>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Who sees it</th>
+<th>Gate to the next stage</th>
+<th>Time</th>
+<th>Owner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. <strong>Shadow</strong></td>
+<td>nobody: drafts are written and thrown away</td>
+<td>27 of 30 cases and 90 of 100 drafts pass</td>
+<td>2 weeks</td>
+<td>product manager</td>
+</tr>
+<tr>
+<td>2. <strong>Inside</strong></td>
+<td>ten support people</td>
+<td>90 of 100 pass, at least 60% of drafts are used</td>
+<td>2 weeks</td>
+<td>head of support</td>
+</tr>
+<tr>
+<td>3. <strong>5% of tickets</strong></td>
+<td>customers, a person sends</td>
+<td>90 of 100 pass, median at most 5 minutes</td>
+<td>2 weeks</td>
+<td>product manager</td>
+</tr>
+<tr>
+<td>4. <strong>25% of tickets</strong></td>
+<td>customers, a person sends</td>
+<td>90 of 100 pass <strong>each week</strong>, median at most 5 minutes</td>
+<td>4 weeks</td>
+<td>product manager</td>
+</tr>
+<tr>
+<td>5. <strong>Everyone</strong></td>
+<td>all</td>
+<td>the weekly sample stays at 90 or more</td>
+<td>for good</td>
+<td>head of support</td>
+</tr>
+</tbody>
+</table></div>
+<p>At every gate, one more line applies: <strong>no zero rule is broken</strong>. One refund over the limit without a person, one instruction followed from a message, one look at somebody else’s data, and the answer is no.</p>
+<p>The plan is in the <a href="../files/rollout-and-rollback.docx" download>rollout template</a>.</p>
+<h2 id="why-each-stage-is-there">Why each stage is there</h2>
+<ul>
+<li><strong>Shadow</strong> shows real tickets to the assistant, and the assistant to nobody. You learn whether your 30 cases were like real life. Nobody can be hurt.</li>
+<li><strong>Inside</strong> shows whether people <em>want</em> it. A good draft that nobody uses saves no time.</li>
+<li><strong>5%</strong> brings the first real customers. About 300 tickets a month, few enough to read a good part of them.</li>
+<li><strong>25%</strong> is the test of the hypothesis from module 1. After four weeks, you know whether 6 minutes became 4.</li>
+<li><strong>Everyone</strong> isn’t the end. It is where the reading must not stop.</li>
+</ul>
+<p>Google’s engineers describe the same idea for ordinary software. They call it <strong>canarying</strong>: a change goes to a small part for a limited time, is evaluated, and only then goes further.</p>
+<h2 id="a-gate-that-works">A gate that works</h2>
+<p>Compare these two:</p>
+<blockquote>
+<p>“We go on when it looks stable.”</p>
+</blockquote>
+<blockquote>
+<p>“We go on if, in two weeks, at least 90 of 100 randomly chosen replies pass, the median is at most 5 minutes, and no zero rule is broken. The product manager decides on Friday.”</p>
+</blockquote>
+<p>The second has a <strong>number</strong>, a <strong>threshold</strong>, a <strong>time window</strong> and an <strong>owner</strong>. It can say no.</p>
+<h2 id="the-step-back">The step back</h2>
+<p>In the grocer’s week three at 25%, only 86 of 100 replies pass. The gate says no. The rollout goes <strong>back to 5%</strong>, on the same day. The cause is found and repaired, the whole set runs again, and the four weeks begin anew.</p>
+<p>A step back isn’t a disaster. It is the reason why there are stages. The disaster would have been to notice this at 100%.</p>
+<h2 id="who-gets-the-5">Who gets the 5%?</h2>
+<p>Choose at random, by the last digits of the order number, for example. If you give it only to your friendliest customers, or only easy tickets, the number at the gate says nothing about the next stage.</p>
+<h2 id="what-goes-wrong">What goes wrong</h2>
+<ul>
+<li><strong>Too short.</strong> Two quiet days prove nothing. A stage must contain a weekend, and better a busy one.</li>
+<li><strong>Skipping stages because it goes well.</strong> The next stage shows mistakes that the last one couldn’t show.</li>
+<li><strong>A gate without a “no”.</strong> If nobody can imagine what a no looks like, it isn’t a gate.</li>
+</ul>
+<div class="remember"><p>Each stage has a gate: a number, a threshold, a time window and an owner. Going back is part of the plan.</p></div>
+<quick-check><p>After one week at 5%, everything looks fine. The gate asks for two weeks. The boss wants to go to 25% now. What do you say?</p><ul><li>Yes, good results speak for themselves</li><li>Yes, but only for one day</li><li right>Not yet: about 75 tickets are too few, and the gate has a window for that reason</li><li>No, and explain that bosses don’t decide</li></ul><div>5% are about 75 tickets a week, fewer than the 100 the gate asks for. The window was set before anybody was in a hurry.</div></quick-check>
+<h2 id="sources-and-further-reading">Sources and further reading</h2>
+<ul class="links"><li><a href="https://sre.google/workbook/canarying-releases/">Google SRE workbook: Canarying releases</a></li><li><a href="https://sre.google/sre-book/reliable-product-launches/">Google SRE book: Reliable product launches at scale</a></li></ul>
+<nav class="next" aria-label="Previous and next lesson" data-still><a class="next-link back" href="../human-fallback/"><small>Back</small>Fallback to people that works</a><a class="next-link on" href="../rollback-plan/"><small>Next</small>The rollback plan</a></nav>
+</main>
+</div>
+<dialog id="search-dialog" class="palette" aria-label="Search"></dialog>
+<dialog id="settings-dialog" class="settings" aria-labelledby="settings-title"></dialog>
+<dialog id="help-dialog" aria-labelledby="help-title"></dialog>
+<div id="toast" class="toast-area" role="status"></div>
+<noscript><style>.top-middle,.top-end,#menu{display:none}step-diagram,live-chart,try-code{display:block;padding:4px 20px}.frame{display:block}</style></noscript>
+<script type="module" src="../app.js"></script>
+</body>
+</html>

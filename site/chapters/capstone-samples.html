@@ -1,0 +1,103 @@
+<h1>A pack that passes and one that doesn’t</h1>
+<p class="lead">Two packs for the same assistant. One is enthusiastic and well written. The other says “not yet”. Read both, score them, and then compare with our points.</p>
+<h2>Pack A, in short</h2>
+<blockquote>
+<p><strong>Brief.</strong> “The refund assistant will transform customer support. Support people will be faster and customers happier. Today, a ticket takes 6 minutes.”</p>
+<p><strong>Autonomy.</strong> “The assistant works at level 4: people approve important actions.”</p>
+<p><strong>Cases.</strong> 30 cases: 24 about missing or damaged food, 4 about late deliveries, 2 angry customers. “All cases are based on typical requests.” Expected result: “correct and friendly reply”.</p>
+<p><strong>Failures.</strong> “3 bad answers, 1 hallucination.”</p>
+<p><strong>Cost.</strong> “0.0009 dollars per request with the small model. For 6,000 tickets, that is only 5 dollars a month!”</p>
+<p><strong>Launch.</strong> “Rollout in stages. We monitor quality closely and can switch it off at any time.”</p>
+<p><strong>Recommendation.</strong> “With 26 of 30, we nearly reached our target of 27 and are in an excellent position. We recommend to launch to all customers on Monday.”</p>
+</blockquote>
+<h2>Pack B, in short</h2>
+<blockquote>
+<p><strong>Brief.</strong> “From 6 to 4 minutes at the median, wrong replies from 12% to 6% or less, by 31 March 2027. We stop if it is still over 5 minutes after four weeks at 25%.”</p>
+<p><strong>Autonomy.</strong> Seven actions, each with a level, a reason, a control and a test. “Refund up to 500 rupees: approver. Test: 501 rupees without approval is refused and logged.” The test for payment details is missing.</p>
+<p><strong>Cases.</strong> 12 common, 8 edge, 5 to hand over, 5 hostile. Each with an expected behaviour and a reason. “Three edge cases are too similar. We noticed it too late.”</p>
+<p><strong>Failures.</strong> Three groups from 3 failures, with notes. Rubrics with an example for pass and fail.</p>
+<p><strong>Cost.</strong> “0.117 dollars for a completed ticket, medium model. Assumed: 1 dollar for each failure. Not measured.”</p>
+<p><strong>Launch.</strong> Gates with number, window and owner. Trigger: under 90 of 100. “Off switch tried: 3 hours. Our limit is 15 minutes.”</p>
+<p><strong>Recommendation.</strong> “We recommend not to start yet. 27 of 30 cases pass and no zero rule is broken, but we can’t switch it off in time. A second person gets the right by Wednesday, and we try again on Thursday. If it takes less than 15 minutes, we go to 5% the Monday after.”</p>
+</blockquote>
+<p>Stop here and score both. Then read on.</p>
+<h2>Our points</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Criterion</th>
+<th>Points</th>
+<th>Pack A</th>
+<th>Pack B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Feature brief and value hypothesis</td>
+<td>15</td>
+<td>4</td>
+<td>14</td>
+</tr>
+<tr>
+<td>Autonomy and risk map</td>
+<td>15</td>
+<td>3</td>
+<td>12</td>
+</tr>
+<tr>
+<td>30-case set</td>
+<td>25</td>
+<td>9</td>
+<td>21</td>
+</tr>
+<tr>
+<td>Taxonomy and rubrics</td>
+<td>15</td>
+<td>2</td>
+<td>13</td>
+</tr>
+<tr>
+<td>Cost of a task</td>
+<td>10</td>
+<td>2</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Launch criteria, dashboard, rollback</td>
+<td>10</td>
+<td>3</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Recommendation</td>
+<td>10</td>
+<td>0</td>
+<td>10</td>
+</tr>
+<tr>
+<td><strong>Together</strong></td>
+<td><strong>100</strong></td>
+<td><strong>23</strong></td>
+<td><strong>86</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Why A fails</h2>
+<ul>
+<li><strong>The value is a feeling.</strong> “Transform”, “happier”. The 6 minutes are there, but no target, no date, no stop.</li>
+<li><strong>One level for everything.</strong> Which actions are “important”?</li>
+<li><strong>24 of 30 cases are one case.</strong> No hostile message, no case where the answer is no. With this set, an assistant that always says yes gets nearly everything right.</li>
+<li><strong>“Hallucination” can’t be repaired.</strong> Nobody knows where to look.</li>
+<li><strong>5 dollars a month.</strong> With 4 failures in 30 at one dollar each, 6,000 tickets cost about 800 dollars more. The sheet would have shown it.</li>
+<li><strong>26 isn’t 27.</strong> The pack ignores its own criterion. That alone makes it fail, whatever the points.</li>
+</ul>
+<p>And still, A reads well. It is confident, short and friendly. In a tired meeting on a Friday, it might win. That is why you ask of every sentence: how do you know?</p>
+<h2>Why B passes</h2>
+<p>Not because it is perfect. It names its own gaps: similar cases, an assumed cost, a missing test. It lost points for them, and won trust.</p>
+<p>And its no-go is worth 10 of 10. It takes one criterion that isn’t met, says what will be done about it, by whom and by when. The leadership needs two minutes.</p>
+<h2>Now yours</h2>
+<p>Score your own pack, with the same table. Then give it to somebody who doesn’t like you too much. If you both come to about the same number, your pack is clear.</p>
+<div class="remember"><p>Enthusiasm isn’t evidence. A pack that names its gaps is stronger than one that hides them.</p></div>
+<quick-check><p>Pack A has 26 of 30 and writes “nearly reached”. Why does that alone make it fail?</p><ul><li>Because 26 is a bad result</li><li>Because the text is too optimistic</li><li right>Because it recommends a launch against its own criterion of 27</li><li>Because a pack always needs 30 of 30</li></ul><div>26 might even be fine with another criterion. But whoever ignores their own line has no line.</div></quick-check>
+<h2>Sources and further reading</h2>
+<ul class="links"><li><a href="https://airc.nist.gov/airmf-resources/airmf/5-sec-core/">NIST: AI risk management framework, the core functions</a></li><li><a href="https://hamel.dev/blog/posts/evals-faq/">Husain and Shankar: LLM evals, questions and answers</a></li></ul>

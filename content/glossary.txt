@@ -42,3 +42,13 @@ Routing | A rule that sends easy cases to a small model and the rest to a larger
 Streaming | Showing a text while it is still being written. | where-time-goes
 Time to first word | How long until something appears on the screen. | where-time-goes
 Token | A piece of a word. Models are priced by the million tokens. | where-money-goes
+Canary | A small part that gets a change first, for a limited time, to see whether it is safe to go on. | rollout-in-stages
+Fallback | What happens when the assistant can't or mustn't answer. | human-fallback
+Gate | A number, a threshold, a time window and an owner in front of the next stage. | rollout-in-stages
+Go/no-go | The decision whether to take the next step, based on criteria written before. | go-no-go
+Hand-over note | What a person needs to take over a case without asking twice. | human-fallback
+High-risk system | In the EU's AI Act, a system with strict duties, for example in hiring or education. | legal-questions-early
+Rollback | Going back one stage, or switching off, when a number crosses its line. | rollback-plan
+Sample | A few cases chosen at random, to learn something about all of them. | learning-after-launch
+Shadow stage | The assistant works on real tickets, but nobody sees the results. | rollout-in-stages
+Trigger | The number that sets off a rollback, without a meeting. | rollback-plan

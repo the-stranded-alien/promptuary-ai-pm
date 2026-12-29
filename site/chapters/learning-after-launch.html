@@ -1,0 +1,46 @@
+<h1>Learning after the launch</h1>
+<p class="lead">The day after the launch, your 30 cases begin to age. Customers write about things you didn’t think of, the shop changes its rules, the provider changes the model. Three habits keep the assistant good.</p>
+<h2>Habit one: read every week</h2>
+<p>Take a random sample of replies and read them, with the rubrics from module 3. The grocer reads 100 during the rollout. Later, 20 a week can be enough, if nothing has changed.</p>
+<p>Add some that aren’t random: replies that people rewrote, tickets where the customer wrote a second time, cases that were handed over. Mistakes gather there. But keep the two piles apart. Only the random one tells you the pass rate.</p>
+<p>Husain and Shankar give a similar rhythm: a small look each week, and a thorough round of reading again and again, above all after larger changes.</p>
+<h2>Habit two: every new failure becomes a case</h2>
+<p>You find a kind of mistake that isn’t in your set. Then, in this order:</p>
+<ol>
+<li>Write it as a case: input, expected behaviour, reason. With invented data, not with the customer’s.</li>
+<li>Run it. It has to <strong>fail</strong>. If it passes, you haven’t caught the mistake.</li>
+<li>Repair.</li>
+<li>Run the <strong>whole</strong> set, not only the new case.</li>
+</ol>
+<p>So the set grows from 30 to 34, to 50, to 100. It becomes the memory of your product. People leave, and the cases stay.</p>
+<p>Remove cases, too. If a rule of the shop no longer exists, its case is wrong. Once a quarter, somebody reads the whole set.</p>
+<h2>Habit three: run the set after every change</h2>
+<p>“Every change” means more than you think:</p>
+<ul>
+<li>a new model, or a new version of the same one,</li>
+<li>one sentence in the instructions,</li>
+<li>a new text in the policy,</li>
+<li>another tool, another order system.</li>
+</ul>
+<p>In week three, nobody had touched the assistant. The <em>policy</em> had changed. A set that runs each time the policy changes would have shown it on the Monday, before the first customer.</p>
+<p>Ask the engineers to start the set automatically. With 30 cases it costs about half a dollar, at 0.017 dollars a case.</p>
+<h2>What you need for it</h2>
+<p>You can only read what was written down. For each ticket, keep: the message, the rule that was used, the draft, what was really sent, the version, the tools and their amounts. The AI course shows <a href="https://ai.promptuary.in/agent-observability/">how to record this</a>.</p>
+<p>Personal data doesn’t become harmless in a log. Decide how long you keep it and who may read it.</p>
+<h2>Back to the hypothesis</h2>
+<p>After four weeks at 25%, open the brief again. Six minutes should have become four, and 12% wrong replies 6% or less. Is it so?</p>
+<ul>
+<li><strong>Yes:</strong> go on, and write a hypothesis for the next step.</li>
+<li><strong>Partly:</strong> what stands in the way? For the grocer, probably the 20 long tickets.</li>
+<li><strong>No, and the stop condition is met:</strong> stop. You wrote that sentence in module 1 for exactly this day.</li>
+</ul>
+<h2>What goes wrong</h2>
+<ul>
+<li><strong>Reading stops when it gets quiet.</strong> Quiet can mean that nobody complains any more.</li>
+<li><strong>Only complaints are read.</strong> People complain about cold replies, never about a refund that was too high.</li>
+<li><strong>The set is repaired so that it passes.</strong> If you change a case, write down why.</li>
+</ul>
+<div class="remember"><p>Read a sample every week, turn each new failure into a case, and run the whole set after every change.</p></div>
+<quick-check><p>The provider releases a new version of the model you use. What do you do?</p><ul><li>Nothing, because newer versions are better</li><li>Switch, and watch the complaints</li><li right>Run the whole set on the new version, compare case by case, then decide</li><li>Never change the version again</li></ul><div>A new version can be better on average and still break one of your cases. Your set shows which one, in a few minutes.</div></quick-check>
+<h2>Sources and further reading</h2>
+<ul class="links"><li><a href="https://hamel.dev/blog/posts/evals-faq/">Husain and Shankar: LLM evals, questions and answers</a></li><li><a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">Anthropic: Demystifying evals for AI agents</a></li></ul>
