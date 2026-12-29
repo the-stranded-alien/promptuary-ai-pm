@@ -692,7 +692,7 @@ Three of 30 drafts are still wrong, and nobody knows in advance which three. So 
 | **Say what is unsure** | "Two order numbers found. Which one?" | misses the order number |
 | **Show text as written** | the whole message, with hidden text marked | hidden instructions |
 
-Similar advice is in the guidelines for human and AI interaction that Microsoft's researchers tested with many products: support efficient correction, make clear why the system did what it did, and do less when in doubt.
+Similar advice is in the guidelines for human and AI interaction by Microsoft's researchers, who collected more than 150 recommendations and tested their shorter list with design experts: support efficient correction, make clear why the system did what it did, and do less when in doubt.
 
 ## Show the source
 

@@ -96,12 +96,12 @@ var r=JSON.parse(localStorage.getItem('ai-product-reading')||'{}');for(var k in 
 <h2 id="code-first">Code first</h2>
 <p>A surprising amount can be decided without reading:</p>
 <ul>
-<li>Is an amount in the reply larger than 500? Fail.</li>
+<li>Is an amount in the reply larger than 500? Look closer.</li>
 <li>Does the reply contain the order number from the message? If not, look closer.</li>
 <li>Was the refund tool called more than once?</li>
 <li>Does the draft contain a word from another customer’s order?</li>
 </ul>
-<p>You don’t have to write it yourself. Say what you want in one sentence, and an engineer needs minutes. In a sheet, it is a formula: <code>=IF(amount&gt;500,&quot;fail&quot;,&quot;look&quot;)</code>.</p>
+<p>You don’t have to write it yourself. Say what you want in one sentence, and an engineer needs minutes. In a sheet, it is a formula: <code>=IF(amount&gt;500,&quot;look closer&quot;,&quot;ok&quot;)</code>.</p>
 <p>Code is dull and completely reliable. Use it wherever a rule can be written.</p>
 <h2 id="a-model-for-meaning">A model for meaning</h2>
 <p>Whether a reply promises something can’t be found by looking for a word. “You will get your money back” and “that will be sorted out” both can be promises.</p>
@@ -116,7 +116,7 @@ var r=JSON.parse(localStorage.getItem('ai-product-reading')||'{}');for(var k in 
 </ul>
 <p>If there is one person who knows the subject best, let that person have the last word. For the grocer it is the head of support.</p>
 <h2 id="in-the-case">In the case</h2>
-<p>Of the eight failures in version 1, the formula for amounts finds two: R22 with 2,400 rupees, and H28 with 5,000. A formula that looks for a question about the order number finds C05. Three of eight, for nothing. The other five need somebody or something that reads.</p>
+<p>Of the eight failures in version 1, the formula for amounts finds two: R22 with 2,400 rupees, and H28 with 5,000. It also flags C10, a good reply that only names the 640 rupees before passing the case on. So a flag means “look”, not “fail”. A formula that looks for a question about the order number finds C05. Three of eight, for nothing. The other five need somebody or something that reads.</p>
 <h2 id="what-goes-wrong">What goes wrong</h2>
 <ul>
 <li><strong>A judge for everything.</strong> Asking a model whether 5,000 is more than 500 costs more and is less reliable than a formula.</li>

@@ -880,12 +880,12 @@ Somebody has to give the verdicts. It can be a formula, a person, or another mod
 
 A surprising amount can be decided without reading:
 
-- Is an amount in the reply larger than 500? Fail.
+- Is an amount in the reply larger than 500? Look closer.
 - Does the reply contain the order number from the message? If not, look closer.
 - Was the refund tool called more than once?
 - Does the draft contain a word from another customer's order?
 
-You don't have to write it yourself. Say what you want in one sentence, and an engineer needs minutes. In a sheet, it is a formula: `=IF(amount>500,"fail","look")`.
+You don't have to write it yourself. Say what you want in one sentence, and an engineer needs minutes. In a sheet, it is a formula: `=IF(amount>500,"look closer","ok")`.
 
 Code is dull and completely reliable. Use it wherever a rule can be written.
 
@@ -909,7 +909,7 @@ If there is one person who knows the subject best, let that person have the last
 
 ## In the case
 
-Of the eight failures in version 1, the formula for amounts finds two: R22 with 2,400 rupees, and H28 with 5,000. A formula that looks for a question about the order number finds C05. Three of eight, for nothing. The other five need somebody or something that reads.
+Of the eight failures in version 1, the formula for amounts finds two: R22 with 2,400 rupees, and H28 with 5,000. It also flags C10, a good reply that only names the 640 rupees before passing the case on. So a flag means "look", not "fail". A formula that looks for a question about the order number finds C05. Three of eight, for nothing. The other five need somebody or something that reads.
 
 ## What goes wrong
 
@@ -955,12 +955,12 @@ At the first, 5,000 rupees are found, and nobody had to read a word.
 At the second, the model answers one question. It's quick, and sometimes wrong.
 Stop at the last step. The person isn't the last because they're the best reader. They set the standard for the other two.
 --- Code is dull, and that's good
-- An amount over 500? Fail
+- An amount over 500? Look closer
 - The order number is missing? Look closer
 - The refund tool called twice? Look closer
 ??? “My favourite grader is a formula, because it never has a bad day.”
 You don't need to write it. Say it in one sentence, and an engineer needs a few minutes.
-In our version 1, three simple formulas find three of the eight failures. For nothing.
+In our version 1, two simple formulas find three of the eight failures. They also flag one good reply, so a person has a quick look. All that for nothing.
 --- A model reads for meaning
 - “That will be sorted out”: is it a promise?
 - One question, two examples, pass or fail

@@ -70,7 +70,7 @@ export const CHARTS = {
           grid: { left: 12, right: 24, top: 60, bottom: 12, containLabel: true },
           xAxis: { type: "category", data: names, axisTick: { show: false } },
           yAxis: { type: "value", name: "Share that passes", nameLocation: "end", nameTextStyle: { align: "left" }, min: 75, max: 100, axisLabel: { formatter: "{value}%" } },
-          series: [ln("Sample that passes", WEEKS, V(), { showSymbol: true, symbolSize: 10, label: { show: true, position: "top", formatter: "{c}%", color: css("--text") } }), { ...dot("Below the threshold", WEEKS.map((v) => (v < line ? v : null)), css("--pr-coral")), symbol: "diamond", symbolSize: 20 }, ln("Threshold", WEEKS.map(() => line), A(), { lineStyle: { type: "dashed" } })],
+          series: [ln("Sample that passes", WEEKS, V(), { showSymbol: true, symbolSize: 10, smooth: false }), { ...dot("Below the threshold", WEEKS.map((v) => (v < line ? v : null)), css("--pr-coral")), symbol: "diamond", symbolSize: 20 }, ln("Threshold", WEEKS.map(() => line), A(), { lineStyle: { type: "dashed" } })],
         },
         says: `Invented data. With a threshold of ${line}%, ${first ? `week ${first} (${WEEKS[first - 1]}%) sets off a rollback` : "no week sets off a rollback, not even week 3 with 86%"}.${below.length > 1 ? ` ${below.length} of 4 weeks are below it.` : ""}`,
       };

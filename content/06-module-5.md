@@ -802,7 +802,7 @@ NIST's framework describes this moment as well: somebody decides whether the sys
 > | At least 60% of drafts used | 71% |
 > | Switched off in 15 minutes | 11 minutes, tried on Tuesday |
 >
-> **Against it:** 30 cases are few, and the true pass rate may be under 90%. Two kinds of failure are known, two order numbers and lateness just under an hour. That is why a person sends every reply, and why we begin with about 75 tickets a week.
+> **Against it:** 30 cases are few, and the true pass rate may be under 90%. Three failures are known: two order numbers in one message, a delivery just under an hour late, and a cold tone. That is why a person sends every reply, and why we begin with about 75 tickets a week.
 >
 > **Next:** two weeks at 5%. The gate for 25% is 90 of 100 replies and a median of at most 5 minutes. The product manager decides. The head of support can switch it off at any time.
 
@@ -878,7 +878,7 @@ I'll show you two finished pages. Same assistant, same criteria. One says go, an
 | 60% of drafts used | 71% |
 | Off in 15 minutes | 11 minutes |
 ??? “Page A. The criteria were written on 8 January, before any of these numbers existed.”
-Everything is met. And still, the page says what speaks against it: 30 cases are few, and two kinds of failure are known.
+Everything is met. And still, the page says what speaks against it: 30 cases are few, and three failures are known.
 That's why it's 5% and not everybody, and why a person sends each reply.
 --- Page B: “We recommend not to start yet”
 | Criterion | Result |
